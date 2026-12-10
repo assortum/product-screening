@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 2,
+  "batchId": "home-picnic-wood-fuels-matches-20",
+  "checkedAt": "2026-12-10",
+  "mainCategory": "Дом и сад",
+  "sources": {
+    "fuel-44": {
+      "title": "ТН ВЭД ЕАЭС, группа 44, решение Совета ЕЭК №80",
+      "authority": "ЕЭК, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_397176/292a1901f747433b2f51f0c48a0a46b6e86fb44f/"
+    },
+    "fuel-318": {
+      "title": "КТС №318, перечень подкарантинной продукции, ред. 09.09.2026",
+      "authority": "КТС, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_102014/ac9fa6c3f6c6a946a0ec87abd50169a7e526e74d/"
+    },
+    "fuel-201": {
+      "title": "ПП РФ №201, подкарантинная продукция, в том числе 4401",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_213116/2cf9db49849c53948b8c0d212f6aeb4c89f68b50/"
+    },
+    "fuel-1047": {
+      "title": "Распоряжение №1047-р, перечни учитываемой древесины",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_164414/c03ac9bf451e4d5486c08656f9d37d3cd523152a/"
+    },
+    "fuel-forest": {
+      "title": "Лесной кодекс РФ, статья 50.1",
+      "authority": "РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64299/76b58b8ccd2fbe306869ca642b71f12710980a01/"
+    },
+    "fuel-logs": {
+      "title": "Рослесхоз, письмо №ВС-04-54/2235, исключение для разделанных дров",
+      "authority": "Рослесхоз",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_408406/"
+    },
+    "fuel-matches": {
+      "title": "ПП РФ №2425, перечень декларирования, п.41.7 Спички",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_405516/cd037998193ec99e10a327cc3d225e600fe6beaf/"
+    },
+    "fuel-792": {
+      "title": "Распоряжение №792-р, перечень маркируемых товаров, ред. 27.04.2026",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_297114/26cdb7be00745ba8727bc131cfd01e77eb7b0a33/"
+    },
+    "fuel-cz-home": {
+      "title": "ПП №1374, перечень товаров для дома",
+      "authority": "ЦРПТ",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/Tovary-dlya-doma/kakie-tovary-podlezhat-obyazatelnoy-markirovke-tovary-dlya-doma"
+    },
+    "fuel-2425": {
+      "title": "ПП РФ №2425, перечни оценки соответствия, ред. 23.04.2026",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_405516/"
+    },
+    "fuel-36-expl": {
+      "title": "Пояснения к группе 36 ТН ВЭД, позиции 3605 и 3606",
+      "authority": "ЕЭК, текст пояснений",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_134518/9e35d4a7c7a7a846d9697c263bbfeae491d66d00/"
+    },
+    "fuel-cz-experiment": {
+      "title": "ПП №1458, эксперимент по товарам для дома и интерьера",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://sudact.ru/law/postanovlenie-pravitelstva-rf-ot-20092025-n-1458/"
+    }
+  },
+  "profiles": {
+    "WOOD": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "basis": "Для натуральной топливной древесины 4401 в рассмотренных перечнях ЧЗ и обязательная оценка соответствия не выявлены. При ввозе проверить фитосанитарные требования по КТС №318 и ПП №201; учет древесины по ст.50.1 ЛК РФ и №1047-р зависит от конкретного кода и формы. Разделанные поленья не приравнивать к учитываемой древесине автоматически.",
+        "items": [
+          {
+            "type": "other",
+            "label": "Проверить фитосанитарный режим и применимость учета древесины"
+          }
+        ],
+        "refusalLetter": "Возможно для оценки соответствия после идентификации; не заменяет фитосанитарные и лесные документы"
+      },
+      "sourceIds": [
+        "fuel-792",
+        "fuel-cz-home",
+        "fuel-cz-experiment",
+        "fuel-2425",
+        "fuel-44",
+        "fuel-318",
+        "fuel-201",
+        "fuel-1047",
+        "fuel-forest",
+        "fuel-logs"
+      ]
+    },
+    "CHAR": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "basis": "Древесный уголь 4402, включая агломерированный и уголь из скорлупы. В рассмотренных перечнях ЧЗ и обязательная оценка не выявлены. Проверить происхождение, состав, применимость подкарантинного режима по действующему перечню и ограничения перевозки/хранения; не приравнивать к необработанной древесине.",
+        "items": [
+          {
+            "type": "other",
+            "label": "Уточнить режим ввоза, состав и условия перевозки"
+          }
+        ],
+        "refusalLetter": "Возможно после точной классификации; не заменяет специальные требования"
+      },
+      "sourceIds": [
+        "fuel-792",
+        "fuel-cz-home",
+        "fuel-cz-experiment",
+        "fuel-2425",
+        "fuel-44",
+        "fuel-318"
+      ]
+    },
+    "MATCH": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "basis": "Обычные спички позиции 3605000000 прямо включены в п.41.7 перечня декларирования ПП №2425, ГОСТ 1820-2001 в установленных частях.",
+        "items": [
+          {
+            "type": "declaration",
+            "label": "Декларация соответствия по ПП РФ №2425, п.41.7"
+          }
+        ],
+        "refusalLetter": "Не заменяет обязательную декларацию"
+      },
+      "sourceIds": [
+        "fuel-792",
+        "fuel-cz-home",
+        "fuel-cz-experiment",
+        "fuel-2425",
+        "fuel-matches",
+        "fuel-36-expl"
+      ]
+    },
+    "PREP": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "basis": "Готовое средство розжига, отличное от чистой древесины; состав и форма определяют классификацию. Позиция 3606 возможна только при соответствии ее описанию. Проверить применимые химические, санитарные и транспортные требования, не переносить режим чистой древесины.",
+        "items": [
+          {
+            "type": "other",
+            "label": "Проверить состав, назначение, паспорт безопасности и режим оборота"
+          }
+        ],
+        "refusalLetter": "Не подтверждено"
+      },
+      "sourceIds": [
+        "fuel-792",
+        "fuel-cz-home",
+        "fuel-cz-experiment",
+        "fuel-2425",
+        "fuel-36-expl"
+      ]
+    },
+    "OTHER": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "basis": "Иное топливо: состав и назначение не подтверждены. Нельзя переносить результат по 4401/4402 на минеральное или составное топливо.",
+        "items": [
+          {
+            "type": "other",
+            "label": "Уточнить состав и применимые требования"
+          }
+        ],
+        "refusalLetter": "Не подтверждено"
+      },
+      "sourceIds": [
+        "fuel-792",
+        "fuel-cz-home",
+        "fuel-cz-experiment",
+        "fuel-2425",
+        "fuel-44",
+        "fuel-36-expl"
+      ]
+    }
+  },
+  "products": [
+    {
+      "id": 2532,
+      "name": "Дрова",
+      "subcategory": "Товары для пикника",
+      "influences": [
+        "порода",
+        "форма и степень обработки",
+        "наличие коры",
+        "страна происхождения",
+        "маршрут ввоза"
+      ],
+      "variants": [
+        {
+          "code": "4401 11",
+          "profile": "WOOD",
+          "when": "Топливная древесина хвойных пород",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "4401 12",
+          "profile": "WOOD",
+          "when": "Топливная древесина лиственных пород",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "screeningReason": "ЧЗ не выявлен для натуральных дров; фитосанитарный режим и учет зависят от происхождения и формы.",
+      "result": "yellow"
+    },
+    {
+      "id": 2749,
+      "name": "Лучина для розжига",
+      "subcategory": "Товары для пикника",
+      "influences": [
+        "порода",
+        "форма",
+        "пропитка",
+        "состав",
+        "происхождение"
+      ],
+      "variants": [
+        {
+          "code": "4401",
+          "profile": "WOOD",
+          "when": "Натуральная топливная древесина без пропитки",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "3606",
+          "profile": "PREP",
+          "when": "Готовое средство розжига, если соответствует описанию позиции",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "screeningReason": "Чистую древесину отличать от готового состава для розжига.",
+      "result": "yellow"
+    },
+    {
+      "id": 3088,
+      "name": "Спички",
+      "subcategory": "Товары для пикника",
+      "influences": [
+        "тип изделия",
+        "назначение",
+        "соответствие позиции 3605"
+      ],
+      "variants": [
+        {
+          "code": "3605 00 000 0",
+          "profile": "MATCH",
+          "when": "Обычные спички, не пиротехнические изделия",
+          "confidence": "высокий",
+          "result": "red"
+        }
+      ],
+      "screeningReason": "Пункт 41.7 ПП №2425: обязательное декларирование обычных спичек.",
+      "result": "red"
+    },
+    {
+      "id": 3147,
+      "name": "Топливные гранулы, брикеты",
+      "subcategory": "Товары для пикника",
+      "influences": [
+        "сырье",
+        "связующие",
+        "карбонизация",
+        "форма",
+        "происхождение"
+      ],
+      "variants": [
+        {
+          "code": "4401 31 000 0",
+          "profile": "WOOD",
+          "when": "Древесные гранулы",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "4401 32",
+          "profile": "WOOD",
+          "when": "Древесные брикеты",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "4402",
+          "profile": "CHAR",
+          "when": "Брикеты древесного угля",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "2701",
+          "profile": "OTHER",
+          "when": "Если фактически агломерированное топливо из каменного угля",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "screeningReason": "Разные виды топлива нельзя объединять одним кодом или одним выводом о документах.",
+      "result": "yellow"
+    },
+    {
+      "id": 3168,
+      "name": "Уголь",
+      "subcategory": "Товары для пикника",
+      "influences": [
+        "сырье",
+        "происхождение",
+        "агломерация",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "4402",
+          "profile": "CHAR",
+          "when": "Древесный уголь, в том числе из скорлупы",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "2701",
+          "profile": "OTHER",
+          "when": "Каменный уголь",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "screeningReason": "Древесный уголь отличать от минерального; уточнить оборот и логистику.",
+      "result": "yellow"
+    },
+    {
+      "id": 3210,
+      "name": "Финская свеча",
+      "subcategory": "Товары для пикника",
+      "influences": [
+        "конструкция",
+        "материал",
+        "состав",
+        "назначение",
+        "происхождение"
+      ],
+      "variants": [
+        {
+          "code": "4401",
+          "profile": "WOOD",
+          "when": "Полено из натуральной древесины для горения",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "3606",
+          "profile": "PREP",
+          "when": "Если по составу это готовое средство розжига соответствующего вида",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "screeningReason": "Название не доказывает классификацию как обычная восковая свеча 3406; для полена применяется иной сценарий.",
+      "result": "yellow"
+    },
+    {
+      "id": 3283,
+      "name": "Щепа для копчения",
+      "subcategory": "Товары для пикника",
+      "influences": [
+        "порода древесины",
+        "наличие добавок",
+        "фактическая форма",
+        "происхождение"
+      ],
+      "variants": [
+        {
+          "code": "4401 21",
+          "profile": "WOOD",
+          "when": "Щепа хвойных пород, если фактически заявлен такой вид",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "4401 22",
+          "profile": "WOOD",
+          "when": "Щепа лиственных пород",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "screeningReason": "Для натуральной щепы проверять фитосанитарные требования; не считать ее пищевым продуктом только по назначению для копчения.",
+      "result": "yellow"
+    }
+  ]
+}
