@@ -1,0 +1,1410 @@
+{
+  "schemaVersion": 2,
+  "batchId": "stationery-trade-packaging-04",
+  "checkedAt": "2026-12-10",
+  "mainCategory": "Канцелярские товары",
+  "sources": {
+    "st-furniture-2026": {
+      "title": "ТР ТС 025/2012, карточка регламента",
+      "authority": "Росстандарт",
+      "url": "https://protect.gost.ru/tr/details/23d2833f-e242-4b56-8b3b-bb8af2505b15"
+    },
+    "st-packaging-2026": {
+      "title": "ТР ТС 005/2011, карточка регламента",
+      "authority": "Росстандарт",
+      "url": "https://protect.gost.ru/tr/details/0ab50d83-4a64-455d-9c59-04b5ef9336b9"
+    },
+    "st-radio-2026": {
+      "title": "Перечень маркируемой радиоэлектроники, 25.11.2026",
+      "authority": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/radioelektronika/kakie-tovary-podlezhat-obyazatelnoy-markirovke-radioelektronika"
+    },
+    "st-school-2026": {
+      "title": "Школьно-письменные принадлежности и декларирование",
+      "authority": "Роспотребнадзор",
+      "url": "https://zpp.rospotrebnadzor.ru/info/analysis/576186"
+    },
+    "st-pp2425-2026": {
+      "title": "ПП РФ №2425, редакция от 23.04.2026",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_405516/"
+    },
+    "st-post-2026": {
+      "title": "Требования к упаковке почтовых отправлений",
+      "authority": "Почта России",
+      "url": "https://info.pochta.ru/support/post-rules/content-package-rules"
+    },
+    "st-tnved-2026": {
+      "title": "Единый таможенный тариф, решение Совета ЕЭК №80",
+      "authority": "ЕЭК, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_397176/"
+    },
+    "st-marking-scope": {
+      "title": "Товарные группы системы маркировки",
+      "authority": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/"
+    }
+  },
+  "profiles": {
+    "passive": {
+      "result": "green",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "none",
+        "items": [],
+        "refusalLetter": "Вероятно после точной идентификации",
+        "basis": "Для описанного пассивного торгового аксессуара не выявлена обязательная оценка; не является упаковкой, мебелью или электрическим устройством."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope"
+      ]
+    },
+    "check": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "items": [
+          {
+            "type": "other",
+            "label": "Проверить состав, конструкцию и специальное назначение"
+          }
+        ],
+        "refusalLetter": "Не подтверждено",
+        "basis": "Название не определяет окончательный режим."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope"
+      ]
+    },
+    "furniture": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "items": [
+          {
+            "type": "declaration",
+            "label": "Декларация ТР ТС 025/2012 для мебели общественных помещений"
+          }
+        ],
+        "refusalLetter": "Нет",
+        "basis": "Готовая мебель для торговли, офисов или архивов в области регламента."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope",
+        "st-furniture-2026"
+      ]
+    },
+    "pack": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "items": [
+          {
+            "type": "declaration",
+            "label": "Декларация по ТР ТС 005/2011 для готовой упаковки"
+          }
+        ],
+        "refusalLetter": "Нет",
+        "basis": "Применяется к готовой упаковке, выпускаемой в обращение; проверить материал и исключения."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope",
+        "st-packaging-2026"
+      ]
+    },
+    "electro": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "items": [
+          {
+            "type": "other",
+            "label": "Определить форму оценки по ТР ТС 020/2011, 004/2011 (при напряжении в области действия), ТР ЕАЭС 037/2016 (если в перечне) и 010/2011 (если машина в области действия)"
+          }
+        ],
+        "refusalLetter": "Нет при применимости регламентов",
+        "basis": "Электронное устройство с активными цепями. ЧЗ проверяется по полному коду, ОКПД2 и виду продукции, а не по наличию светодиодов."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope",
+        "tr-ts-004",
+        "tr-ts-020",
+        "st-radio-2026"
+      ]
+    },
+    "electriccheck": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "items": [
+          {
+            "type": "other",
+            "label": "Установить применимость ТР ТС 004/020/010, ТР ЕАЭС 037 и форму оценки"
+          }
+        ],
+        "refusalLetter": "Зависит от конструкции",
+        "basis": "Наличие механических/электрических частей не доказывает само по себе применимость регламента."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope",
+        "tr-ts-004",
+        "tr-ts-020",
+        "tr-ts-010",
+        "st-radio-2026"
+      ]
+    },
+    "child": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "items": [
+          {
+            "type": "declaration",
+            "label": "Декларация по ТР ТС 007/2011 для детских школьно-письменных или кожгалантерейных изделий"
+          }
+        ],
+        "refusalLetter": "Нет",
+        "basis": "Продукция изготовителя для детей и подростков в области ТР ТС 007."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope",
+        "tr-ts-007",
+        "st-school-2026"
+      ]
+    },
+    "bag": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "items": [
+          {
+            "type": "declaration",
+            "label": "Декларация ТР ТС 017/2011 для взрослой кожгалантереи"
+          }
+        ],
+        "refusalLetter": "Нет",
+        "basis": "Проверить тип сумки и область регламента."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope",
+        "tr-ts-017"
+      ]
+    },
+    "toy": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "items": [
+          {
+            "type": "certificate",
+            "label": "Сертификат ТР ТС 008/2011 для детской игрушки"
+          }
+        ],
+        "refusalLetter": "Нет",
+        "basis": "ЧЗ при совпадении наименования, ТН ВЭД и ОКПД2 по ПП №819."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope",
+        "tr-ts-008",
+        "cz-toys-scope"
+      ]
+    },
+    "textile": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "items": [
+          {
+            "type": "other",
+            "label": "Проверить ТР ТС 017/2011, назначение текстильного изделия и применимость маркировки"
+          }
+        ],
+        "refusalLetter": "Зависит от назначения",
+        "basis": "Технический/рекламный текстиль и готовые изделия легпрома имеют разные режимы."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope",
+        "tr-ts-017"
+      ]
+    },
+    "frame": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "items": [
+          {
+            "type": "other",
+            "label": "Проверить принадлежность к интерьерным рамам по ПП №1458 и №1374"
+          }
+        ],
+        "refusalLetter": "Зависит от назначения",
+        "basis": "Информационная торговая рамка не равна автоматически интерьерной раме; проверять полный код, наименование и ОКПД2."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope",
+        "pp-rf-1458-2025",
+        "pp-rf-1374-2026"
+      ]
+    },
+    "safe": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "items": [
+          {
+            "type": "other",
+            "label": "Проверить назначение сейфа, огнестойкость, конструкцию замка и специальный режим"
+          }
+        ],
+        "refusalLetter": "Возможно для обычного механического сейфа после идентификации",
+        "basis": "Сейф группы 8303 не следует автоматически считать мебелью 9403."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope"
+      ]
+    },
+    "print": {
+      "result": "green",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "none",
+        "items": [],
+        "refusalLetter": "Вероятно после идентификации",
+        "basis": "Обычная информационная печатная продукция для взрослых, не упаковка и не детское издание."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope"
+      ]
+    }
+  },
+  "products": [
+    {
+      "id": 3410,
+      "name": "Корзина покупательская",
+      "subcategory": "Оборудование для торговли",
+      "screeningReason": "Многоразовая корзина магазина, не потребительская упаковка и не обязательно бытовая корзина.",
+      "influences": [
+        "материал",
+        "торговое или бытовое назначение"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "3926 90 ... / 7326 90 ...",
+          "when": "Ручная торговая корзина",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "check",
+          "code": "3924 90 ... / 4602 ...",
+          "when": "При классификации как хозяйственная корзина проверить будущую маркировку по ПП №1374",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3411,
+      "name": "Корзина, накопитель для распродаж",
+      "subcategory": "Оборудование для торговли",
+      "screeningReason": "Отдельная корзина или напольная торговая мебель.",
+      "influences": [
+        "конструкция",
+        "установка"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "7326 90 ... / 3926 90 ...",
+          "when": "Съемная корзина",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "furniture",
+          "code": "9403 ...",
+          "when": "Напольный накопитель-витрина как торговая мебель",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3414,
+      "name": "Коробка для товара",
+      "subcategory": "Оборудование для торговли",
+      "screeningReason": "Упаковочная коробка и многократная демонстрационная емкость различаются.",
+      "influences": [
+        "функция",
+        "материал",
+        "контакт с продукцией"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "pack",
+          "code": "4819 ... / 3923 ...",
+          "when": "Готовая упаковка товара",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "check",
+          "code": "3926 90 ... / 4421 ...",
+          "when": "Многократная витринная емкость; уточнить назначение",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3439,
+      "name": "Манекен для торгового зала",
+      "subcategory": "Оборудование для торговли",
+      "screeningReason": "Пассивный витринный манекен; не одежда и не игрушка.",
+      "influences": [
+        "материал",
+        "электрические элементы"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "9618 00 ...",
+          "when": "Пассивный витринный манекен",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "electriccheck",
+          "code": "9618 ... / 8479 ...",
+          "when": "Моторизованный или подсвечиваемый манекен",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3451,
+      "name": "Монетница",
+      "subcategory": "Оборудование для торговли",
+      "screeningReason": "Лоток кассира, кошелек или устройство приема монет.",
+      "influences": [
+        "конструкция",
+        "назначение"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "3926 90 ... / 7326 90 ...",
+          "when": "Открытый лоток для монет",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "bag",
+          "code": "4202 3...",
+          "when": "Готовый кошелек для монет",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "electriccheck",
+          "code": "8472 ...",
+          "when": "Электромеханическое устройство",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3486,
+      "name": "Подставка под товар",
+      "subcategory": "Оборудование для торговли",
+      "screeningReason": "Малая пассивная подставка или самостоятельная торговая мебель.",
+      "influences": [
+        "габариты",
+        "несущая конструкция"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "3926 90 ... / 7326 90 ... / 4421 ...",
+          "when": "Малая витринная принадлежность",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "furniture",
+          "code": "9403 ...",
+          "when": "Готовая торговая стойка или витрина",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3487,
+      "name": "Полочный разделитель",
+      "subcategory": "Оборудование для торговли",
+      "screeningReason": "Съемная пассивная перегородка полки.",
+      "influences": [
+        "материал",
+        "конструкция"
+      ],
+      "result": "green",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "3926 90 ... / 7326 90 ...",
+          "when": "Отдельный разделитель без электроники",
+          "confidence": "низкий",
+          "result": "green"
+        }
+      ]
+    },
+    {
+      "id": 3488,
+      "name": "Поручень рекламный",
+      "subcategory": "Оборудование для торговли",
+      "screeningReason": "Рекламный держатель либо конструктивный поручень.",
+      "influences": [
+        "место установки",
+        "несущая функция"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "3926 90 ... / 7326 90 ...",
+          "when": "Съемный рекламный держатель",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "check",
+          "code": "7308 ... / 7610 ...",
+          "when": "Стационарная несущая конструкция",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3490,
+      "name": "Пресс-волл",
+      "subcategory": "Оборудование для торговли",
+      "screeningReason": "Каркас и рекламное полотно; текстиль проверяется отдельно.",
+      "influences": [
+        "материал",
+        "комплектация",
+        "подсветка"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "7616 ... / 7326 ...",
+          "when": "Разборный пассивный рекламный каркас",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "textile",
+          "code": "6307 ... / 5907 ...",
+          "when": "Рекламное текстильное полотно",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "electriccheck",
+          "code": "9405 ...",
+          "when": "Конструкция с подсветкой",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3496,
+      "name": "Разменный аппарат",
+      "subcategory": "Оборудование для торговли",
+      "screeningReason": "Устройство размена денег; механические и электронные исполнения.",
+      "influences": [
+        "привод",
+        "наличие электроники",
+        "напряжение"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "electriccheck",
+          "code": "8472 90 ... / 8476 ...",
+          "when": "Механический аппарат",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "electro",
+          "code": "8472 90 ... / 8476 ...",
+          "when": "Электронное устройство размена",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3497,
+      "name": "Размерники на вешалки",
+      "subcategory": "Оборудование для торговли",
+      "screeningReason": "Пассивные указатели размеров для магазина.",
+      "influences": [
+        "материал",
+        "способ крепления"
+      ],
+      "result": "green",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "3926 90 ... / 4821 ...",
+          "when": "Съемный размерник для вешалки",
+          "confidence": "низкий",
+          "result": "green"
+        }
+      ]
+    },
+    {
+      "id": 3498,
+      "name": "Рамка информационная",
+      "subcategory": "Оборудование для торговли",
+      "screeningReason": "Торговый держатель информации либо интерьерная рама.",
+      "influences": [
+        "материал",
+        "назначение",
+        "электрическая функция"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "3926 90 ... / 7616 ...",
+          "when": "Торговая информационная рамка, не интерьерная",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "frame",
+          "code": "4414 ... / 8306 30 ...",
+          "when": "Деревянная или металлическая рама для интерьера",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "electriccheck",
+          "code": "9405 ...",
+          "when": "Световая рамка",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3507,
+      "name": "Рекламная вывеска-баннер",
+      "subcategory": "Оборудование для торговли",
+      "screeningReason": "Несветовая печатная вывеска или текстильное полотно.",
+      "influences": [
+        "материал",
+        "печать",
+        "подсветка"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "print",
+          "code": "4911 ...",
+          "when": "Печатный рекламный баннер",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "textile",
+          "code": "6307 ... / 5907 ...",
+          "when": "Текстильное полотно",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "electriccheck",
+          "code": "9405 ...",
+          "when": "Световая вывеска",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3511,
+      "name": "Светодиодная вывеска для магазина",
+      "subcategory": "Оборудование для торговли",
+      "screeningReason": "Световая вывеска 9405 61 отличается от светильника 9405 42 и электронного индикатора.",
+      "influences": [
+        "тип источника света",
+        "функция",
+        "напряжение",
+        "ОКПД2"
+      ],
+      "result": "red",
+      "variants": [
+        {
+          "profile": "electro",
+          "code": "9405 61 ...",
+          "when": "Готовая светодиодная рекламная вывеска",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "electro",
+          "code": "8531 20 ... / 8528 ...",
+          "when": "Электронный информационный дисплей",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3531,
+      "name": "Стойка для механического торгового автомата",
+      "subcategory": "Оборудование для торговли",
+      "screeningReason": "Пассивная опора или готовая мебель.",
+      "influences": [
+        "крепление",
+        "комплектация"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "7326 90 ... / 7616 ...",
+          "when": "Отдельная металлическая опора",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "furniture",
+          "code": "9403 ...",
+          "when": "Самостоятельная стойка как мебель",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3532,
+      "name": "Стойка информационная",
+      "subcategory": "Оборудование для торговли",
+      "screeningReason": "Настольный держатель или напольная мебель/дисплей.",
+      "influences": [
+        "габариты",
+        "электроника"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "3926 90 ... / 7326 90 ...",
+          "when": "Малый пассивный держатель",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "furniture",
+          "code": "9403 ...",
+          "when": "Самостоятельная информационная стойка-мебель",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "electro",
+          "code": "8528 ... / 8531 ...",
+          "when": "Электронная информационная стойка",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3536,
+      "name": "Счетчик-кликер",
+      "subcategory": "Оборудование для торговли",
+      "screeningReason": "Ручной механический счетчик отличается от электронного.",
+      "influences": [
+        "механизм",
+        "питание"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "9029 10 ...",
+          "when": "Ручной механический счетчик",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "electriccheck",
+          "code": "9029 10 ...",
+          "when": "Электронный счетчик",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3538,
+      "name": "Съемник для одежды",
+      "subcategory": "Оборудование для торговли",
+      "screeningReason": "Ручной инструмент для снятия одежды с высоких вешалок.",
+      "influences": [
+        "функция",
+        "материал"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "8205 ... / 7326 90 ...",
+          "when": "Ручной крюк/штанга для одежды",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "check",
+          "code": "8479 ... / 8505 ...",
+          "when": "Если фактически съемник защитных бирок или специальное устройство",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3539,
+      "name": "Тейбл-тент",
+      "subcategory": "Оборудование для торговли",
+      "screeningReason": "Печатная настольная табличка либо пассивный держатель.",
+      "influences": [
+        "материал",
+        "назначение"
+      ],
+      "result": "green",
+      "variants": [
+        {
+          "profile": "print",
+          "code": "4911 ...",
+          "when": "Печатная карточка",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "passive",
+          "code": "3926 90 ... / 7616 ...",
+          "when": "Малый пассивный держатель меню",
+          "confidence": "низкий",
+          "result": "green"
+        }
+      ]
+    },
+    {
+      "id": 3540,
+      "name": "Тележка покупательская",
+      "subcategory": "Оборудование для торговли",
+      "screeningReason": "Ручная тележка и моторизованная машина.",
+      "influences": [
+        "привод",
+        "назначение",
+        "конструкция"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "8716 80 ...",
+          "when": "Ручная покупательская тележка без механического привода",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "electriccheck",
+          "code": "8709 ... / 8479 ...",
+          "when": "Моторизованная торговая тележка",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3545,
+      "name": "Торговая палатка",
+      "subcategory": "Оборудование для торговли",
+      "screeningReason": "Временный торговый тент или стационарная сборная конструкция.",
+      "influences": [
+        "материал",
+        "назначение",
+        "стационарность"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "textile",
+          "code": "6306 22 ... / 6306 29 ...",
+          "when": "Текстильный тент/палатка; проверить техническое назначение",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "check",
+          "code": "7308 ... / 9406 ...",
+          "when": "Сборное торговое сооружение",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3546,
+      "name": "Торговый автомат механический",
+      "subcategory": "Оборудование для торговли",
+      "screeningReason": "Пассивный монетный автомат и механизированное оборудование различаются.",
+      "influences": [
+        "привод",
+        "вид выдаваемого товара",
+        "контакт с пищей"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "check",
+          "code": "8476 89 ...",
+          "when": "Механический торговый автомат; проверить режим машины и контакт с пищей",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "electro",
+          "code": "8476 ...",
+          "when": "Электрический автомат",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3564,
+      "name": "Ценник",
+      "subcategory": "Оборудование для торговли",
+      "screeningReason": "Бумажный, самоклеящийся либо электронный ценник.",
+      "influences": [
+        "материал",
+        "наличие электроники"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "print",
+          "code": "4821 ... / 4911 ...",
+          "when": "Печатный бумажный ценник",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "electro",
+          "code": "8531 ... / 8528 ...",
+          "when": "Электронный ценник",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3565,
+      "name": "Ценникодержатель",
+      "subcategory": "Оборудование для торговли",
+      "screeningReason": "Пассивный держатель ценника.",
+      "influences": [
+        "материал",
+        "комплектация"
+      ],
+      "result": "green",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "3926 90 ... / 7616 ...",
+          "when": "Пластиковый или металлический держатель без электроники",
+          "confidence": "низкий",
+          "result": "green"
+        }
+      ]
+    },
+    {
+      "id": 3571,
+      "name": "Шары для лототрона",
+      "subcategory": "Оборудование для торговли",
+      "screeningReason": "Отдельные шары для розыгрышей; детский игровой комплект и специальное оборудование различаются.",
+      "influences": [
+        "материал",
+        "назначение",
+        "комплектация"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "3926 90 ...",
+          "when": "Отдельные пассивные шары для обычной демонстрации или розыгрыша",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "toy",
+          "code": "9503 ...",
+          "when": "Детская игрушка",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "check",
+          "code": "9504 ...",
+          "when": "Специальное оборудование лотерей; проверить характер реализации, а не автоматически приравнивать к лотерейному билету",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3406,
+      "name": "Конверт",
+      "subcategory": "Конверты и коробки почтовые",
+      "screeningReason": "Почтовая упаковка или канцелярский конверт для корреспонденции.",
+      "influences": [
+        "назначение",
+        "материал"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "pack",
+          "code": "4817 10 ... / 3923 ...",
+          "when": "Готовая почтовая упаковка для отправления",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "check",
+          "code": "4817 10 ...",
+          "when": "Обычный бумажный конверт для корреспонденции; уточнить квалификацию упаковки",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3413,
+      "name": "Коробка для посылок",
+      "subcategory": "Конверты и коробки почтовые",
+      "screeningReason": "Готовая транспортная упаковка.",
+      "influences": [
+        "материал",
+        "вид упаковки"
+      ],
+      "result": "red",
+      "variants": [
+        {
+          "profile": "pack",
+          "code": "4819 10 ... / 4819 20 ... / 4415 ...",
+          "when": "Готовая коробка для посылок",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 8927,
+      "name": "Курьерский пакет",
+      "subcategory": "Конверты и коробки почтовые",
+      "screeningReason": "Готовый пакет для упаковки и доставки.",
+      "influences": [
+        "материал",
+        "защитные слои"
+      ],
+      "result": "red",
+      "variants": [
+        {
+          "profile": "pack",
+          "code": "3923 21 ... / 3923 29 ... / 4819 ...",
+          "when": "Готовый курьерский пакет",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3489,
+      "name": "Почтовый пакет",
+      "subcategory": "Конверты и коробки почтовые",
+      "screeningReason": "Готовая упаковка почтового отправления.",
+      "influences": [
+        "материал",
+        "слои"
+      ],
+      "result": "red",
+      "variants": [
+        {
+          "profile": "pack",
+          "code": "3923 ... / 4819 ...",
+          "when": "Готовый пакет для отправления",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3512,
+      "name": "Сейф",
+      "subcategory": "Сейфы и архивные шкафы",
+      "screeningReason": "Защитный сейф и шкаф-мебель различаются по конструкции и специальным функциям.",
+      "influences": [
+        "взломостойкость",
+        "огнестойкость",
+        "замок"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "safe",
+          "code": "8303 00 ...",
+          "when": "Защитный сейф",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "furniture",
+          "code": "9403 10 ...",
+          "when": "Обычный металлический шкаф, реализуемый под названием сейфа",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3573,
+      "name": "Шкаф архивный",
+      "subcategory": "Сейфы и архивные шкафы",
+      "screeningReason": "Архивная мебель или специализированное защищенное хранилище.",
+      "influences": [
+        "конструкция",
+        "огнестойкость"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "furniture",
+          "code": "9403 10 ... / 9403 30 ...",
+          "when": "Обычная архивная мебель",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "safe",
+          "code": "8303 00 ...",
+          "when": "Защищенное хранилище типа сейфа",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3542,
+      "name": "Теллурий",
+      "subcategory": "Глобус",
+      "screeningReason": "Демонстрационная модель, детская игрушка или прибор с приводом.",
+      "influences": [
+        "учебная или игровая функция",
+        "привод",
+        "возраст"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "check",
+          "code": "9023 00 ...",
+          "when": "Учебная модель; проверить назначение для детей и учебных заведений",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "toy",
+          "code": "9503 ...",
+          "when": "Детская игрушка",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "electriccheck",
+          "code": "9023 ...",
+          "when": "Модель с электроприводом",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3534,
+      "name": "Сумка для сменной обуви",
+      "subcategory": "Детские рюкзаки, ранцы, сумки",
+      "screeningReason": "Детская сумка в области ТР ТС 007; проверить материал и точный код.",
+      "influences": [
+        "возраст",
+        "материал",
+        "конструкция"
+      ],
+      "result": "red",
+      "variants": [
+        {
+          "profile": "child",
+          "code": "4202 ... / 6307 ...",
+          "when": "Сумка для сменной обуви, заявленная изготовителем для детей",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3463,
+      "name": "Настенная карта",
+      "subcategory": "Настенные карты",
+      "screeningReason": "Печатная карта для взрослых либо детская издательская продукция.",
+      "influences": [
+        "возраст",
+        "формат",
+        "наличие электронных компонентов"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "print",
+          "code": "4905 ...",
+          "when": "Обычная печатная географическая карта",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "check",
+          "code": "4905 ... / 9023 ...",
+          "when": "Детская учебная карта или демонстрационное пособие; проверить ТР ТС 007",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3474,
+      "name": "Пенал",
+      "subcategory": "Пенал",
+      "screeningReason": "Взрослая или детская школьная принадлежность; конструкция влияет на ТН ВЭД.",
+      "influences": [
+        "возраст",
+        "материал",
+        "конструкция"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "check",
+          "code": "4202 ... / 3926 10 ...",
+          "when": "Взрослый пенал; проверить применимость ТР ТС 017/2011 для кожгалантереи",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "child",
+          "code": "4202 ... / 3926 10 ...",
+          "when": "Детский школьный пенал",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    }
+  ]
+}
