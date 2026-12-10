@@ -1,0 +1,2003 @@
+{
+  "schemaVersion": 2,
+  "batchId": "home-garden-decor-greenhouses-07",
+  "checkedAt": "2026-12-10",
+  "mainCategory": "Дом и сад",
+  "sources": {
+    "home-tnved-80": {
+      "title": "ТН ВЭД ЕАЭС, Решение Совета ЕЭК №80",
+      "authority": "ЕЭК, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_397176/"
+    },
+    "home-pp2425-full": {
+      "title": "ПП РФ №2425, перечни обязательной оценки, ред. 23.04.2026",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_405516/"
+    },
+    "home-marking-792r": {
+      "title": "Перечень маркируемых товаров по распоряжению №792-р",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_297114/"
+    },
+    "garden-cz-groups": {
+      "title": "Перечень товарных групп системы Честный знак",
+      "authority": "ЦРПТ",
+      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/how-to-participate/retail/"
+    },
+    "home-experiment-2026": {
+      "title": "Эксперимент по товарам для дома и интерьера до 28.02.2027",
+      "authority": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnyegruppy/obschie-voprosy-gis/eksperiment-po-markirovke-otdelnykh-vidov-tovarov-dlya-doma-i-interera"
+    },
+    "home-pp2425-plastic": {
+      "title": "ПП РФ №2425, раздел 11.1 — изделия из пластмасс",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_405516/855f799a9061fba83a54ef04db4b0ef6587c021a/"
+    },
+    "garden-tr010-text": {
+      "title": "ТР ТС 010/2011, область применения и приложение 3",
+      "authority": "ЕЭК, текст НПА",
+      "url": "https://kodeks.karelia.ru/api/show/902307904"
+    },
+    "garden-tr032-text": {
+      "title": "ТР ТС 032/2013, область применения",
+      "authority": "ЕЭК, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_148713/6911c51cb110561f86076b29acbe9114ca7316ce/"
+    },
+    "garden-radio-scope": {
+      "title": "Честный знак: радиоэлектроника, ПП №1954",
+      "authority": "ЦРПТ",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/radioelektronika/kakie-tovary-podlezhat-obyazatelnoy-markirovke-radioelektronika"
+    },
+    "garden-sanitary": {
+      "title": "Решение КТС №299, ред. 27.10.2026 — санитарные меры",
+      "authority": "ЕЭК, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_101851/"
+    },
+    "pp-rf-1627-2026": {
+      "title": "ПП РФ №1627 от 30.11.2026, п.3 — этапы маркировки",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_550105/92d969e26a4326c5d02fa79b8f9cf4994ee5633b/"
+    },
+    "pp-rf-1424-polymer": {
+      "title": "ПП РФ №1424: эксперимент и перечень труб и фитингов",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.alta.ru/tamdoc/24ps1424/"
+    },
+    "garden-decor-1374": {
+      "title": "ПП РФ №1374, приложение — ТН ВЭД, ОКПД2, наименование и исключения",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://klerk.systems/docs/pp_1374_2026-10-21/article/10/"
+    },
+    "garden-decor-furniture": {
+      "title": "ТР ТС 025/2012 — область применения",
+      "authority": "Росстандарт",
+      "url": "https://protect.gost.ru/tr/details/23d2833f-e242-4b56-8b3b-bb8af2505b15"
+    },
+    "garden-decor-042": {
+      "title": "ТР ЕАЭС 042/2017 — оборудование и покрытие детских площадок",
+      "authority": "Росстандарт",
+      "url": "https://protect.gost.ru/tr/details/eab0bfb2-0205-468f-9ea9-e718b7d2b8e8"
+    },
+    "garden-decor-318": {
+      "title": "Решение КТС №318, перечень подкарантинной продукции, ред. 09.09.2026",
+      "authority": "ЕЭК, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_102014/ac9fa6c3f6c6a946a0ec87abd50169a7e526e74d/"
+    },
+    "garden-decor-206": {
+      "title": "Федеральный закон о карантине растений, статья 22",
+      "authority": "Российская Федерация, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_165795/b3b1faa7da5a1387e74806ebfb04f364cf3c8339/"
+    },
+    "garden-decor-017": {
+      "title": "ТР ТС 017/2011, редакция 12.09.2025 — область, в том числе ковровые покрытия",
+      "authority": "ЕЭК, текст НПА",
+      "url": "https://kodeks.karelia.ru/api/show/902320564"
+    },
+    "garden-decor-2425-al": {
+      "title": "ПП №2425, раздел 35, алюминиевые строительные изделия",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_405516/03fe024a877042017a73c79d62386086cf95055a/"
+    },
+    "garden-decor-2425-polymer": {
+      "title": "ПП №2425, раздел 45, полимерные строительные изделия",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_405516/1ccb2d8f108878a09f91d66f7e2886bd0a4ceb30/"
+    },
+    "garden-decor-2425-concrete": {
+      "title": "ПП №2425, действующая редакция, строительные изделия из бетона",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://base.garant.ru/403335697/"
+    },
+    "garden-decor-820": {
+      "title": "Честный знак — строительные материалы по ПП №820",
+      "authority": "ЦРПТ",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/stroitelnye-materialy/kakie-stroitelnye-materialy-podlezhat-obyazatelnoy-markirovke"
+    },
+    "garden-decor-pumps": {
+      "title": "ТР ТС 010/2011, приложение 3, перечень декларирования — насосное оборудование",
+      "authority": "ЕЭК, текст НПА",
+      "url": "https://sudact.ru/law/reshenie-komissii-tamozhennogo-soiuza-ot-18102011-n_11/tr-ts-0102011/prilozhenie-n-3/perechen-obektov-tekhnicheskogo-regulirovaniia-podlezhashchikh_1/"
+    },
+    "pp-rf-1630-2026": {
+      "title": "ПП РФ №1630 от 30.11.2026, пункт 3 — будущая маркировка отопительных приборов",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.garant.ru/products/ipo/prime/doc/415274445/"
+    },
+    "cz-heating-scope-2026": {
+      "title": "Честный знак — перечень отопительных приборов, 08.12.2026",
+      "authority": "ЦРПТ",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/otopitelnye-pribory/kakie-tovary-podlezhat-obyazatelnoy-markirovke-otopitelnye-pribory"
+    },
+    "pp-rf-373-heating": {
+      "title": "ПП РФ №373, редакция 31.08.2026, эксперимент отопительных приборов",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.alta.ru/tamdoc/24ps0373/"
+    },
+    "cz-heating-experiment-2026": {
+      "title": "Честный знак — эксперимент отопительных приборов до 28.02.2027",
+      "authority": "ЦРПТ",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/otopitelnye-pribory/eksperiment-po-markirovke-otopitelnykh-priborov"
+    }
+  },
+  "profiles": {
+    "P": {
+      "result": "green",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "none",
+        "basis": "Специализированная пассивная садовая принадлежность, не являющаяся готовой мебелью, детским оборудованием, электрическим устройством, упаковкой, регулируемым строительным изделием или товаром из перечня декора. В рассмотренных перечнях обязательные требования не выявлены.",
+        "items": [],
+        "refusalLetter": "Вероятно возможно после точной идентификации"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "garden-cz-groups",
+        "garden-decor-1374",
+        "home-experiment-2026",
+        "garden-decor-820"
+      ]
+    },
+    "A": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "basis": "Не хватает данных о составе или фактической функции для подтверждения требований.",
+        "items": [
+          {
+            "type": "other",
+            "label": "Уточнить конструкцию, состав и назначение"
+          }
+        ],
+        "refusalLetter": "Не подтверждено; не заменяет обязательные документы"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "garden-cz-groups",
+        "garden-decor-1374",
+        "home-experiment-2026",
+        "garden-decor-820"
+      ]
+    },
+    "C": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "basis": "Строительное изделие или сборная конструкция: проверить конкретную позицию ПП №2425 и специальные требования к материалам, несущей способности и пожарной безопасности по назначению. Не всякое изделие группы 73/76/94 подлежит обязательной оценке.",
+        "items": [
+          {
+            "type": "other",
+            "label": "Проверить точный вид строительного изделия"
+          }
+        ],
+        "refusalLetter": "Не подтверждено; не заменяет обязательные документы"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "garden-cz-groups",
+        "garden-decor-1374",
+        "home-experiment-2026",
+        "garden-decor-820",
+        "garden-decor-2425-al",
+        "garden-decor-2425-polymer",
+        "garden-decor-2425-concrete"
+      ]
+    },
+    "L": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "basis": "Проверить вид полимерного изделия в ПП №2425, принадлежность к бытовой утвари/декору по №1374 и отсутствие специальных функций.",
+        "items": [
+          {
+            "type": "other",
+            "label": "Уточнить материал, вид изделия и ОКПД2"
+          }
+        ],
+        "refusalLetter": "Не подтверждено; не заменяет обязательные документы"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "garden-cz-groups",
+        "garden-decor-1374",
+        "home-experiment-2026",
+        "garden-decor-820",
+        "home-pp2425-plastic"
+      ]
+    },
+    "D": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "yes",
+          "date": "2027-04-01",
+          "label": "ПП №1374 — соответствующий интерьерный декор с указанным кодом и ОКПД2"
+        },
+        "experiment": {
+          "status": "yes",
+          "date": "2027-02-28",
+          "label": "Эксперимент №1458 для соответствующего изделия"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "basis": "Будущая маркировка относится к соответствующим товарам для дома и интерьера; садовое функциональное или строительное изделие не приравнивать к интерьерному декору только по коду.",
+        "items": [
+          {
+            "type": "other",
+            "label": "Проверить обязательную оценку отдельно"
+          }
+        ],
+        "refusalLetter": "Не подтверждено; не заменяет обязательные документы"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "garden-cz-groups",
+        "garden-decor-1374",
+        "home-experiment-2026",
+        "garden-decor-820",
+        "garden-decor-1374"
+      ]
+    },
+    "F": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "basis": "Готовая бытовая мебель соответствующего вида в области ТР ТС 025/2012, не детская и не просто крепеж/декор.",
+        "items": [
+          {
+            "type": "declaration",
+            "label": "Декларация ТР ТС 025/2012"
+          }
+        ],
+        "refusalLetter": "Не подтверждено; не заменяет обязательные документы"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "garden-cz-groups",
+        "garden-decor-1374",
+        "home-experiment-2026",
+        "garden-decor-820",
+        "garden-decor-furniture"
+      ]
+    },
+    "K": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "basis": "Оборудование или покрытие именно детской игровой площадки в области ТР ЕАЭС 042/2017, не садовый декор. Форму оценки выбирать по типу оборудования.",
+        "items": [
+          {
+            "type": "other",
+            "label": "Сертификат или декларация ТР ЕАЭС 042/2017 по виду"
+          }
+        ],
+        "refusalLetter": "Не подтверждено; не заменяет обязательные документы"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "garden-cz-groups",
+        "garden-decor-1374",
+        "home-experiment-2026",
+        "garden-decor-820",
+        "garden-decor-042"
+      ]
+    },
+    "V": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "basis": "Живые растения соответствующих кодов — подкарантинная продукция высокого фитосанитарного риска. При коммерческом ввозе проверить фитосанитарный сертификат, ограничения на страну/вид и почву; при обороте внутри РФ режим зависит от происхождения и карантинных зон.",
+        "items": [
+          {
+            "type": "other",
+            "label": "Фитосанитарный сертификат при ввозе и проверка карантинных ограничений"
+          }
+        ],
+        "refusalLetter": "Не подтверждено; не заменяет обязательные документы"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "garden-cz-groups",
+        "garden-decor-1374",
+        "home-experiment-2026",
+        "garden-decor-820",
+        "garden-decor-318",
+        "garden-decor-206"
+      ]
+    },
+    "T": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "basis": "Техническое текстильное полотно/сетка или готовое ковровое покрытие: отличать технический материал от продукции легкой промышленности. Проверить область ТР ТС 017 и ЧЗ по конечному виду.",
+        "items": [
+          {
+            "type": "other",
+            "label": "Уточнить назначение, состав, способ производства"
+          }
+        ],
+        "refusalLetter": "Не подтверждено; не заменяет обязательные документы"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "garden-cz-groups",
+        "garden-decor-1374",
+        "home-experiment-2026",
+        "garden-decor-820",
+        "garden-decor-017"
+      ]
+    },
+    "R": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "basis": "Ковровое покрытие машинного способа производства, если идентифицировано в области ТР ТС 017/2011; обязательную маркировку проверить отдельно по конкретному виду и кодам.",
+        "items": [
+          {
+            "type": "declaration",
+            "label": "Декларация ТР ТС 017/2011 для ковровых изделий соответствующего вида"
+          }
+        ],
+        "refusalLetter": "Не подтверждено; не заменяет обязательные документы"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "garden-cz-groups",
+        "garden-decor-1374",
+        "home-experiment-2026",
+        "garden-decor-820",
+        "garden-decor-017"
+      ]
+    },
+    "E": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "basis": "Электрический узел: применимость ТР ТС 004/020, ТР ЕАЭС 037 и маркировки радиоэлектроники зависит от напряжения, назначения, самостоятельной функции и перечней.",
+        "items": [
+          {
+            "type": "other",
+            "label": "Определить форму оценки и проверить маркировку"
+          }
+        ],
+        "refusalLetter": "Не подтверждено; не заменяет обязательные документы"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "garden-cz-groups",
+        "garden-decor-1374",
+        "home-experiment-2026",
+        "garden-decor-820",
+        "tr-ts-004",
+        "tr-ts-020",
+        "garden-radio-scope"
+      ]
+    },
+    "M": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "basis": "Готовое механизированное оборудование, попадающее в область ТР ТС 010/2011; форма зависит от конкретного пункта приложения 3, электрические требования отдельно.",
+        "items": [
+          {
+            "type": "other",
+            "label": "Оценка соответствия по ТР ТС 010/2011; определить форму"
+          }
+        ],
+        "refusalLetter": "Не подтверждено; не заменяет обязательные документы"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "garden-cz-groups",
+        "garden-decor-1374",
+        "home-experiment-2026",
+        "garden-decor-820",
+        "garden-tr010-text",
+        "tr-ts-004",
+        "tr-ts-020"
+      ]
+    },
+    "N": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "basis": "Насосное оборудование в области ТР ТС 010/2011 — декларирование согласно приложению 3. Для электрических насосов проверить ТР ТС 004/020 и 037 по применимости.",
+        "items": [
+          {
+            "type": "declaration",
+            "label": "Декларация ТР ТС 010/2011 для насосного оборудования"
+          },
+          {
+            "type": "other",
+            "label": "Проверить дополнительные электрические требования"
+          }
+        ],
+        "refusalLetter": "Не подтверждено; не заменяет обязательные документы"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "garden-cz-groups",
+        "garden-decor-1374",
+        "home-experiment-2026",
+        "garden-decor-820",
+        "garden-decor-pumps",
+        "tr-ts-004",
+        "tr-ts-020"
+      ]
+    },
+    "H": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "yes",
+          "date": "2027-06-01",
+          "label": "ПП №1630 при соответствующем виде, ТН ВЭД и ОКПД2"
+        },
+        "experiment": {
+          "status": "yes",
+          "date": "2027-02-28",
+          "label": "ПП №373"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "basis": "Радиаторы/конвекторы отопительные или котлы центрального отопления из перечня №1630; документы безопасности проверяются по конструкции, топливу, давлению, напряжению.",
+        "items": [
+          {
+            "type": "other",
+            "label": "Уточнить применимые регламенты безопасности"
+          }
+        ],
+        "refusalLetter": "Не подтверждено; не заменяет обязательные документы"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "garden-cz-groups",
+        "garden-decor-1374",
+        "home-experiment-2026",
+        "garden-decor-820",
+        "pp-rf-1630-2026",
+        "cz-heating-scope-2026",
+        "pp-rf-373-heating",
+        "cz-heating-experiment-2026",
+        "garden-tr032-text"
+      ]
+    },
+    "B": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "basis": "Если товар является именно бетонной тротуарной плитой, указанной в перечне ПП №2425, обязательна декларация; не переносить на любой бетонный декор или фундамент. Маркировку по №1374 отличать от строительной продукции.",
+        "items": [
+          {
+            "type": "declaration",
+            "label": "Декларация по ПП №2425 для бетонных тротуарных плит"
+          }
+        ],
+        "refusalLetter": "Не подтверждено; не заменяет обязательные документы"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "garden-cz-groups",
+        "garden-decor-1374",
+        "home-experiment-2026",
+        "garden-decor-820",
+        "garden-decor-2425-concrete"
+      ]
+    },
+    "W": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "basis": "При наличии водной арматуры или давления проверить ТР ТС 010/032, питьевое назначение, ПП №2425 и санитарные требования.",
+        "items": [
+          {
+            "type": "other",
+            "label": "Уточнить давление, среду и функцию"
+          }
+        ],
+        "refusalLetter": "Не подтверждено; не заменяет обязательные документы"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "garden-cz-groups",
+        "garden-decor-1374",
+        "home-experiment-2026",
+        "garden-decor-820",
+        "garden-tr010-text",
+        "garden-tr032-text",
+        "garden-sanitary"
+      ]
+    }
+  },
+  "products": [
+    {
+      "id": 2457,
+      "name": "Ворота для дачи",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "материал",
+        "наличие электропривода",
+        "тип конструкции"
+      ],
+      "variants": [
+        {
+          "code": "7308 30 ... / 7610 ... / 4418 ...",
+          "profile": "C",
+          "when": "Готовые ворота ограждения, проверить вид конструкции и область ПП №2425; оконные блоки не тождественны воротам",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "8479 ... / 8537 ...",
+          "profile": "M",
+          "when": "Механизированные ворота с приводом при применимости ТР ТС 010",
+          "confidence": "средний",
+          "result": "red"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Готовые ворота ограждения, проверить вид конструкции и область ПП №2425; оконные блоки не тождественны воротам; Механизированные ворота с приводом при применимости ТР ТС 010. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 2464,
+      "name": "Газон искусственный",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "материал",
+        "способ формирования ворса",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "5703 ...",
+          "profile": "R",
+          "when": "Готовое текстильное тафтинговое ковровое покрытие, идентифицированное как изделие легкой промышленности",
+          "confidence": "средний",
+          "result": "red"
+        },
+        {
+          "code": "5703 ... / 3918 ... / 3926 ...",
+          "profile": "T",
+          "when": "Техническое ландшафтное или спортивное покрытие; проверить область применения, а не переносить требования к бытовому ковру",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "5703 ... / 3918 ...",
+          "profile": "K",
+          "when": "Покрытие, специально предназначенное для детской игровой площадки, в области ТР ЕАЭС 042",
+          "confidence": "средний",
+          "result": "red"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Готовое текстильное тафтинговое ковровое покрытие, идентифицированное как изделие легкой промышленности; Техническое ландшафтное или спортивное покрытие; проверить область применения, а не переносить требования к бытовому ковру; Покрытие, специально предназначенное для детской игровой площадки, в области ТР ЕАЭС 042. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 2465,
+      "name": "Газон рулонный натуральный",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "живые растения",
+        "почва",
+        "страна происхождения",
+        "состав"
+      ],
+      "variants": [
+        {
+          "code": "0602 ...",
+          "profile": "V",
+          "when": "Живые растения в рулонной дернине; проверять возможность ввоза субстрата и фитосанитарные ограничения",
+          "confidence": "средний",
+          "result": "red"
+        }
+      ],
+      "result": "red",
+      "screeningReason": "Живые растения в рулонной дернине; проверять возможность ввоза субстрата и фитосанитарные ограничения. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 2491,
+      "name": "Грядка",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "материал",
+        "сборность",
+        "размер",
+        "функция"
+      ],
+      "variants": [
+        {
+          "code": "7326 ... / 3926 ... / 4421 ...",
+          "profile": "P",
+          "when": "Пассивное ограждение посадочной грядки, не готовая мебель и не строительный элемент",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "7308 ... / 3925 ...",
+          "profile": "C",
+          "when": "Капитальная сборная конструкция, если соответствует строительному изделию",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "3924 90 ...",
+          "profile": "L",
+          "when": "Если фактически хозяйственная пластиковая емкость",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Пассивное ограждение посадочной грядки, не готовая мебель и не строительный элемент; Капитальная сборная конструкция, если соответствует строительному изделию; Если фактически хозяйственная пластиковая емкость. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 2497,
+      "name": "Декоративная отсыпка для сада",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "материал",
+        "состав",
+        "обработка",
+        "происхождение"
+      ],
+      "variants": [
+        {
+          "code": "2517 ... / 2506 ...",
+          "profile": "P",
+          "when": "Обычный минеральный гравий или галька без связующего и специальной строительной функции",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "6802 ... / 7018 ... / 3926 ...",
+          "profile": "A",
+          "when": "Обработанные декоративные камни, стекло или полимер; уточнить состав и назначение",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "code": "4401 ... / 1404 ...",
+          "profile": "A",
+          "when": "Органическая отсыпка, кора или растительный материал; проверить карантинный перечень",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Обычный минеральный гравий или галька без связующего и специальной строительной функции; Обработанные декоративные камни, стекло или полимер; уточнить состав и назначение; Органическая отсыпка, кора или растительный материал; проверить карантинный перечень. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 2499,
+      "name": "Декроттуар для очистки обуви",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "конструкция",
+        "щетина",
+        "материал",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "7326 ...",
+          "profile": "P",
+          "when": "Металлический садовый скребок без щетки",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "9603 90 ...",
+          "profile": "A",
+          "when": "Щетка или щеточный очиститель: проверить ПП №2425 и вид уборочных изделий по №1374",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "5703 ...",
+          "profile": "R",
+          "when": "Если фактически готовое ковровое покрытие для очистки обуви",
+          "confidence": "средний",
+          "result": "red"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Металлический садовый скребок без щетки; Щетка или щеточный очиститель: проверить ПП №2425 и вид уборочных изделий по №1374; Если фактически готовое ковровое покрытие для очистки обуви. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 2527,
+      "name": "Дом для насекомых",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "материал",
+        "содержимое",
+        "обработка древесины"
+      ],
+      "variants": [
+        {
+          "code": "4421 ... / 3926 ... / 7326 ...",
+          "profile": "P",
+          "when": "Пустой садовый домик для полезных насекомых, без живого содержимого",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "0106 ...",
+          "profile": "A",
+          "when": "Если поставляется с живыми насекомыми; проверить вид и ветеринарный/карантинный режим",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Пустой садовый домик для полезных насекомых, без живого содержимого; Если поставляется с живыми насекомыми; проверить вид и ветеринарный/карантинный режим. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 2557,
+      "name": "Запчасти для биотуалета",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "тип детали",
+        "материал",
+        "самостоятельная функция",
+        "наличие химии"
+      ],
+      "variants": [
+        {
+          "code": "3926 ... / 7326 ...",
+          "profile": "P",
+          "when": "Пассивная деталь корпуса, крышка или крепеж без самостоятельного назначения",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "3922 ... / 8481 ...",
+          "profile": "W",
+          "when": "Самостоятельная санитарно-техническая часть или арматура",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "8501 ... / 8536 ...",
+          "profile": "E",
+          "when": "Отдельная электрическая деталь",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "3808 ... / 3402 ...",
+          "profile": "A",
+          "when": "Если фактически химический расходный материал; проверить состав, назначение и специальные перечни",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Пассивная деталь корпуса, крышка или крепеж без самостоятельного назначения; Самостоятельная санитарно-техническая часть или арматура; Отдельная электрическая деталь; Если фактически химический расходный материал; проверить состав, назначение и специальные перечни. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 2608,
+      "name": "Каркас для укрытия растений",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "материал",
+        "форма",
+        "наличие покрытия",
+        "несущая функция"
+      ],
+      "variants": [
+        {
+          "code": "7326 ... / 3926 ...",
+          "profile": "P",
+          "when": "Пассивный комплект дуг или стержней для сезонного укрытия",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "7308 ... / 7610 ...",
+          "profile": "C",
+          "when": "Самостоятельный конструктивный каркас теплицы, а не мелкая принадлежность",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Пассивный комплект дуг или стержней для сезонного укрытия; Самостоятельный конструктивный каркас теплицы, а не мелкая принадлежность. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 2625,
+      "name": "Клумба",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "материал",
+        "декоративная функция",
+        "размер"
+      ],
+      "variants": [
+        {
+          "code": "7326 ... / 3926 ... / 4421 ...",
+          "profile": "P",
+          "when": "Функциональное ограждение клумбы или посадочная емкость",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "6913 ... / 3926 40 000 0 / 6810 99 000 0",
+          "profile": "D",
+          "when": "Самостоятельный предмет интерьерного декора соответствующего вида",
+          "confidence": "средний",
+          "result": "red"
+        },
+        {
+          "code": "6810 ... / 7308 ...",
+          "profile": "C",
+          "when": "Строительный элемент благоустройства, если фактически такого назначения",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Функциональное ограждение клумбы или посадочная емкость; Самостоятельный предмет интерьерного декора соответствующего вида; Строительный элемент благоустройства, если фактически такого назначения. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 2643,
+      "name": "Колышек, скоба садовые",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "материал",
+        "функция",
+        "форма"
+      ],
+      "variants": [
+        {
+          "code": "7317 ... / 7326 ... / 3926 ... / 4421 ...",
+          "profile": "P",
+          "when": "Пассивный садовый колышек или скоба для закрепления растений и укрывного материала",
+          "confidence": "средний",
+          "result": "green"
+        }
+      ],
+      "result": "green",
+      "screeningReason": "Пассивный садовый колышек или скоба для закрепления растений и укрывного материала. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 2646,
+      "name": "Колючая проволока",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "материал",
+        "конструкция",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "7313 ...",
+          "profile": "P",
+          "when": "Обычная колючая проволока из черных металлов для ограждения; не охранное электрическое устройство",
+          "confidence": "средний",
+          "result": "green"
+        }
+      ],
+      "result": "green",
+      "screeningReason": "Обычная колючая проволока из черных металлов для ограждения; не охранное электрическое устройство. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 2649,
+      "name": "Комплект дуг для парника",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "материал",
+        "комплектность",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "7326 ... / 3926 ...",
+          "profile": "P",
+          "when": "Отдельные дуги для сезонного укрытия, не полный парник",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "7308 ... / 9406 ...",
+          "profile": "C",
+          "when": "Каркас или комплект сборной строительной конструкции, если поставляется как такой объект",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Отдельные дуги для сезонного укрытия, не полный парник; Каркас или комплект сборной строительной конструкции, если поставляется как такой объект. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 2656,
+      "name": "Компостер",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "материал",
+        "принцип работы",
+        "электропривод"
+      ],
+      "variants": [
+        {
+          "code": "3926 ... / 7326 ... / 4421 ...",
+          "profile": "P",
+          "when": "Пассивная садовая емкость для компоста, не упаковка",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "3924 90 ...",
+          "profile": "L",
+          "when": "Если классифицируется как хозяйственная емкость",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "8479 ...",
+          "profile": "M",
+          "when": "Механизированный компостер с приводом в области ТР ТС 010",
+          "confidence": "средний",
+          "result": "red"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Пассивная садовая емкость для компоста, не упаковка; Если классифицируется как хозяйственная емкость; Механизированный компостер с приводом в области ТР ТС 010. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 2673,
+      "name": "Кормушка",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "материал",
+        "вид животных",
+        "электропитание"
+      ],
+      "variants": [
+        {
+          "code": "4421 ... / 3926 ... / 7326 ...",
+          "profile": "P",
+          "when": "Пассивная садовая кормушка для птиц без кормового содержимого",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "8436 ...",
+          "profile": "M",
+          "when": "Механизированное устройство для кормления сельскохозяйственных животных",
+          "confidence": "средний",
+          "result": "red"
+        },
+        {
+          "code": "8509 ... / 8479 ...",
+          "profile": "E",
+          "when": "Электронная или автоматическая кормушка иной конструкции",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Пассивная садовая кормушка для птиц без кормового содержимого; Механизированное устройство для кормления сельскохозяйственных животных; Электронная или автоматическая кормушка иной конструкции. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 2691,
+      "name": "Крепление для бордюра",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "материал",
+        "форма",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "7317 ... / 7318 ... / 7326 ... / 3926 ...",
+          "profile": "P",
+          "when": "Пассивный крепеж садового бордюра, без самостоятельной функции",
+          "confidence": "средний",
+          "result": "green"
+        }
+      ],
+      "result": "green",
+      "screeningReason": "Пассивный крепеж садового бордюра, без самостоятельной функции. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 2780,
+      "name": "Мостик садовый декоративный",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "материал",
+        "нагрузка",
+        "детское назначение",
+        "размер"
+      ],
+      "variants": [
+        {
+          "code": "4421 ... / 7326 ... / 3926 ...",
+          "profile": "P",
+          "when": "Миниатюрный декоративный садовый мостик, не несущая конструкция",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "7308 ... / 4418 ...",
+          "profile": "C",
+          "when": "Полноразмерная несущая конструкция для прохода людей",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "9506 ... / 7308 ...",
+          "profile": "K",
+          "when": "Мостик как оборудование детского игрового комплекса в области ТР ЕАЭС 042",
+          "confidence": "средний",
+          "result": "red"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Миниатюрный декоративный садовый мостик, не несущая конструкция; Полноразмерная несущая конструкция для прохода людей; Мостик как оборудование детского игрового комплекса в области ТР ЕАЭС 042. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 2863,
+      "name": "Опора для растений",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "материал",
+        "размер",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "7326 ... / 3926 ... / 4421 ...",
+          "profile": "P",
+          "when": "Пассивная опора, шпалера или держатель для растений, не строительная конструкция",
+          "confidence": "средний",
+          "result": "green"
+        }
+      ],
+      "result": "green",
+      "screeningReason": "Пассивная опора, шпалера или держатель для растений, не строительная конструкция. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 2887,
+      "name": "Парник, теплица",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "материал каркаса и покрытия",
+        "комплектность",
+        "стационарность",
+        "оборудование"
+      ],
+      "variants": [
+        {
+          "code": "9406 ...",
+          "profile": "C",
+          "when": "Готовая сборная теплица или парник; точный код зависит от материала и конструкции",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "7326 ... / 3926 ...",
+          "profile": "P",
+          "when": "Небольшое сезонное укрытие из дуг без признаков сборного здания",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "8436 ... / 8479 ...",
+          "profile": "M",
+          "when": "Если фактически механизированная установка выращивания с самостоятельными функциями",
+          "confidence": "средний",
+          "result": "red"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Готовая сборная теплица или парник; точный код зависит от материала и конструкции; Небольшое сезонное укрытие из дуг без признаков сборного здания; Если фактически механизированная установка выращивания с самостоятельными функциями. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 2928,
+      "name": "Подвязка для растений",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "материал",
+        "вид крепления",
+        "конструкция"
+      ],
+      "variants": [
+        {
+          "code": "5607 ... / 3926 ... / 7312 ...",
+          "profile": "P",
+          "when": "Шнур, клипса или проволочная подвязка, предназначенная только для фиксации растений",
+          "confidence": "средний",
+          "result": "green"
+        }
+      ],
+      "result": "green",
+      "screeningReason": "Шнур, клипса или проволочная подвязка, предназначенная только для фиксации растений. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 2931,
+      "name": "Поддон для воды декоративный",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "материал",
+        "назначение",
+        "контакт с питьевой водой"
+      ],
+      "variants": [
+        {
+          "code": "3926 ... / 7326 ... / 6914 ...",
+          "profile": "P",
+          "when": "Пассивная функциональная садовая емкость для технической воды",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "6913 ... / 6810 99 000 0 / 3926 40 000 0",
+          "profile": "D",
+          "when": "Изделие, идентифицированное как интерьерный декоративный предмет из перечня",
+          "confidence": "средний",
+          "result": "red"
+        },
+        {
+          "code": "3924 ... / 7013 ...",
+          "profile": "L",
+          "when": "Хозяйственная емкость; проверить вид и контакт с водой",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Пассивная функциональная садовая емкость для технической воды; Изделие, идентифицированное как интерьерный декоративный предмет из перечня; Хозяйственная емкость; проверить вид и контакт с водой. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 2972,
+      "name": "Приствольная решетка для дерева",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "материал",
+        "нагрузка",
+        "размер",
+        "способ установки"
+      ],
+      "variants": [
+        {
+          "code": "7326 ... / 3926 ...",
+          "profile": "P",
+          "when": "Легкая защитная решетка вокруг ствола, не несущий строительный элемент",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "7308 ... / 7325 ...",
+          "profile": "C",
+          "when": "Несущая решетка благоустройства для прохода/нагрузок, проверить строительную идентификацию",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Легкая защитная решетка вокруг ствола, не несущий строительный элемент; Несущая решетка благоустройства для прохода/нагрузок, проверить строительную идентификацию. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 2984,
+      "name": "Пугало садовое",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "материал",
+        "назначение",
+        "электричество"
+      ],
+      "variants": [
+        {
+          "code": "3926 ... / 7326 ... / 4421 ...",
+          "profile": "P",
+          "when": "Пассивное функциональное пугало для защиты посадок",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "6307 ...",
+          "profile": "T",
+          "when": "Готовая текстильная фигура, уточнить назначение",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "3926 40 000 0 / 6913 ...",
+          "profile": "D",
+          "when": "Если фактически интерьерная декоративная фигурка",
+          "confidence": "средний",
+          "result": "red"
+        },
+        {
+          "code": "8543 ...",
+          "profile": "E",
+          "when": "Электронный отпугиватель, если фактически такое устройство",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Пассивное функциональное пугало для защиты посадок; Готовая текстильная фигура, уточнить назначение; Если фактически интерьерная декоративная фигурка; Электронный отпугиватель, если фактически такое устройство. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 3029,
+      "name": "Садовый настил",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "материал",
+        "конструкция",
+        "несущая функция",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "4418 ... / 3918 ... / 3925 ...",
+          "profile": "C",
+          "when": "Деревянный или полимерный настил для строительства/благоустройства",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "6810 ...",
+          "profile": "B",
+          "when": "Если идентифицирован как бетонная тротуарная плита",
+          "confidence": "средний",
+          "result": "red"
+        },
+        {
+          "code": "3926 ... / 7326 ...",
+          "profile": "P",
+          "when": "Съемная пассивная садовая решетка, не строительный настил",
+          "confidence": "средний",
+          "result": "green"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Деревянный или полимерный настил для строительства/благоустройства; Если идентифицирован как бетонная тротуарная плита; Съемная пассивная садовая решетка, не строительный настил. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 3054,
+      "name": "Сетка садовая",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "материал",
+        "способ изготовления",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "7314 ... / 3926 ...",
+          "profile": "P",
+          "when": "Металлическая или формованная полимерная садовая сетка для ограждения/опоры без специального назначения",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "5608 ... / 5804 ... / 6005 ...",
+          "profile": "T",
+          "when": "Текстильная сетка или техническое полотно, уточнить область применения",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "9506 ... / 5608 ...",
+          "profile": "K",
+          "when": "Специальное игровое оборудование из сетки в области ТР ЕАЭС 042",
+          "confidence": "средний",
+          "result": "red"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Металлическая или формованная полимерная садовая сетка для ограждения/опоры без специального назначения; Текстильная сетка или техническое полотно, уточнить область применения; Специальное игровое оборудование из сетки в области ТР ЕАЭС 042. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 3068,
+      "name": "Скворечник",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "материал",
+        "обработка",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "4421 ... / 3926 ... / 7326 ...",
+          "profile": "P",
+          "when": "Пустой функциональный домик для птиц без живого содержимого",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "4420 19 000 0 / 3926 40 000 0",
+          "profile": "D",
+          "when": "Самостоятельный предмет интерьерного декора, если не функциональный скворечник",
+          "confidence": "средний",
+          "result": "red"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Пустой функциональный домик для птиц без живого содержимого; Самостоятельный предмет интерьерного декора, если не функциональный скворечник. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 3122,
+      "name": "Табличка садовая",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "материал",
+        "функция",
+        "способ нанесения надписей"
+      ],
+      "variants": [
+        {
+          "code": "8310 ... / 3926 ... / 4911 ...",
+          "profile": "P",
+          "when": "Функциональная информационная табличка для растений или участка",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "3926 40 000 0 / 4420 19 000 0 / 8306 29 ...",
+          "profile": "D",
+          "when": "Интерьерный декоративный предмет соответствующего кода и ОКПД2",
+          "confidence": "средний",
+          "result": "red"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Функциональная информационная табличка для растений или участка; Интерьерный декоративный предмет соответствующего кода и ОКПД2. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 3139,
+      "name": "Термопривод для теплицы",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "принцип действия",
+        "рабочая среда",
+        "давление",
+        "электрика"
+      ],
+      "variants": [
+        {
+          "code": "8412 ... / 8479 ...",
+          "profile": "W",
+          "when": "Термомеханический или гидравлический привод, параметры и самостоятельная функция определяют режим",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "8501 ... / 8479 ... / 9032 ...",
+          "profile": "E",
+          "when": "Электрический привод или контроллер температуры",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "8302 ...",
+          "profile": "P",
+          "when": "Пассивный механический элемент крепления/открывания без приводного узла",
+          "confidence": "средний",
+          "result": "green"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Термомеханический или гидравлический привод, параметры и самостоятельная функция определяют режим; Электрический привод или контроллер температуры; Пассивный механический элемент крепления/открывания без приводного узла. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 3176,
+      "name": "Укрывной материал",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "состав",
+        "плетение",
+        "плотность",
+        "форма",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "5603 ... / 6307 ...",
+          "profile": "T",
+          "when": "Нетканое техническое полотно или готовое текстильное изделие для укрытия",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "3920 ... / 3921 ...",
+          "profile": "C",
+          "when": "Пленка или лист полимера; проверить назначение и обязательные перечни по конкретному материалу",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "6306 ...",
+          "profile": "T",
+          "when": "Готовый укрывной тент, проверить применимость ТР ТС 017",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Нетканое техническое полотно или готовое текстильное изделие для укрытия; Пленка или лист полимера; проверить назначение и обязательные перечни по конкретному материалу; Готовый укрывной тент, проверить применимость ТР ТС 017. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 3187,
+      "name": "Установка для обогрева теплицы",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "теплоноситель",
+        "топливо",
+        "напряжение",
+        "точный код",
+        "ОКПД2"
+      ],
+      "variants": [
+        {
+          "code": "7322 11 000 0 / 7322 19 000 0 / 7322 90 000 9 / 7419 80 000 0 / 7616 99 ... / 8403 10 900 0",
+          "profile": "H",
+          "when": "Если отдельно поставляемый радиатор, отопительный конвектор или котел центрального отопления соответствует точному перечню и ОКПД2 №1630",
+          "confidence": "средний",
+          "result": "red"
+        },
+        {
+          "code": "8516 ...",
+          "profile": "E",
+          "when": "Электрический нагреватель/кабель или тепловентилятор, не входящий в перечень №1630; документы по характеристикам",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "8419 ... / 7321 ... / 8416 ...",
+          "profile": "A",
+          "when": "Установка иного типа, на газе или жидком топливе; проверить конструкцию и соответствующие регламенты",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Если отдельно поставляемый радиатор, отопительный конвектор или котел центрального отопления соответствует точному перечню и ОКПД2 №1630; Электрический нагреватель/кабель или тепловентилятор, не входящий в перечень №1630; документы по характеристикам; Установка иного типа, на газе или жидком топливе; проверить конструкцию и соответствующие регламенты. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 3198,
+      "name": "Фигурка садовая",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "материал",
+        "назначение",
+        "ОКПД2",
+        "наличие подсветки"
+      ],
+      "variants": [
+        {
+          "code": "3926 40 000 0 / 6913 ... / 6810 99 000 0 / 8306 29 ... / 4420 19 000 0",
+          "profile": "D",
+          "when": "Декоративный предмет для дома и интерьера с соответствующим кодом и ОКПД2",
+          "confidence": "средний",
+          "result": "red"
+        },
+        {
+          "code": "3926 ... / 6810 ... / 7326 ...",
+          "profile": "A",
+          "when": "Исключительно ландшафтный или строительный элемент; проверить фактическое назначение и границы перечня",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "code": "9405 ...",
+          "profile": "E",
+          "when": "Изделие с самостоятельной функцией электрического светильника",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Декоративный предмет для дома и интерьера с соответствующим кодом и ОКПД2; Исключительно ландшафтный или строительный элемент; проверить фактическое назначение и границы перечня; Изделие с самостоятельной функцией электрического светильника. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 3212,
+      "name": "Фитомодуль",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "наличие растений",
+        "насос",
+        "материал",
+        "способ монтажа"
+      ],
+      "variants": [
+        {
+          "code": "3926 ... / 7326 ...",
+          "profile": "P",
+          "when": "Пустой функциональный модуль для крепления растений",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "0602 ...",
+          "profile": "V",
+          "when": "Модуль с живыми растениями при идентификации подкарантинной продукции",
+          "confidence": "средний",
+          "result": "red"
+        },
+        {
+          "code": "8424 ... / 8479 ...",
+          "profile": "M",
+          "when": "Механизированная система выращивания с орошением",
+          "confidence": "средний",
+          "result": "red"
+        },
+        {
+          "code": "6702 ...",
+          "profile": "D",
+          "when": "Если фактически искусственные цветы, листья и их части для интерьера",
+          "confidence": "средний",
+          "result": "red"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Пустой функциональный модуль для крепления растений; Модуль с живыми растениями при идентификации подкарантинной продукции; Механизированная система выращивания с орошением; Если фактически искусственные цветы, листья и их части для интерьера. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 3213,
+      "name": "Фитостена",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "живые или искусственные растения",
+        "насос",
+        "конструкция",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "6702 ...",
+          "profile": "D",
+          "when": "Искусственная растительная композиция из цветов/листьев, соответствующая перечню декора",
+          "confidence": "средний",
+          "result": "red"
+        },
+        {
+          "code": "0602 ...",
+          "profile": "V",
+          "when": "Живые растения в составе фитостены; проверить карантинный режим при ввозе",
+          "confidence": "средний",
+          "result": "red"
+        },
+        {
+          "code": "8424 ... / 8479 ...",
+          "profile": "M",
+          "when": "Автоматизированная установка вертикального озеленения",
+          "confidence": "средний",
+          "result": "red"
+        },
+        {
+          "code": "3926 ... / 7326 ...",
+          "profile": "P",
+          "when": "Пустая пассивная основа для растений",
+          "confidence": "средний",
+          "result": "green"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Искусственная растительная композиция из цветов/листьев, соответствующая перечню декора; Живые растения в составе фитостены; проверить карантинный режим при ввозе; Автоматизированная установка вертикального озеленения; Пустая пассивная основа для растений. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 3218,
+      "name": "Флюгер",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "материал",
+        "назначение",
+        "измерительная функция"
+      ],
+      "variants": [
+        {
+          "code": "7326 ... / 3926 ...",
+          "profile": "P",
+          "when": "Пассивный указатель направления ветра для сада без регулируемой измерительной функции",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "8306 29 ... / 3926 40 000 0",
+          "profile": "D",
+          "when": "Интерьерный декоративный предмет соответствующего вида",
+          "confidence": "средний",
+          "result": "red"
+        },
+        {
+          "code": "9015 ...",
+          "profile": "A",
+          "when": "Метеорологический измерительный прибор; проверить метрологический режим",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Пассивный указатель направления ветра для сада без регулируемой измерительной функции; Интерьерный декоративный предмет соответствующего вида; Метеорологический измерительный прибор; проверить метрологический режим. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 3222,
+      "name": "Фонтан садовый",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "насос",
+        "напряжение",
+        "материал",
+        "комплектность"
+      ],
+      "variants": [
+        {
+          "code": "8413 ...",
+          "profile": "N",
+          "when": "Насос, поставляемый отдельно или комплект, классифицируемый как насосное оборудование",
+          "confidence": "средний",
+          "result": "red"
+        },
+        {
+          "code": "8479 ... / 8424 ...",
+          "profile": "M",
+          "when": "Готовая механизированная фонтанная установка в области ТР ТС 010",
+          "confidence": "средний",
+          "result": "red"
+        },
+        {
+          "code": "6913 ... / 6810 99 000 0",
+          "profile": "D",
+          "when": "Пассивный интерьерный декоративный предмет из перечня, не насосная установка",
+          "confidence": "средний",
+          "result": "red"
+        },
+        {
+          "code": "6810 ... / 7326 ...",
+          "profile": "C",
+          "when": "Стационарная ландшафтная конструкция без оборудования",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Насос, поставляемый отдельно или комплект, классифицируемый как насосное оборудование; Готовая механизированная фонтанная установка в области ТР ТС 010; Пассивный интерьерный декоративный предмет из перечня, не насосная установка; Стационарная ландшафтная конструкция без оборудования. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 3224,
+      "name": "Форма для выращивания овощей",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "материал",
+        "конструкция",
+        "назначение",
+        "контакт с пищей"
+      ],
+      "variants": [
+        {
+          "code": "3926 ... / 7326 ...",
+          "profile": "P",
+          "when": "Специализированная пассивная формовочная оболочка для выращивания плодов, не кухонная посуда",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "3924 ... / 6912 ...",
+          "profile": "L",
+          "when": "Если фактически хозяйственная емкость или изделие для пищевого контакта; проверить санитарные требования и маркировку",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Специализированная пассивная формовочная оболочка для выращивания плодов, не кухонная посуда; Если фактически хозяйственная емкость или изделие для пищевого контакта; проверить санитарные требования и маркировку. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 3228,
+      "name": "Форточка для теплицы",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "материал",
+        "комплектность",
+        "привод",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "7308 ... / 7610 ... / 3925 ...",
+          "profile": "C",
+          "when": "Оконная часть теплицы; проверить, относится ли к оконным блокам разделов 35/45 ПП №2425, не по одному коду",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "8302 ...",
+          "profile": "P",
+          "when": "Пассивная сменная петля или фурнитура, если поставляется отдельно",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "8479 ... / 8501 ...",
+          "profile": "E",
+          "when": "Форточка с самостоятельным автоматическим приводом",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Оконная часть теплицы; проверить, относится ли к оконным блокам разделов 35/45 ПП №2425, не по одному коду; Пассивная сменная петля или фурнитура, если поставляется отдельно; Форточка с самостоятельным автоматическим приводом. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 3235,
+      "name": "Фундамент для теплицы",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "материал",
+        "вид",
+        "несущая функция",
+        "комплектность"
+      ],
+      "variants": [
+        {
+          "code": "6810 ... / 7308 ... / 4418 ...",
+          "profile": "C",
+          "when": "Фундаментное строительное изделие или несущая рама; проверить конкретную продукцию ПП №2425",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "7326 ... / 3926 ...",
+          "profile": "P",
+          "when": "Легкие анкеры или подставки для сезонного парника, не фундаментная строительная конструкция",
+          "confidence": "средний",
+          "result": "green"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Фундаментное строительное изделие или несущая рама; проверить конкретную продукцию ПП №2425; Легкие анкеры или подставки для сезонного парника, не фундаментная строительная конструкция. Требования относятся к фактическому сценарию."
+    },
+    {
+      "id": 3278,
+      "name": "Штекер садовый",
+      "subcategory": "Садовый декор и теплицы",
+      "influences": [
+        "материал",
+        "назначение",
+        "электрические контакты",
+        "декоративность"
+      ],
+      "variants": [
+        {
+          "code": "7326 ... / 3926 ... / 4421 ...",
+          "profile": "P",
+          "when": "Функциональный садовый колышек/маркер для установки в грунт",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "8306 29 ... / 3926 40 000 0 / 6913 ...",
+          "profile": "D",
+          "when": "Предмет интерьерного декора соответствующего вида",
+          "confidence": "средний",
+          "result": "red"
+        },
+        {
+          "code": "8536 ...",
+          "profile": "E",
+          "when": "Если под названием фактически электрический соединитель; проверить напряжение и маркировку",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Функциональный садовый колышек/маркер для установки в грунт; Предмет интерьерного декора соответствующего вида; Если под названием фактически электрический соединитель; проверить напряжение и маркировку. Требования относятся к фактическому сценарию."
+    }
+  ]
+}
