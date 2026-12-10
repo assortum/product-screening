@@ -275,6 +275,56 @@
       "title": "ТР ЕАЭС 053/2026, пункты 3–4 и 31–35",
       "authority": "ЕЭК, текст НПА",
       "url": "https://www.alta.ru/tamdoc/26sr0065/"
+    },
+    "plant-318-current": {
+      "title": "Решение КТС №318, перечень подкарантинной продукции, изменения с 28.10.2026",
+      "authority": "ЕЭК, текст НПА",
+      "url": "https://www.alta.ru/tamdoc/10sr0318/"
+    },
+    "plant-206-art22": {
+      "title": "206-ФЗ, статья 22 — ввоз подкарантинной продукции",
+      "authority": "Российская Федерация, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_165795/b3b1faa7da5a1387e74806ebfb04f364cf3c8339/"
+    },
+    "plant-454": {
+      "title": "454-ФЗ о семеноводстве, действующая редакция",
+      "authority": "Российская Федерация, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_405425/"
+    },
+    "plant-454-art16": {
+      "title": "454-ФЗ, статья 16 — оборотоспособность семян",
+      "authority": "Российская Федерация, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_405425/f80b6b63a025659358ef7dfb5212438449fd41c3/"
+    },
+    "plant-454-art17": {
+      "title": "454-ФЗ, статья 17 — реализация и транспортировка",
+      "authority": "Российская Федерация, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_405425/7f1e7105b5125c4967a338fd710325a0e61d5c51/"
+    },
+    "plant-454-art21": {
+      "title": "454-ФЗ, статья 21 — ФГИС семеноводства",
+      "authority": "Российская Федерация, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_405425/321b6cd44073c7a60b8e02c3a58a6dd935efa109/"
+    },
+    "plant-454-art22": {
+      "title": "454-ФЗ, статья 22 — импорт и экспорт семян сельскохозяйственных растений",
+      "authority": "Российская Федерация, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_405425/fd919a2a466512cc344fb643184dfb6f4f5f03bc/"
+    },
+    "plant-3835": {
+      "title": "Распоряжение №3835-р — перечень родов и видов сельскохозяйственных растений",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_433832/"
+    },
+    "plant-347": {
+      "title": "Приказ Минсельхоза №347 — порядок реализации, транспортировки, ярлыки семян",
+      "authority": "Минсельхоз РФ, текст НПА",
+      "url": "https://base.garant.ru/406870094/"
+    },
+    "plant-letter-2024": {
+      "title": "Письмо Минсельхоза №19/3457 от 28.05.2024 — пакетированные семена и декоративные культуры",
+      "authority": "Минсельхоз РФ",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_480106/"
     }
   }
 }
