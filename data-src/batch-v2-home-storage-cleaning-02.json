@@ -1,0 +1,2151 @@
+{
+  "schemaVersion": 2,
+  "batchId": "home-storage-cleaning-02",
+  "checkedAt": "2026-12-10",
+  "mainCategory": "Дом и сад",
+  "sources": {
+    "home-pp1374-list": {
+      "title": "ПП РФ №1374 — приложение, перечень товаров и исключения",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://klerk.systems/docs/pp_1374_2026-10-21/article/10/"
+    },
+    "home-pp1374-scope": {
+      "title": "Какие товары для дома подлежат маркировке, 23.11.2026",
+      "authority": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/Tovary-dlya-doma/kakie-tovary-podlezhat-obyazatelnoy-markirovke-tovary-dlya-doma"
+    },
+    "home-experiment-2026": {
+      "title": "Эксперимент по товарам для дома и интерьера до 28.02.2027",
+      "authority": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnyegruppy/obschie-voprosy-gis/eksperiment-po-markirovke-otdelnykh-vidov-tovarov-dlya-doma-i-interera"
+    },
+    "home-pp2425-plastic": {
+      "title": "ПП РФ №2425, раздел 11.1 — изделия из пластмасс",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_405516/855f799a9061fba83a54ef04db4b0ef6587c021a/"
+    },
+    "home-pp2425-brush": {
+      "title": "ПП РФ №2425, раздел 60 — щетинно-щеточные изделия",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_405516/2ef8da53bead7035823773a6da6d9261e8a416e2/"
+    },
+    "home-packaging-text": {
+      "title": "ТР ТС 005/2011, редакция с изменениями от 06.09.2024",
+      "authority": "Технический регламент Таможенного союза",
+      "url": "https://kodeks.karelia.ru/api/show/902299529"
+    },
+    "home-gloves-list": {
+      "title": "Распоряжение №792-р, товары легкой промышленности",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_297114/b36ff3104d9111afe66da37efefee9e230d21317/"
+    },
+    "home-gloves-tnved": {
+      "title": "ТН ВЭД ЕАЭС, позиция 4015",
+      "authority": "ЕЭК, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_397176/bc8d339e7931c7ec412e4bda90be6066f059edf0/"
+    },
+    "home-gloves-okpd": {
+      "title": "ОКПД2 — раздел 22, резиновые и пластмассовые изделия",
+      "authority": "Росстандарт, текст классификатора",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_163703/13448d31a27d6e958845fb24a48493a8f92e6996/"
+    },
+    "home-marking-792r": {
+      "title": "Перечень маркируемых товаров по распоряжению №792-р",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_297114/"
+    },
+    "home-tnved-80": {
+      "title": "ТН ВЭД ЕАЭС, Решение Совета ЕЭК №80",
+      "authority": "ЕЭК, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_397176/"
+    },
+    "home-pp2425-full": {
+      "title": "ПП РФ №2425, перечни обязательной оценки, ред. 23.04.2026",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_405516/"
+    },
+    "home-legprom-text": {
+      "title": "ТР ТС 017/2011, Решение КТС №876 с изменениями",
+      "authority": "ЕЭК, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_124672/b4218ec6175e52056662860d9627df114d71bb83/"
+    },
+    "home-chem-marking": {
+      "title": "Парфюмерия, косметика и бытовая химия, перечень №792-р",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_297114/9bc87ac107dab09d4451721d93efc4fbc7608cd6/"
+    }
+  },
+  "profiles": {
+    "passive": {
+      "result": "green",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "none",
+        "items": [],
+        "basis": "Описанный пассивный аксессуар не является готовой упаковкой, мебелью, посудой, изделием с защитной функцией или товаром из перечней маркировки.",
+        "refusalLetter": "Вероятно возможно после окончательной идентификации"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026"
+      ]
+    },
+    "check": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "items": [
+          {
+            "type": "other",
+            "label": "Уточнить назначение, материал, конструкцию и обязательные перечни"
+          }
+        ],
+        "basis": "Без характеристик нельзя подтвердить отсутствие обязательной оценки и маркировки.",
+        "refusalLetter": "Не подтверждено до уточнения товара"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026"
+      ]
+    },
+    "future": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "no",
+          "label": "Обязательная маркировка по ПП №1374 ещё не началась"
+        },
+        "future": {
+          "status": "yes",
+          "label": "С 01.04.2027 при совпадении кода, ОКПД2, вида товара и отсутствии исключений ПП №1374",
+          "date": "2027-04-01"
+        },
+        "experiment": {
+          "status": "yes",
+          "label": "При включении в перечень ПП №1458; добровольный эксперимент до 28.02.2027",
+          "date": "2027-02-28"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "items": [
+          {
+            "type": "other",
+            "label": "Проверить обязательную оценку по конкретному виду изделия, отдельно от ЧЗ"
+          }
+        ],
+        "basis": "Будущая обязательная маркировка установлена для данного сценария; не означает обязательную маркировку сегодня.",
+        "refusalLetter": "Не заменяет обязательное требование"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026",
+        "home-pp1374-scope"
+      ]
+    },
+    "plastic": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "no",
+          "label": "Обязательная маркировка по ПП №1374 ещё не началась"
+        },
+        "future": {
+          "status": "yes",
+          "label": "С 01.04.2027 при совпадении кода, ОКПД2, вида товара и отсутствии исключений ПП №1374",
+          "date": "2027-04-01"
+        },
+        "experiment": {
+          "status": "yes",
+          "label": "При включении в перечень ПП №1458; добровольный эксперимент до 28.02.2027",
+          "date": "2027-02-28"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "items": [
+          {
+            "type": "declaration",
+            "label": "Декларация по разделу 11.1 ПП №2425 при идентификации как указанная в перечне пластиковая кухонная или хозяйственная принадлежность"
+          }
+        ],
+        "basis": "Сценарий совпадения с разделом 11.1 и перечнем ПП №1374; не распространяется автоматически на все изделия 3924.",
+        "refusalLetter": "Не заменяет обязательное требование"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026",
+        "home-pp2425-plastic",
+        "home-pp1374-scope"
+      ]
+    },
+    "plasticcheck": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "items": [
+          {
+            "type": "other",
+            "label": "Проверить вид изделия по разделу 11.1 ПП №2425 и соответствие перечням №1458/1374"
+          }
+        ],
+        "basis": "Код 3924/3926 сам по себе не устанавливает ни декларирование, ни маркировку.",
+        "refusalLetter": "Не подтверждено до уточнения товара"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026",
+        "home-pp2425-plastic"
+      ]
+    },
+    "pack": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "items": [
+          {
+            "type": "declaration",
+            "label": "Декларация ТР ТС 005/2011 для готовой упаковки, выпускаемой в обращение"
+          }
+        ],
+        "basis": "Готовая транспортная или потребительская упаковка в области ТР ТС 005; отличать от материала для изготовления упаковки.",
+        "refusalLetter": "Не заменяет обязательное требование"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026",
+        "home-packaging-text"
+      ]
+    },
+    "packcheck": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "items": [
+          {
+            "type": "other",
+            "label": "Установить является ли изделие готовой упаковкой или упаковочным материалом; проверить ТР ТС 005/2011"
+          }
+        ],
+        "basis": "Материал для производства упаковки не тождествен готовой упаковке; розничные пленки для упаковки могут входить в область регламента.",
+        "refusalLetter": "Не подтверждено до уточнения товара"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026",
+        "home-packaging-text"
+      ]
+    },
+    "furniture": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "items": [
+          {
+            "type": "declaration",
+            "label": "Декларация ТР ТС 025/2012 для бытовой мебели (не детской)"
+          }
+        ],
+        "basis": "Готовая мебель, не самостоятельная принадлежность.",
+        "refusalLetter": "Не заменяет обязательное требование"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026",
+        "st-furniture-2026"
+      ]
+    },
+    "textile": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "items": [
+          {
+            "type": "other",
+            "label": "Проверить ТР ТС 017/2011, область применения для готового текстильного/галантерейного изделия, исключения и перечень ЧЗ"
+          }
+        ],
+        "basis": "Технические и упаковочные изделия отличать от готовой продукции легкой промышленности.",
+        "refusalLetter": "Не подтверждено до уточнения товара"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026",
+        "tr-ts-017",
+        "home-legprom-text"
+      ]
+    },
+    "bag": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "items": [
+          {
+            "type": "declaration",
+            "label": "Декларация ТР ТС 017/2011 при идентификации как взрослая кожгалантерея"
+          }
+        ],
+        "basis": "Готовое изделие кожгалантереи; маркировка проверяется отдельно.",
+        "refusalLetter": "Не заменяет обязательное требование"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026",
+        "tr-ts-017",
+        "home-legprom-text"
+      ]
+    },
+    "electric": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "items": [
+          {
+            "type": "other",
+            "label": "Определить форму оценки по ТР ТС 020/2011, 004/2011 при соответствующем напряжении, 010/2011 или ТР ЕАЭС 037/2016 при применимости"
+          }
+        ],
+        "basis": "Активный электроприбор; наличие двигателя и питания определяет применимость регламентов.",
+        "refusalLetter": "Не заменяет обязательное требование"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026",
+        "tr-ts-004",
+        "tr-ts-020",
+        "tr-ts-010",
+        "st-radio-2026"
+      ]
+    },
+    "excludedSponge": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "items": [
+          {
+            "type": "other",
+            "label": "Проверить состав и раздел 11.1 ПП №2425; пропитка требует отдельной оценки"
+          }
+        ],
+        "basis": "Хозяйственные и гигиенические губки исключены из будущего перечня 3924900009 (примечание 2). Это не доказывает отсутствие других требований или экспериментальной области.",
+        "refusalLetter": "Не подтверждено до уточнения товара"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026",
+        "home-pp2425-plastic"
+      ]
+    },
+    "glove": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "items": [
+          {
+            "type": "other",
+            "label": "Проверить назначение и область ТР ТС 019/2011; код ОКПД2 22.19.60.114 и наименование не тождественны профессиональным перчаткам"
+          }
+        ],
+        "basis": "ПП №2129 охватывает профессиональные перчатки по установленным кодам. Бытовой код 4015190000 сам по себе не подтверждает включение; необходима идентификация.",
+        "refusalLetter": "Не подтверждено до уточнения товара"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026",
+        "home-gloves-list",
+        "home-gloves-tnved",
+        "home-gloves-okpd",
+        "tr-ts-019"
+      ]
+    },
+    "ppe": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "yes"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "items": [
+          {
+            "type": "other",
+            "label": "Сертификат или декларация по ТР ТС 019/2011 в зависимости от класса риска"
+          }
+        ],
+        "basis": "Профессиональные защитные перчатки при совпадении ТН ВЭД, ОКПД2 и наименования в перечне легпрома с 01.03.2026.",
+        "refusalLetter": "Не заменяет обязательное требование"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026",
+        "home-gloves-list",
+        "tr-ts-019"
+      ]
+    },
+    "chemical": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "items": [
+          {
+            "type": "other",
+            "label": "Уточнить состав пропитки или моющего средства, санитарные и обязательные требования"
+          }
+        ],
+        "basis": "Если изделие содержит отдельное моющее или дезинфицирующее средство, применимость ЧЗ определяется по химическому товару и перечню, а не только по принадлежности.",
+        "refusalLetter": "Не подтверждено до уточнения товара"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026",
+        "home-chem-marking"
+      ]
+    },
+    "brush": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "no",
+          "label": "Обязательная маркировка по ПП №1374 ещё не началась"
+        },
+        "future": {
+          "status": "yes",
+          "label": "С 01.04.2027 при совпадении кода, ОКПД2, вида товара и отсутствии исключений ПП №1374",
+          "date": "2027-04-01"
+        },
+        "experiment": {
+          "status": "yes",
+          "label": "При включении в перечень ПП №1458; добровольный эксперимент до 28.02.2027",
+          "date": "2027-02-28"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "items": [
+          {
+            "type": "other",
+            "label": "Уточнить раздел 11.1 ПП №2425 для пластмассовой хозяйственной утвари; раздел 60.1 относится к взрослым зубным щеткам"
+          }
+        ],
+        "basis": "Готовая бытовая щетка/метла 9603100000 или 960390 при совпадении вида и ОКПД2; ЧЗ с 01.04.2027.",
+        "refusalLetter": "Не заменяет обязательное требование"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026",
+        "home-pp2425-brush",
+        "home-pp2425-plastic",
+        "home-pp1374-scope"
+      ]
+    }
+  },
+  "products": [
+    {
+      "id": 2481,
+      "subcategory": "Хранение вещей",
+      "name": "Гофролист",
+      "influences": [
+        "материал",
+        "форма поставки",
+        "упаковочная функция"
+      ],
+      "screeningReason": "Гофрированный картон в листах как материал; Если фактически готовая складная упаковка. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "packcheck",
+          "code": "4808 10 ...",
+          "when": "Гофрированный картон в листах как материал",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "pack",
+          "code": "4819 ...",
+          "when": "Если фактически готовая складная упаковка",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 2519,
+      "subcategory": "Хранение вещей",
+      "name": "Диспенсер для стрейч пленки",
+      "influences": [
+        "привод",
+        "конструкция"
+      ],
+      "screeningReason": "Ручной держатель рулона без привода; Механизированный упаковщик. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "3926 90 ... / 7326 90 ...",
+          "when": "Ручной держатель рулона без привода",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "electric",
+          "code": "8422 ...",
+          "when": "Механизированный упаковщик",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 2521,
+      "subcategory": "Хранение вещей",
+      "name": "Диспенсер упаковочной ленты",
+      "influences": [
+        "привод",
+        "механизм резки"
+      ],
+      "screeningReason": "Ручной держатель с резаком; Автоматизированное упаковочное устройство. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "8472 ... / 3926 90 ...",
+          "when": "Ручной держатель с резаком",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "electric",
+          "code": "8422 ...",
+          "when": "Автоматизированное упаковочное устройство",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 2576,
+      "subcategory": "Хранение вещей",
+      "name": "Защитный уголок для перевозки",
+      "influences": [
+        "материал",
+        "самостоятельная упаковочная функция"
+      ],
+      "screeningReason": "Отдельный защитный элемент упаковки; Готовая упаковочная конструкция для перевозки. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "packcheck",
+          "code": "4823 ... / 3926 90 ...",
+          "when": "Отдельный защитный элемент упаковки",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "pack",
+          "code": "4819 ... / 3923 ...",
+          "when": "Готовая упаковочная конструкция для перевозки",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 2577,
+      "subcategory": "Хранение вещей",
+      "name": "Защитный уголок для стекла, зеркала",
+      "influences": [
+        "материал",
+        "назначение"
+      ],
+      "screeningReason": "Съемный защитный уголок при эксплуатации; Элемент транспортной упаковки. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "3926 90 ... / 4016 ...",
+          "when": "Съемный защитный уголок при эксплуатации",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "packcheck",
+          "code": "3923 ... / 4823 ...",
+          "when": "Элемент транспортной упаковки",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 2587,
+      "subcategory": "Хранение вещей",
+      "name": "Инкассаторский мешок",
+      "influences": [
+        "материал",
+        "назначение",
+        "пломбирование"
+      ],
+      "screeningReason": "Технический мешок для перевозки ценностей; Многоразовая сумка типа кожгалантереи; Готовый одноразовый сейф-пакет для транспортировки. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "textile",
+          "code": "6305 ... / 6307 ...",
+          "when": "Технический мешок для перевозки ценностей",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "bag",
+          "code": "4202 ...",
+          "when": "Многоразовая сумка типа кожгалантереи",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "pack",
+          "code": "3923 ...",
+          "when": "Готовый одноразовый сейф-пакет для транспортировки",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 2614,
+      "subcategory": "Хранение вещей",
+      "name": "Картонные втулки",
+      "influences": [
+        "функция",
+        "материал"
+      ],
+      "screeningReason": "Втулки для намотки как упаковочный компонент; Отдельный технический сердечник, не готовая упаковка. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "packcheck",
+          "code": "4822 ...",
+          "when": "Втулки для намотки как упаковочный компонент",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "passive",
+          "code": "4822 ...",
+          "when": "Отдельный технический сердечник, не готовая упаковка",
+          "confidence": "низкий",
+          "result": "green"
+        }
+      ]
+    },
+    {
+      "id": 2626,
+      "subcategory": "Хранение вещей",
+      "name": "Ключница настенная",
+      "influences": [
+        "материал",
+        "размер",
+        "функция"
+      ],
+      "screeningReason": "Простой настенный держатель ключей; Декоративная ключница из соответствующего материала и ОКПД2 в перечне интерьера; Готовый шкафчик для ключей как мебель. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "7326 90 ... / 3926 90 ...",
+          "when": "Простой настенный держатель ключей",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "future",
+          "code": "4420 19 000 0 / 3926 40 000 0",
+          "when": "Декоративная ключница из соответствующего материала и ОКПД2 в перечне интерьера",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "furniture",
+          "code": "9403 ...",
+          "when": "Готовый шкафчик для ключей как мебель",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 2672,
+      "subcategory": "Хранение вещей",
+      "name": "Корзина для хранения",
+      "influences": [
+        "материал",
+        "назначение",
+        "ОКПД2"
+      ],
+      "screeningReason": "Пластиковая хозяйственная корзина, уточнить полное совпадение перечней; Плетеная интерьерная корзина в перечне ПП №1374; Проволочная корзина общего назначения вне перечисленных видов. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "plasticcheck",
+          "code": "3924 90 ...",
+          "when": "Пластиковая хозяйственная корзина, уточнить полное совпадение перечней",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "future",
+          "code": "4602 ...",
+          "when": "Плетеная интерьерная корзина в перечне ПП №1374",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "passive",
+          "code": "7326 90 ...",
+          "when": "Проволочная корзина общего назначения вне перечисленных видов",
+          "confidence": "низкий",
+          "result": "green"
+        }
+      ]
+    },
+    {
+      "id": 2678,
+      "subcategory": "Хранение вещей",
+      "name": "Коробка для хранения",
+      "influences": [
+        "материал",
+        "упаковка или хранение",
+        "назначение"
+      ],
+      "screeningReason": "Коробка для упаковки товара; Многоразовый хозяйственный короб; Готовый текстильный короб. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "pack",
+          "code": "4819 ... / 3923 ...",
+          "when": "Коробка для упаковки товара",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "plasticcheck",
+          "code": "3924 90 ...",
+          "when": "Многоразовый хозяйственный короб",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "textile",
+          "code": "6307 ...",
+          "when": "Готовый текстильный короб",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 2685,
+      "subcategory": "Хранение вещей",
+      "name": "Кофр для хранения вещей",
+      "influences": [
+        "материал",
+        "жесткость",
+        "назначение"
+      ],
+      "screeningReason": "Текстильный кофр для хранения; Готовый футляр соответствующей конструкции; Жесткий хозяйственный контейнер. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "textile",
+          "code": "6307 ...",
+          "when": "Текстильный кофр для хранения",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "bag",
+          "code": "4202 ...",
+          "when": "Готовый футляр соответствующей конструкции",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "plasticcheck",
+          "code": "3924 90 ...",
+          "when": "Жесткий хозяйственный контейнер",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 2706,
+      "subcategory": "Хранение вещей",
+      "name": "Крышка для ящика",
+      "influences": [
+        "материал",
+        "тип ящика",
+        "назначение"
+      ],
+      "screeningReason": "Отдельная запасная крышка бытового ящика, не укупорка упаковки; Укупорочное средство готовой упаковки. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "3926 90 ... / 7326 ...",
+          "when": "Отдельная запасная крышка бытового ящика, не укупорка упаковки",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "pack",
+          "code": "3923 50 ...",
+          "when": "Укупорочное средство готовой упаковки",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 2771,
+      "subcategory": "Хранение вещей",
+      "name": "Мешок для хранения",
+      "influences": [
+        "материал",
+        "назначение",
+        "упаковочная функция"
+      ],
+      "screeningReason": "Многоразовый текстильный мешок; Готовый упаковочный мешок; Сумка-футляр. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "textile",
+          "code": "6305 ... / 6307 ...",
+          "when": "Многоразовый текстильный мешок",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "pack",
+          "code": "3923 ... / 4819 ...",
+          "when": "Готовый упаковочный мешок",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "bag",
+          "code": "4202 ...",
+          "when": "Сумка-футляр",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 2773,
+      "subcategory": "Хранение вещей",
+      "name": "Мини бар",
+      "influences": [
+        "охлаждение",
+        "конструкция",
+        "назначение"
+      ],
+      "screeningReason": "Барный шкаф без охлаждения; Холодильный мини-бар; Небольшой декоративный футляр без признаков мебели. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "furniture",
+          "code": "9403 ...",
+          "when": "Барный шкаф без охлаждения",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "electric",
+          "code": "8418 ...",
+          "when": "Холодильный мини-бар",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "check",
+          "code": "4420 ...",
+          "when": "Небольшой декоративный футляр без признаков мебели",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 2839,
+      "subcategory": "Хранение вещей",
+      "name": "Насос для вакуумных пакетов",
+      "influences": [
+        "привод",
+        "мощность",
+        "питание"
+      ],
+      "screeningReason": "Ручной вакуумный насос; проверить конструкцию и применимость ТР ТС 010; Электрический вакуумный насос. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "check",
+          "code": "8414 20 ...",
+          "when": "Ручной вакуумный насос; проверить конструкцию и применимость ТР ТС 010",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "electric",
+          "code": "8414 ...",
+          "when": "Электрический вакуумный насос",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 2868,
+      "subcategory": "Хранение вещей",
+      "name": "Органайзер для хранения вещей",
+      "influences": [
+        "материал",
+        "форма",
+        "назначение"
+      ],
+      "screeningReason": "Пластиковый бытовой органайзер; Текстильный или галантерейный органайзер; Простой разделитель или техническая вставка. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "plasticcheck",
+          "code": "3924 90 ...",
+          "when": "Пластиковый бытовой органайзер",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "textile",
+          "code": "6307 ... / 4202 ...",
+          "when": "Текстильный или галантерейный органайзер",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "passive",
+          "code": "3926 90 ...",
+          "when": "Простой разделитель или техническая вставка",
+          "confidence": "низкий",
+          "result": "green"
+        }
+      ]
+    },
+    {
+      "id": 2945,
+      "subcategory": "Хранение вещей",
+      "name": "Подставка для обуви",
+      "influences": [
+        "материал",
+        "габариты",
+        "установка"
+      ],
+      "screeningReason": "Напольная полка или этажерка-мебель; Компактная вставка-подставка для пары обуви. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "furniture",
+          "code": "9403 ...",
+          "when": "Напольная полка или этажерка-мебель",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "passive",
+          "code": "3926 90 ... / 7326 ...",
+          "when": "Компактная вставка-подставка для пары обуви",
+          "confidence": "низкий",
+          "result": "green"
+        }
+      ]
+    },
+    {
+      "id": 2948,
+      "subcategory": "Хранение вещей",
+      "name": "Подставка для украшений",
+      "influences": [
+        "материал",
+        "конструкция",
+        "декоративное назначение"
+      ],
+      "screeningReason": "Функциональный держатель без декоративной классификации; Интерьерная декоративная подставка при совпадении перечня. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "3926 90 ... / 7326 ...",
+          "when": "Функциональный держатель без декоративной классификации",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "future",
+          "code": "3926 40 000 0 / 6913 ... / 8306 29 ...",
+          "when": "Интерьерная декоративная подставка при совпадении перечня",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 2994,
+      "subcategory": "Хранение вещей",
+      "name": "Рамка для складывания одежды",
+      "influences": [
+        "материал",
+        "принцип работы"
+      ],
+      "screeningReason": "Пассивная складная пластмассовая рамка-шаблон, не рама для картины. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "green",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "3926 90 ...",
+          "when": "Пассивная складная пластмассовая рамка-шаблон, не рама для картины",
+          "confidence": "низкий",
+          "result": "green"
+        }
+      ]
+    },
+    {
+      "id": 2997,
+      "subcategory": "Хранение вещей",
+      "name": "Рейлинг для кухни, ванной",
+      "influences": [
+        "материал",
+        "назначение",
+        "тип монтажа"
+      ],
+      "screeningReason": "Пассивная крепежная штанга с креплениями; Готовая кухонная или санитарная принадлежность; проверить ПП №2425 и №1374. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "8302 ... / 7326 90 ...",
+          "when": "Пассивная крепежная штанга с креплениями",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "check",
+          "code": "7323 ... / 3924 ...",
+          "when": "Готовая кухонная или санитарная принадлежность; проверить ПП №2425 и №1374",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3083,
+      "subcategory": "Хранение вещей",
+      "name": "Соединитель для рейлинга",
+      "influences": [
+        "материал",
+        "тип соединения"
+      ],
+      "screeningReason": "Отдельный механический соединитель, не готовый рейлинг. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "green",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "8302 ... / 7326 ... / 3926 ...",
+          "when": "Отдельный механический соединитель, не готовый рейлинг",
+          "confidence": "низкий",
+          "result": "green"
+        }
+      ]
+    },
+    {
+      "id": 3181,
+      "subcategory": "Хранение вещей",
+      "name": "Упаковочная пленка",
+      "influences": [
+        "материал",
+        "фасовка",
+        "назначение"
+      ],
+      "screeningReason": "Пленка как сырьевой материал; Готовая упаковочная пленка розничного назначения в области ТР ТС 005. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "packcheck",
+          "code": "3920 ... / 3921 ...",
+          "when": "Пленка как сырьевой материал",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "pack",
+          "code": "3920 ... / 3921 ...",
+          "when": "Готовая упаковочная пленка розничного назначения в области ТР ТС 005",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3182,
+      "subcategory": "Хранение вещей",
+      "name": "Упаковочный наполнитель",
+      "influences": [
+        "материал",
+        "форма",
+        "назначение"
+      ],
+      "screeningReason": "Стружка, бумажный или полимерный материал для заполнения пустот; Готовая защитная упаковка, если соответствует определению. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "packcheck",
+          "code": "4823 ... / 3926 ... / 4405 ...",
+          "when": "Стружка, бумажный или полимерный материал для заполнения пустот",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "pack",
+          "code": "3923 ...",
+          "when": "Готовая защитная упаковка, если соответствует определению",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3183,
+      "subcategory": "Хранение вещей",
+      "name": "Упаковочный пакет",
+      "influences": [
+        "материал",
+        "назначение"
+      ],
+      "screeningReason": "Готовый упаковочный пакет, выпускаемый отдельно в обращение. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "red",
+      "variants": [
+        {
+          "profile": "pack",
+          "code": "3923 21 ... / 3923 29 ... / 4819 ...",
+          "when": "Готовый упаковочный пакет, выпускаемый отдельно в обращение",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3259,
+      "subcategory": "Хранение вещей",
+      "name": "Чехол для обуви",
+      "influences": [
+        "материал",
+        "конструкция",
+        "функция"
+      ],
+      "screeningReason": "Чехол для хранения обуви, не изделие для ношения; Готовая сумка-футляр для обуви; Готовый одноразовый упаковочный чехол. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "textile",
+          "code": "6307 ...",
+          "when": "Чехол для хранения обуви, не изделие для ношения",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "bag",
+          "code": "4202 ...",
+          "when": "Готовая сумка-футляр для обуви",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "pack",
+          "code": "3923 ...",
+          "when": "Готовый одноразовый упаковочный чехол",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3260,
+      "subcategory": "Хранение вещей",
+      "name": "Чехол для одежды",
+      "influences": [
+        "материал",
+        "конструкция",
+        "назначение"
+      ],
+      "screeningReason": "Многоразовый чехол для хранения; Футляр для одежды соответствующей конструкции; Готовый упаковочный чехол. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "textile",
+          "code": "6307 ...",
+          "when": "Многоразовый чехол для хранения",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "bag",
+          "code": "4202 ...",
+          "when": "Футляр для одежды соответствующей конструкции",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "pack",
+          "code": "3923 ...",
+          "when": "Готовый упаковочный чехол",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3272,
+      "subcategory": "Хранение вещей",
+      "name": "Шкатулка",
+      "influences": [
+        "материал",
+        "функция",
+        "наружная поверхность"
+      ],
+      "screeningReason": "Декоративная шкатулка соответствующего вида и ОКПД2; Футляр для украшений соответствующей конструкции; Простой функциональный пластиковый футляр вне перечня. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "future",
+          "code": "4420 11 000 0 / 4420 19 000 0 / 8306 29 ...",
+          "when": "Декоративная шкатулка соответствующего вида и ОКПД2",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "bag",
+          "code": "4202 ...",
+          "when": "Футляр для украшений соответствующей конструкции",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "passive",
+          "code": "3926 90 ...",
+          "when": "Простой функциональный пластиковый футляр вне перечня",
+          "confidence": "низкий",
+          "result": "green"
+        }
+      ]
+    },
+    {
+      "id": 3305,
+      "subcategory": "Хранение вещей",
+      "name": "Ящик для хранения",
+      "influences": [
+        "материал",
+        "функция",
+        "габариты"
+      ],
+      "screeningReason": "Ящик для транспортной упаковки; Бытовой ящик для хранения; Готовый предмет мебели для хранения. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "pack",
+          "code": "3923 ... / 4415 ...",
+          "when": "Ящик для транспортной упаковки",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "plasticcheck",
+          "code": "3924 90 ...",
+          "when": "Бытовой ящик для хранения",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "furniture",
+          "code": "9403 ...",
+          "when": "Готовый предмет мебели для хранения",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 2451,
+      "subcategory": "Инвентарь для уборки",
+      "name": "Водосгон для пола",
+      "influences": [
+        "материал рабочей части",
+        "конструкция"
+      ],
+      "screeningReason": "Ручной водосгон в области изделий для уборки; Отдельная резиновая сменная часть либо иное изделие. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "brush",
+          "code": "9603 90 ...",
+          "when": "Ручной водосгон в области изделий для уборки",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "check",
+          "code": "4016 ... / 3926 ...",
+          "when": "Отдельная резиновая сменная часть либо иное изделие",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 2492,
+      "subcategory": "Инвентарь для уборки",
+      "name": "Губка",
+      "influences": [
+        "материал",
+        "пропитка",
+        "назначение"
+      ],
+      "screeningReason": "Хозяйственная или гигиеническая губка, прямо исключенная из будущего перечня; Губка иной конструкции или материала; Пропитанная моющим составом продукция, если классифицируется по составу. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "excludedSponge",
+          "code": "3924 90 000 9",
+          "when": "Хозяйственная или гигиеническая губка, прямо исключенная из будущего перечня",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "check",
+          "code": "3921 ... / 4016 ... / 6307 ...",
+          "when": "Губка иной конструкции или материала",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "chemical",
+          "code": "3402 ...",
+          "when": "Пропитанная моющим составом продукция, если классифицируется по составу",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 2509,
+      "subcategory": "Инвентарь для уборки",
+      "name": "Держатель для швабры",
+      "influences": [
+        "функция",
+        "материал"
+      ],
+      "screeningReason": "Отдельный настенный зажим для хранения; Рабочий держатель насадки, классифицируемый как изделие для уборки. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "8302 ... / 3926 90 ...",
+          "when": "Отдельный настенный зажим для хранения",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "check",
+          "code": "9603 90 ...",
+          "when": "Рабочий держатель насадки, классифицируемый как изделие для уборки",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 2568,
+      "subcategory": "Инвентарь для уборки",
+      "name": "Запчасть для швабры",
+      "influences": [
+        "вид детали",
+        "материал",
+        "функция"
+      ],
+      "screeningReason": "Механическая деталь без рабочей поверхности; Сменная текстильная тряпка для уборки соответствующего вида; Готовая сменная рабочая щетка/насадка соответствующего вида. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "3926 ... / 7326 ...",
+          "when": "Механическая деталь без рабочей поверхности",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "future",
+          "code": "6307 10 ...",
+          "when": "Сменная текстильная тряпка для уборки соответствующего вида",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "brush",
+          "code": "9603 90 ...",
+          "when": "Готовая сменная рабочая щетка/насадка соответствующего вида",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 2723,
+      "subcategory": "Инвентарь для уборки",
+      "name": "Кухонный диспенсер для моющего средства",
+      "influences": [
+        "материал",
+        "привод",
+        "наличие средства"
+      ],
+      "screeningReason": "Пластмассовая кухонная принадлежность, входящая в оба перечня; Пустой механический дозатор иной классификации; Автоматический электрический дозатор; Комплект с самостоятельным моющим средством. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "plastic",
+          "code": "3924 90 000 9",
+          "when": "Пластмассовая кухонная принадлежность, входящая в оба перечня",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "check",
+          "code": "8424 ... / 3926 ...",
+          "when": "Пустой механический дозатор иной классификации",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "electric",
+          "code": "8509 ... / 8424 ...",
+          "when": "Автоматический электрический дозатор",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "chemical",
+          "code": "3402 ...",
+          "when": "Комплект с самостоятельным моющим средством",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 2766,
+      "subcategory": "Инвентарь для уборки",
+      "name": "Метла",
+      "influences": [
+        "материал рабочей части",
+        "назначение"
+      ],
+      "screeningReason": "Метла из связанных растительных материалов бытового назначения; Прочая готовая бытовая метла. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "red",
+      "variants": [
+        {
+          "profile": "brush",
+          "code": "9603 10 000 0",
+          "when": "Метла из связанных растительных материалов бытового назначения",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "brush",
+          "code": "9603 90 ...",
+          "when": "Прочая готовая бытовая метла",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 2811,
+      "subcategory": "Инвентарь для уборки",
+      "name": "Набор для уборки",
+      "influences": [
+        "состав набора",
+        "основное свойство",
+        "химические средства"
+      ],
+      "screeningReason": "Комплект с основным свойством готовой щетки или швабры, совпадение перечней; Комплект текстильных тряпок соответствующего вида; Пассивный набор иной конструкции; проверить каждый предмет; Наличие самостоятельной бытовой химии или дезсредств. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "brush",
+          "code": "9603 90 ...",
+          "when": "Комплект с основным свойством готовой щетки или швабры, совпадение перечней",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "future",
+          "code": "6307 10 ...",
+          "when": "Комплект текстильных тряпок соответствующего вида",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "check",
+          "code": "3926 ... / 3924 ...",
+          "when": "Пассивный набор иной конструкции; проверить каждый предмет",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "chemical",
+          "code": "3402 ... / 3808 ...",
+          "when": "Наличие самостоятельной бытовой химии или дезсредств",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 2837,
+      "subcategory": "Инвентарь для уборки",
+      "name": "Насадка для стеклоочистителя",
+      "influences": [
+        "тип устройства",
+        "материал",
+        "функция"
+      ],
+      "screeningReason": "Сменная текстильная салфетка для уборки в перечне; Готовая сменная рабочая насадка ручного стеклоочистителя; Отдельная резиновая деталь или часть электроприбора. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "future",
+          "code": "6307 10 ...",
+          "when": "Сменная текстильная салфетка для уборки в перечне",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "brush",
+          "code": "9603 90 ...",
+          "when": "Готовая сменная рабочая насадка ручного стеклоочистителя",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "check",
+          "code": "4016 ... / 8509 90 ...",
+          "when": "Отдельная резиновая деталь или часть электроприбора",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 2838,
+      "subcategory": "Инвентарь для уборки",
+      "name": "Насадка на швабру",
+      "influences": [
+        "материал",
+        "конструкция"
+      ],
+      "screeningReason": "Текстильная насадка-тряпка в перечне; Готовая сменная щетка; Сменная хозяйственная губка при соответствующей идентификации. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "future",
+          "code": "6307 10 ...",
+          "when": "Текстильная насадка-тряпка в перечне",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "brush",
+          "code": "9603 90 ...",
+          "when": "Готовая сменная щетка",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "excludedSponge",
+          "code": "3924 90 000 9",
+          "when": "Сменная хозяйственная губка при соответствующей идентификации",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 2878,
+      "subcategory": "Инвентарь для уборки",
+      "name": "Пад для орбитальных машин",
+      "influences": [
+        "материал",
+        "абразивность",
+        "назначение"
+      ],
+      "screeningReason": "Профессиональный полировальный или абразивный пад; Если классифицируется как бытовая текстильная тряпка для уборки. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "check",
+          "code": "6805 ... / 5602 ... / 5603 ...",
+          "when": "Профессиональный полировальный или абразивный пад",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "future",
+          "code": "6307 10 ...",
+          "when": "Если классифицируется как бытовая текстильная тряпка для уборки",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 2895,
+      "subcategory": "Инвентарь для уборки",
+      "name": "Перчатки хозяйственные",
+      "influences": [
+        "материал",
+        "ОКПД2",
+        "защитные свойства",
+        "назначение"
+      ],
+      "screeningReason": "Обычные хозяйственные резиновые перчатки; проверить ОКПД2 22.19.60.114 и точную область; Профессиональные перчатки-СИЗ, совпадающие с перечнем маркировки. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "glove",
+          "code": "4015 19 000 0",
+          "when": "Обычные хозяйственные резиновые перчатки; проверить ОКПД2 22.19.60.114 и точную область",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "ppe",
+          "code": "4015 19 000 0 / 3926 20 000 0 / 6116 ...",
+          "when": "Профессиональные перчатки-СИЗ, совпадающие с перечнем маркировки",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 2908,
+      "subcategory": "Инвентарь для уборки",
+      "name": "Пипидастр",
+      "influences": [
+        "материал",
+        "привод"
+      ],
+      "screeningReason": "Ручная щетка для удаления пыли в области перечня; Электрический прибор для удаления пыли. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "red",
+      "variants": [
+        {
+          "profile": "brush",
+          "code": "9603 90 ...",
+          "when": "Ручная щетка для удаления пыли в области перечня",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "electric",
+          "code": "8509 ...",
+          "when": "Электрический прибор для удаления пыли",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 2987,
+      "subcategory": "Инвентарь для уборки",
+      "name": "Пылевыбивалка",
+      "influences": [
+        "материал",
+        "конструкция"
+      ],
+      "screeningReason": "Пассивная пластиковая выбивалка без щетины, не бытовая утварь 3924; Плетеное изделие при совпадении вида и ОКПД2 из перечня; Пластиковая хозяйственная утварь соответствующей классификации. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "3926 90 ...",
+          "when": "Пассивная пластиковая выбивалка без щетины, не бытовая утварь 3924",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "future",
+          "code": "4602 ...",
+          "when": "Плетеное изделие при совпадении вида и ОКПД2 из перечня",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "plasticcheck",
+          "code": "3924 90 ...",
+          "when": "Пластиковая хозяйственная утварь соответствующей классификации",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3036,
+      "subcategory": "Инвентарь для уборки",
+      "name": "Салфетки для уборки",
+      "influences": [
+        "материал",
+        "пропитка",
+        "назначение"
+      ],
+      "screeningReason": "Сухая текстильная салфетка для уборки в перечне; Бумажная или нетканая салфетка иной классификации; Пропитанная моющим или дезинфицирующим составом продукция. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "future",
+          "code": "6307 10 ...",
+          "when": "Сухая текстильная салфетка для уборки в перечне",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "check",
+          "code": "4818 ... / 5603 ...",
+          "when": "Бумажная или нетканая салфетка иной классификации",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "chemical",
+          "code": "3402 ... / 3808 ...",
+          "when": "Пропитанная моющим или дезинфицирующим составом продукция",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3072,
+      "subcategory": "Инвентарь для уборки",
+      "name": "Скребок для уборки",
+      "influences": [
+        "материал",
+        "рабочий инструмент",
+        "назначение"
+      ],
+      "screeningReason": "Скребок как кухонная или хозяйственная утварь в перечне; Специальный технический или иной ручной скребок; Комбинированная щетка-скребок соответствующей классификации. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "future",
+          "code": "8205 51 009 0",
+          "when": "Скребок как кухонная или хозяйственная утварь в перечне",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "check",
+          "code": "8205 ... / 3926 ...",
+          "when": "Специальный технический или иной ручной скребок",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "brush",
+          "code": "9603 90 ...",
+          "when": "Комбинированная щетка-скребок соответствующей классификации",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3079,
+      "subcategory": "Инвентарь для уборки",
+      "name": "Совок",
+      "influences": [
+        "назначение",
+        "материал"
+      ],
+      "screeningReason": "Пластиковый совок при совпадении вида изделия раздела 11.1 и маркировочного перечня; Совок иной классификации; проверить полный код и ОКПД2; Специальный технический совок вне области хозяйственной утвари. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "plastic",
+          "code": "3924 90 000 9",
+          "when": "Пластиковый совок при совпадении вида изделия раздела 11.1 и маркировочного перечня",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "check",
+          "code": "7323 ... / 3926 ...",
+          "when": "Совок иной классификации; проверить полный код и ОКПД2",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "passive",
+          "code": "7326 90 ...",
+          "when": "Специальный технический совок вне области хозяйственной утвари",
+          "confidence": "низкий",
+          "result": "green"
+        }
+      ]
+    },
+    {
+      "id": 3098,
+      "subcategory": "Инвентарь для уборки",
+      "name": "Стеклоочиститель",
+      "influences": [
+        "привод",
+        "рабочая часть",
+        "комплектация"
+      ],
+      "screeningReason": "Ручной водосгон/щетка для уборки; Электрический или роботизированный стеклоочиститель; Если фактически чистящая жидкость. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "brush",
+          "code": "9603 90 ...",
+          "when": "Ручной водосгон/щетка для уборки",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "electric",
+          "code": "8509 ... / 8479 ...",
+          "when": "Электрический или роботизированный стеклоочиститель",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "chemical",
+          "code": "3402 ...",
+          "when": "Если фактически чистящая жидкость",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3163,
+      "subcategory": "Инвентарь для уборки",
+      "name": "Тряпка",
+      "influences": [
+        "материал",
+        "состав",
+        "степень обработки",
+        "назначение"
+      ],
+      "screeningReason": "Готовая текстильная тряпка для уборки, соответствующая перечню; Ветошь или технический материал иной классификации. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "future",
+          "code": "6307 10 ...",
+          "when": "Готовая текстильная тряпка для уборки, соответствующая перечню",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "check",
+          "code": "6310 ... / 5603 ...",
+          "when": "Ветошь или технический материал иной классификации",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3269,
+      "subcategory": "Инвентарь для уборки",
+      "name": "Швабра",
+      "influences": [
+        "привод",
+        "материал рабочей части",
+        "комплектация"
+      ],
+      "screeningReason": "Готовая ручная швабра бытового назначения; Электрическая швабра, при применимости техрегламентов. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "red",
+      "variants": [
+        {
+          "profile": "brush",
+          "code": "9603 90 ...",
+          "when": "Готовая ручная швабра бытового назначения",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "electric",
+          "code": "8509 ... / 8479 ...",
+          "when": "Электрическая швабра, при применимости техрегламентов",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3285,
+      "subcategory": "Инвентарь для уборки",
+      "name": "Щетка для посуды",
+      "influences": [
+        "материал",
+        "рабочая часть",
+        "привод"
+      ],
+      "screeningReason": "Ручная бытовая щетка для мытья посуды; Электрическая щетка. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "red",
+      "variants": [
+        {
+          "profile": "brush",
+          "code": "9603 90 ...",
+          "when": "Ручная бытовая щетка для мытья посуды",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "electric",
+          "code": "8509 ...",
+          "when": "Электрическая щетка",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3286,
+      "subcategory": "Инвентарь для уборки",
+      "name": "Щетка для уборки",
+      "influences": [
+        "материал",
+        "рабочая часть",
+        "привод",
+        "назначение"
+      ],
+      "screeningReason": "Обычная бытовая щетка для уборки; Щетка как часть машины, техническое назначение; Самостоятельная электрическая щетка. Итог определяется всеми сценариями, код и ОКПД2 требуют уточнения.",
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "brush",
+          "code": "9603 90 ...",
+          "when": "Обычная бытовая щетка для уборки",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "check",
+          "code": "9603 50 ...",
+          "when": "Щетка как часть машины, техническое назначение",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "electric",
+          "code": "8509 ...",
+          "when": "Самостоятельная электрическая щетка",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    }
+  ]
+}
