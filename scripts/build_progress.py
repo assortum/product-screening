@@ -83,6 +83,12 @@ def main():
         entry["pendingItems"].sort(key=lambda x: (x["category"], x["type"], x["id"]))
         result["mainCategories"][main_category] = entry
 
+    # Keep the current research queue accessible in Actions logs even if Pages JSON is unavailable.
+    home = result["mainCategories"].get("Дом и сад", {})
+    print("Research queue — Дом и сад:", home.get("pending", 0))
+    for item in home.get("pendingItems", []):
+        print("PENDING_HOME", json.dumps(item, ensure_ascii=False, separators=(",", ":")))
+
     out = DATA / "progress.json"
     out.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(
