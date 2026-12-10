@@ -170,6 +170,46 @@
       "title": "Эксперимент по маркировке товаров для дома и интерьера (01.12.2026)",
       "authority": "Честный знак",
       "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/Tovary-dlya-doma/eksperiment-po-markirovke-otdelnykh-vidov-tovarov-dlya-doma-i-interera"
+    },
+    "pp-rf-1627-2026": {
+      "title": "ПП РФ №1627 от 30.11.2026, п.3 — этапы маркировки",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_550105/92d969e26a4326c5d02fa79b8f9cf4994ee5633b/"
+    },
+    "cz-polymer-stages-2026": {
+      "title": "Честный знак: этапы маркировки полимерных труб, 08.12.2026",
+      "authority": "ЦРПТ",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/polimernye-truby/sroki-i-etapy-markirovki-tovarov-polimernye-truby"
+    },
+    "pp-rf-1424-polymer": {
+      "title": "ПП РФ №1424: эксперимент и перечень труб и фитингов",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.alta.ru/tamdoc/24ps1424/"
+    },
+    "cz-polymer-experiment": {
+      "title": "Честный знак: эксперимент до 28.02.2027",
+      "authority": "ЦРПТ",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/polimernye-truby/eksperiment-po-markirovke-polimernykh-trub"
+    },
+    "garden-tr010-text": {
+      "title": "ТР ТС 010/2011, область применения и приложение 3",
+      "authority": "ЕЭК, текст НПА",
+      "url": "https://kodeks.karelia.ru/api/show/902307904"
+    },
+    "garden-tr032-text": {
+      "title": "ТР ТС 032/2013, область применения",
+      "authority": "ЕЭК, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_148713/6911c51cb110561f86076b29acbe9114ca7316ce/"
+    },
+    "garden-radio-scope": {
+      "title": "Честный знак: радиоэлектроника, ПП №1954",
+      "authority": "ЦРПТ",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/radioelektronika/kakie-tovary-podlezhat-obyazatelnoy-markirovke-radioelektronika"
+    },
+    "garden-furniture-025": {
+      "title": "ТР ТС 025/2012, карточка регламента",
+      "authority": "Росстандарт",
+      "url": "https://protect.gost.ru/tr/details/23d2833f-e242-4b56-8b3b-bb8af2505b15"
     }
   }
 }
