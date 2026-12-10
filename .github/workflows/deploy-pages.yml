@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 
@@ -73,6 +74,25 @@ jobs:
         with:
           path: .
           name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Verify Pages artifact availability
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_NAME: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+        run: |
+          set -euo pipefail
+          for attempt in $(seq 1 12); do
+            if result=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" -f name="$ARTIFACT_NAME" --method GET --jq '[.artifacts[] | select(.expired == false)] | length'); then
+              if [ "$result" = "1" ]; then
+                echo "Artifact is visible in the Actions REST API."
+                sleep 5
+                exit 0
+              fi
+            fi
+            echo "Artifact metadata not yet available (attempt $attempt)."
+            sleep 5
+          done
+          echo "::error::Expected exactly one visible, unexpired Pages artifact."
+          exit 1
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
