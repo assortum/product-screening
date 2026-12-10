@@ -1,0 +1,2332 @@
+{
+  "schemaVersion": 2,
+  "batchId": "home-garden-tools-parts-05",
+  "checkedAt": "2026-12-10",
+  "mainCategory": "Дом и сад",
+  "sources": {
+    "home-tnved-80": {
+      "title": "ТН ВЭД ЕАЭС, Решение Совета ЕЭК №80",
+      "authority": "ЕЭК, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_397176/"
+    },
+    "home-pp2425-full": {
+      "title": "ПП РФ №2425, перечни обязательной оценки, ред. 23.04.2026",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_405516/"
+    },
+    "home-marking-792r": {
+      "title": "Перечень маркируемых товаров по распоряжению №792-р",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_297114/"
+    },
+    "home-pp1374-list": {
+      "title": "ПП РФ №1374 — приложение, перечень товаров и исключения",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://klerk.systems/docs/pp_1374_2026-10-21/article/10/"
+    },
+    "home-experiment-2026": {
+      "title": "Эксперимент по товарам для дома и интерьера до 28.02.2027",
+      "authority": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnyegruppy/obschie-voprosy-gis/eksperiment-po-markirovke-otdelnykh-vidov-tovarov-dlya-doma-i-interera"
+    },
+    "home-pp2425-plastic": {
+      "title": "ПП РФ №2425, раздел 11.1 — изделия из пластмасс",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_405516/855f799a9061fba83a54ef04db4b0ef6587c021a/"
+    },
+    "garden-tr010-text": {
+      "title": "ТР ТС 010/2011, область применения и приложение 3",
+      "authority": "ЕЭК, текст НПА",
+      "url": "https://kodeks.karelia.ru/api/show/902307904"
+    },
+    "garden-tr032-text": {
+      "title": "ТР ТС 032/2013, область применения",
+      "authority": "ЕЭК, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_148713/6911c51cb110561f86076b29acbe9114ca7316ce/"
+    },
+    "garden-radio-scope": {
+      "title": "Честный знак: радиоэлектроника, ПП №1954",
+      "authority": "ЦРПТ",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/radioelektronika/kakie-tovary-podlezhat-obyazatelnoy-markirovke-radioelektronika"
+    },
+    "pp-rf-1627-2026": {
+      "title": "ПП РФ №1627 от 30.11.2026, п.3 — этапы маркировки",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_550105/92d969e26a4326c5d02fa79b8f9cf4994ee5633b/"
+    },
+    "pp-rf-1424-polymer": {
+      "title": "ПП РФ №1424: эксперимент и перечень труб и фитингов",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.alta.ru/tamdoc/24ps1424/"
+    },
+    "garden-82-current": {
+      "title": "ТН ВЭД ЕАЭС, группа 82, Решение Совета ЕЭК №80, ред. 21.09.2026",
+      "authority": "ЕЭК, текст НПА",
+      "url": "https://sudact.ru/law/reshenie-soveta-evraziiskoi-ekonomicheskoi-komissii-ot-14092021_7/edinaia-tovarnaia-nomenklatura-vneshneekonomicheskoi-deiatelnosti/razdel-xv/gruppa-82/"
+    },
+    "garden-8201": {
+      "title": "ТН ВЭД ЕАЭС, позиция 8201 — ручные садовые инструменты",
+      "authority": "ЕЭК, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_397176/272571a710af36c1a7f45a03a7bc170cdb75b47e/"
+    },
+    "garden-tr010-change36": {
+      "title": "Решение Совета ЕЭК №36 от 13.03.2026; новая редакция приложения 3 с 01.04.2028",
+      "authority": "ЕЭК, текст НПА",
+      "url": "https://base.garant.ru/414035025/53f89421bbdaf741eb2d1ecc4ddb4c33/"
+    },
+    "garden-ppe-019": {
+      "title": "ТР ТС 019/2011, карточка регламента",
+      "authority": "Росстандарт",
+      "url": "https://protect.gost.ru/tr/details/add929e6-1ff3-4964-916e-bec08ffe7d49"
+    },
+    "garden-ppe-forms": {
+      "title": "ТР ТС 019/2011, приложение 4 — формы оценки СИЗ от механических воздействий",
+      "authority": "ЕЭК, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_124953/762e006280c7141dbacd4b15c395d590f2808bb7/"
+    },
+    "garden-packaging": {
+      "title": "ТР ТС 005/2011, Решение КТС №769, редакция с изменениями",
+      "authority": "ЕЭК, текст НПА",
+      "url": "https://base.garant.ru/12189391/"
+    },
+    "garden-sanitary": {
+      "title": "Решение КТС №299, ред. 27.10.2026 — санитарные меры",
+      "authority": "ЕЭК, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_101851/"
+    },
+    "garden-home-cz": {
+      "title": "Честный знак: перечень товаров для дома по ПП №1374",
+      "authority": "ЦРПТ",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/Tovary-dlya-doma/kakie-tovary-podlezhat-obyazatelnoy-markirovke-tovary-dlya-doma"
+    },
+    "garden-cz-groups": {
+      "title": "Перечень товарных групп системы Честный знак",
+      "authority": "ЦРПТ",
+      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/how-to-participate/retail/"
+    }
+  },
+  "profiles": {
+    "H": {
+      "result": "green",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "none",
+        "basis": "Ручной садовый инструмент позиции 8201 без механизированного привода и специального регулируемого назначения. В рассмотренных перечнях маркировки и обязательной оценки этот сценарий не выявлен.",
+        "items": [],
+        "refusalLetter": "Вероятно возможно после окончательной идентификации"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026",
+        "garden-cz-groups",
+        "garden-82-current",
+        "garden-8201",
+        "garden-tr010-text"
+      ]
+    },
+    "P": {
+      "result": "green",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "none",
+        "basis": "Пассивная специализированная садовая принадлежность без электрики, защитного назначения, давления, упаковочной функции или самостоятельной машины. В рассмотренных перечнях обязательные требования не выявлены.",
+        "items": [],
+        "refusalLetter": "Вероятно возможно после окончательной идентификации"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026",
+        "garden-cz-groups",
+        "garden-82-current",
+        "garden-8201",
+        "garden-tr010-text"
+      ]
+    },
+    "R": {
+      "result": "green",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "none",
+        "basis": "Идентифицируемая запасная часть для ремонта без самостоятельной регулируемой функции; ст. 7 ТР ТС 010 исключает отдельное подтверждение для комплектующих и запчастей для ремонта. Иные режимы не выявлены для указанного сценария.",
+        "items": [],
+        "refusalLetter": "Вероятно возможно после окончательной идентификации"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026",
+        "garden-cz-groups",
+        "garden-tr010-text",
+        "garden-82-current"
+      ]
+    },
+    "A": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "basis": "Недостаточно признаков для определения конкретного нормативного режима.",
+        "items": [
+          {
+            "type": "other",
+            "label": "Уточнить материал, конструкцию и назначение"
+          }
+        ],
+        "refusalLetter": "Не подтверждено; не заменяет обязательные требования"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026",
+        "garden-cz-groups"
+      ]
+    },
+    "L": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "basis": "Проверить вид пластмассового хозяйственного изделия по разделу 11 ПП №2425 и перечню домашней утвари №1374/1458.",
+        "items": [
+          {
+            "type": "other",
+            "label": "Уточнить вид изделия, ОКПД2 и применимость декларации"
+          }
+        ],
+        "refusalLetter": "Не подтверждено; не заменяет обязательные требования"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026",
+        "garden-cz-groups",
+        "home-pp2425-plastic",
+        "garden-home-cz"
+      ]
+    },
+    "M": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "basis": "Механизированное садовое оборудование в области приложения 3 ТР ТС 010/2011 (действующий перечень до 01.04.2028); отдельно проверить электрические регламенты и маркировку по конкретному виду.",
+        "items": [
+          {
+            "type": "certificate",
+            "label": "Сертификат ТР ТС 010/2011 для механизированных средств малой механизации"
+          }
+        ],
+        "refusalLetter": "Не подтверждено; не заменяет обязательные требования"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026",
+        "garden-cz-groups",
+        "garden-tr010-text",
+        "garden-tr010-change36",
+        "tr-ts-004",
+        "tr-ts-020",
+        "garden-radio-scope"
+      ]
+    },
+    "N": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "basis": "Ручной привод не доказывает отсутствие машинного режима: проверить конструкцию, наличие накопленной энергии, механизацию и применимость ТР ТС 010/2011.",
+        "items": [
+          {
+            "type": "other",
+            "label": "Уточнить применимость ТР ТС 010 и форму оценки"
+          }
+        ],
+        "refusalLetter": "Не подтверждено; не заменяет обязательные требования"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026",
+        "garden-cz-groups",
+        "garden-tr010-text",
+        "garden-tr010-change36",
+        "tr-ts-004",
+        "tr-ts-020",
+        "garden-radio-scope"
+      ]
+    },
+    "E": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "basis": "Электрический товар или компонент: проверить напряжение, самостоятельную функцию и применимость ТР ТС 004/020, ТР ЕАЭС 037 и перечней маркировки.",
+        "items": [
+          {
+            "type": "other",
+            "label": "Уточнить электротехнические требования"
+          }
+        ],
+        "refusalLetter": "Не подтверждено; не заменяет обязательные требования"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026",
+        "garden-cz-groups",
+        "garden-tr010-text",
+        "garden-tr010-change36",
+        "tr-ts-004",
+        "tr-ts-020",
+        "garden-radio-scope"
+      ]
+    },
+    "X": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "basis": "Готовое текстильное или кожгалантерейное изделие: проверить область ТР ТС 017 и маркировку по виду и коду; технические материалы и детали не приравнивать к одежде.",
+        "items": [
+          {
+            "type": "other",
+            "label": "Проверить ТР ТС 017/2011 и ЧЗ"
+          }
+        ],
+        "refusalLetter": "Не подтверждено; не заменяет обязательные требования"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026",
+        "garden-cz-groups",
+        "tr-ts-017"
+      ]
+    },
+    "Z": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "basis": "Если изделие является СИЗ в области ТР ТС 019/2011, обязательна оценка соответствия; форма по типу и классу риска в приложении 4, а маркировка ГИС МТ отдельно.",
+        "items": [
+          {
+            "type": "other",
+            "label": "Декларация или сертификат по ТР ТС 019/2011 в зависимости от типа СИЗ"
+          }
+        ],
+        "refusalLetter": "Не подтверждено; не заменяет обязательные требования"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026",
+        "garden-cz-groups",
+        "garden-ppe-019",
+        "garden-ppe-forms"
+      ]
+    },
+    "K": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "basis": "Готовая упаковка общего назначения, выпускаемая в обращение, в области ТР ТС 005/2011; исключения, опасные грузы и специальное назначение проверяются отдельно.",
+        "items": [
+          {
+            "type": "declaration",
+            "label": "Декларация ТР ТС 005/2011"
+          }
+        ],
+        "refusalLetter": "Не подтверждено; не заменяет обязательные требования"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026",
+        "garden-cz-groups",
+        "garden-packaging"
+      ]
+    },
+    "W": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "basis": "Водоразборная арматура или оборудование: проверить рабочее давление, питьевое назначение, ПП №2425, ТР ТС 010/032 и санитарные требования.",
+        "items": [
+          {
+            "type": "other",
+            "label": "Уточнить назначение воды и параметры давления"
+          }
+        ],
+        "refusalLetter": "Не подтверждено; не заменяет обязательные требования"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026",
+        "garden-cz-groups",
+        "garden-tr032-text",
+        "garden-tr010-text",
+        "garden-sanitary"
+      ]
+    },
+    "U": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "basis": "Проверить вид ножевого изделия или ножниц, отличие от кухонной/хозяйственной утвари по №1374, а также обязательные перечни ПП №2425.",
+        "items": [
+          {
+            "type": "other",
+            "label": "Уточнить назначение ножевого изделия и ОКПД2"
+          }
+        ],
+        "refusalLetter": "Не подтверждено; не заменяет обязательные требования"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026",
+        "garden-cz-groups",
+        "garden-82-current",
+        "garden-home-cz"
+      ]
+    },
+    "Q": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "basis": "Средство измерений: проверить, используется ли в сфере государственного регулирования, необходимость утверждения типа/поверки и электрические требования.",
+        "items": [
+          {
+            "type": "other",
+            "label": "Проверить метрологический режим и характеристики"
+          }
+        ],
+        "refusalLetter": "Не подтверждено; не заменяет обязательные требования"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026",
+        "garden-cz-groups",
+        "garden-tr010-text",
+        "tr-ts-004",
+        "tr-ts-020"
+      ]
+    },
+    "T": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "basis": "Шина, колесо или комплектующая: отдельно проверить перечни шин, область ТР ТС 018/2011, вид транспортного средства и код; требования автомобильной шины не переносить на колесо садовой тачки.",
+        "items": [
+          {
+            "type": "other",
+            "label": "Проверить тип колеса/шины и применимость маркировки"
+          }
+        ],
+        "refusalLetter": "Не подтверждено; не заменяет обязательные требования"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026",
+        "garden-cz-groups",
+        "tr-ts-018"
+      ]
+    },
+    "F": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "basis": "Изделие для пищевого контакта: санитарные требования Решения №299 и обязательная оценка по конкретному виду, материалу и ПП №2425 проверяются отдельно.",
+        "items": [
+          {
+            "type": "other",
+            "label": "Уточнить материал и пищевой контакт"
+          }
+        ],
+        "refusalLetter": "Не подтверждено; не заменяет обязательные требования"
+      },
+      "sourceIds": [
+        "home-tnved-80",
+        "home-pp2425-full",
+        "home-marking-792r",
+        "home-pp1374-list",
+        "home-experiment-2026",
+        "garden-cz-groups",
+        "garden-sanitary",
+        "home-pp2425-plastic"
+      ]
+    }
+  },
+  "products": [
+    {
+      "id": 2449,
+      "subcategory": "Садовый инвентарь",
+      "name": "Вилы",
+      "influences": [
+        "материал рабочей части",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "8201 90 000 1",
+          "profile": "H",
+          "when": "Ручные металлические садовые вилы",
+          "confidence": "высокий",
+          "result": "green"
+        },
+        {
+          "code": "3926 ...",
+          "profile": "P",
+          "when": "Полимерные садовые вилы без металлической рабочей части",
+          "confidence": "средний",
+          "result": "green"
+        }
+      ],
+      "result": "green",
+      "screeningReason": "Ручные металлические садовые вилы; Полимерные садовые вилы без металлической рабочей части. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2467,
+      "subcategory": "Садовый инвентарь",
+      "name": "Газонокосилка механическая",
+      "influences": [
+        "тип привода",
+        "механизм",
+        "режущий узел"
+      ],
+      "variants": [
+        {
+          "code": "8433 19 ...",
+          "profile": "N",
+          "when": "Ручная барабанная газонокосилка без двигателя",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "8433 11 ... / 8433 19 ...",
+          "profile": "M",
+          "when": "Если фактически механизированная газонокосилка с двигателем",
+          "confidence": "средний",
+          "result": "red"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Ручная барабанная газонокосилка без двигателя; Если фактически механизированная газонокосилка с двигателем. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2482,
+      "subcategory": "Садовый инвентарь",
+      "name": "Грабли",
+      "influences": [
+        "материал рабочей части",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "8201 30 000 0",
+          "profile": "H",
+          "when": "Ручные металлические грабли",
+          "confidence": "высокий",
+          "result": "green"
+        },
+        {
+          "code": "3926 ...",
+          "profile": "P",
+          "when": "Полимерные грабли без металлической рабочей части",
+          "confidence": "средний",
+          "result": "green"
+        }
+      ],
+      "result": "green",
+      "screeningReason": "Ручные металлические грабли; Полимерные грабли без металлической рабочей части. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2512,
+      "subcategory": "Садовый инвентарь",
+      "name": "Держатель садового инструмента",
+      "influences": [
+        "материал",
+        "конструкция",
+        "размер"
+      ],
+      "variants": [
+        {
+          "code": "8302 ... / 7326 ... / 3926 ...",
+          "profile": "P",
+          "when": "Пассивный настенный кронштейн или зажим для хранения инструментов",
+          "confidence": "средний",
+          "result": "green"
+        }
+      ],
+      "result": "green",
+      "screeningReason": "Пассивный настенный кронштейн или зажим для хранения инструментов. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2522,
+      "subcategory": "Садовый инвентарь",
+      "name": "Дождемер",
+      "influences": [
+        "конструкция",
+        "электропитание",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "9025 ... / 9015 ...",
+          "profile": "Q",
+          "when": "Измерительный прибор для наблюдения за осадками; уточнить принцип и метрологическое назначение",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "code": "3926 ...",
+          "profile": "P",
+          "when": "Простая градуированная емкость для бытовой индикации осадков без регулируемой измерительной функции",
+          "confidence": "средний",
+          "result": "green"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Измерительный прибор для наблюдения за осадками; уточнить принцип и метрологическое назначение; Простая градуированная емкость для бытовой индикации осадков без регулируемой измерительной функции. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2535,
+      "subcategory": "Садовый инвентарь",
+      "name": "Дровокол ручной",
+      "influences": [
+        "рабочий орган",
+        "рычаг",
+        "гидравлика",
+        "привод"
+      ],
+      "variants": [
+        {
+          "code": "8201 40 000 0 / 8201 90 000 9",
+          "profile": "H",
+          "when": "Ручной колун или клин без механизированного привода",
+          "confidence": "высокий",
+          "result": "green"
+        },
+        {
+          "code": "8465 ... / 8479 ...",
+          "profile": "N",
+          "when": "Рычажное или гидравлическое устройство; уточнить принцип работы",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "code": "8465 ...",
+          "profile": "M",
+          "when": "Механизированный дровокол в области ТР ТС 010",
+          "confidence": "средний",
+          "result": "red"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Ручной колун или клин без механизированного привода; Рычажное или гидравлическое устройство; уточнить принцип работы; Механизированный дровокол в области ТР ТС 010. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2538,
+      "subcategory": "Садовый инвентарь",
+      "name": "Душ садовый",
+      "influences": [
+        "конструкция",
+        "питание",
+        "давление",
+        "назначение воды"
+      ],
+      "variants": [
+        {
+          "code": "8424 ... / 8481 ...",
+          "profile": "W",
+          "when": "Распылительное устройство или водоразборная арматура",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "8516 ...",
+          "profile": "E",
+          "when": "Душ с электрическим нагревателем",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "6306 ...",
+          "profile": "X",
+          "when": "Если это комплект с текстильной душевой кабиной",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Распылительное устройство или водоразборная арматура; Душ с электрическим нагревателем; Если это комплект с текстильной душевой кабиной. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2563,
+      "subcategory": "Садовый инвентарь",
+      "name": "Запчасть для садовой косы",
+      "influences": [
+        "вид детали",
+        "материал",
+        "функция"
+      ],
+      "variants": [
+        {
+          "code": "8201 90 000 9",
+          "profile": "R",
+          "when": "Идентифицируемая металлическая часть ручной косы",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "4417 00 ... / 3926 ...",
+          "profile": "P",
+          "when": "Сменная рукоять или крепеж без самостоятельной функции",
+          "confidence": "средний",
+          "result": "green"
+        }
+      ],
+      "result": "green",
+      "screeningReason": "Идентифицируемая металлическая часть ручной косы; Сменная рукоять или крепеж без самостоятельной функции. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2565,
+      "subcategory": "Садовый инвентарь",
+      "name": "Запчасть для секатора, сучкореза",
+      "influences": [
+        "вид детали",
+        "материал",
+        "привод"
+      ],
+      "variants": [
+        {
+          "code": "8201 50 000 0 / 8201 60 000 0",
+          "profile": "R",
+          "when": "Идентифицируемая металлическая часть ручного инструмента",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "8507 ... / 8501 ...",
+          "profile": "E",
+          "when": "Отдельный аккумулятор или двигатель электрического инструмента",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Идентифицируемая металлическая часть ручного инструмента; Отдельный аккумулятор или двигатель электрического инструмента. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2588,
+      "subcategory": "Садовый инвентарь",
+      "name": "Инструмент для заточки садового инструмента",
+      "influences": [
+        "абразив",
+        "механизм",
+        "привод"
+      ],
+      "variants": [
+        {
+          "code": "6804 30 ... / 8203 ...",
+          "profile": "P",
+          "when": "Ручной точильный камень, напильник или приспособление без привода",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "8460 ... / 8509 ...",
+          "profile": "M",
+          "when": "Электрическое заточное оборудование в области ТР ТС 010",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Ручной точильный камень, напильник или приспособление без привода; Электрическое заточное оборудование в области ТР ТС 010. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2600,
+      "subcategory": "Садовый инвентарь",
+      "name": "Калибратор для овощей, фруктов, ягод",
+      "influences": [
+        "принцип измерения",
+        "механизация",
+        "пищевой контакт"
+      ],
+      "variants": [
+        {
+          "code": "3926 ... / 7326 ...",
+          "profile": "F",
+          "when": "Ручной размерный шаблон в контакте с плодами",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "8433 60 000 0",
+          "profile": "M",
+          "when": "Механизированная сортировочная машина для плодов в области ТР ТС 010",
+          "confidence": "средний",
+          "result": "red"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Ручной размерный шаблон в контакте с плодами; Механизированная сортировочная машина для плодов в области ТР ТС 010. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2603,
+      "subcategory": "Садовый инвентарь",
+      "name": "Канистра универсальная",
+      "influences": [
+        "материал",
+        "упаковочная функция",
+        "назначение",
+        "опасные грузы"
+      ],
+      "variants": [
+        {
+          "code": "3923 30 ... / 7310 ...",
+          "profile": "K",
+          "when": "Готовая упаковочная канистра общего назначения",
+          "confidence": "средний",
+          "result": "red"
+        },
+        {
+          "code": "3924 ... / 3926 ...",
+          "profile": "L",
+          "when": "Многоразовая хозяйственная емкость без упаковочной функции",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "3923 ... / 7310 ...",
+          "profile": "A",
+          "when": "Тара для опасных грузов; специальный транспортный режим",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Готовая упаковочная канистра общего назначения; Многоразовая хозяйственная емкость без упаковочной функции; Тара для опасных грузов; специальный транспортный режим. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2620,
+      "subcategory": "Садовый инвентарь",
+      "name": "Кирка",
+      "influences": [
+        "материал рабочей части",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "8201 30 000 0",
+          "profile": "H",
+          "when": "Ручная кирка для садовых работ",
+          "confidence": "высокий",
+          "result": "green"
+        }
+      ],
+      "result": "green",
+      "screeningReason": "Ручная кирка для садовых работ. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2636,
+      "subcategory": "Садовый инвентарь",
+      "name": "Коврик, подколенник для садовых работ",
+      "influences": [
+        "материал",
+        "способ ношения",
+        "заявленная защитная функция"
+      ],
+      "variants": [
+        {
+          "code": "3926 ... / 4016 ...",
+          "profile": "P",
+          "when": "Пассивная подкладка под колени для удобства без статуса СИЗ",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "6307 ...",
+          "profile": "X",
+          "when": "Носимое текстильное изделие или текстильная подкладка",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "3926 ... / 6307 ...",
+          "profile": "Z",
+          "when": "Если идентифицировано как СИЗ в области ТР ТС 019; не всякий наколенник является СИЗ",
+          "confidence": "средний",
+          "result": "red"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Пассивная подкладка под колени для удобства без статуса СИЗ; Носимое текстильное изделие или текстильная подкладка; Если идентифицировано как СИЗ в области ТР ТС 019; не всякий наколенник является СИЗ. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2640,
+      "subcategory": "Садовый инвентарь",
+      "name": "Колесо для садовой тачки",
+      "influences": [
+        "материал",
+        "шина",
+        "тип транспортного средства"
+      ],
+      "variants": [
+        {
+          "code": "8716 90 ...",
+          "profile": "R",
+          "when": "Комплектное колесо именно для ручной тачки, запасная часть",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "4011 ... / 4012 ...",
+          "profile": "T",
+          "when": "Отдельная пневматическая или цельнолитая шина; проверить вид и применимость перечня",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Комплектное колесо именно для ручной тачки, запасная часть; Отдельная пневматическая или цельнолитая шина; проверить вид и применимость перечня. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2664,
+      "subcategory": "Садовый инвентарь",
+      "name": "Конус посадочный",
+      "influences": [
+        "материал рабочей части",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "8201 90 000 9",
+          "profile": "H",
+          "when": "Ручное металлическое посадочное приспособление",
+          "confidence": "высокий",
+          "result": "green"
+        },
+        {
+          "code": "3926 ...",
+          "profile": "P",
+          "when": "Пластмассовый конус для посадки без металлической рабочей части",
+          "confidence": "средний",
+          "result": "green"
+        }
+      ],
+      "result": "green",
+      "screeningReason": "Ручное металлическое посадочное приспособление; Пластмассовый конус для посадки без металлической рабочей части. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2674,
+      "subcategory": "Садовый инвентарь",
+      "name": "Корнеудалитель",
+      "influences": [
+        "рабочая часть",
+        "привод"
+      ],
+      "variants": [
+        {
+          "code": "8201 90 000 9",
+          "profile": "H",
+          "when": "Ручной металлический корнеудалитель",
+          "confidence": "высокий",
+          "result": "green"
+        },
+        {
+          "code": "8432 ... / 8467 ...",
+          "profile": "M",
+          "when": "Механизированный корнеудалитель, если фактически имеет привод",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Ручной металлический корнеудалитель; Механизированный корнеудалитель, если фактически имеет привод. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2680,
+      "subcategory": "Садовый инвентарь",
+      "name": "Корыто для садовой тачки",
+      "influences": [
+        "назначение",
+        "материал",
+        "комплектность"
+      ],
+      "variants": [
+        {
+          "code": "8716 90 ...",
+          "profile": "R",
+          "when": "Специализированное сменное корыто ручной тачки",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "3924 ... / 3926 ...",
+          "profile": "L",
+          "when": "Универсальная пластмассовая хозяйственная емкость",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Специализированное сменное корыто ручной тачки; Универсальная пластмассовая хозяйственная емкость. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2681,
+      "subcategory": "Садовый инвентарь",
+      "name": "Коса",
+      "influences": [
+        "материал",
+        "привод"
+      ],
+      "variants": [
+        {
+          "code": "8201 90 000 9",
+          "profile": "H",
+          "when": "Ручная коса с металлическим лезвием",
+          "confidence": "высокий",
+          "result": "green"
+        },
+        {
+          "code": "8433 ... / 8467 ...",
+          "profile": "M",
+          "when": "Механизированная коса, мотокоса или триммер",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Ручная коса с металлическим лезвием; Механизированная коса, мотокоса или триммер. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2682,
+      "subcategory": "Садовый инвентарь",
+      "name": "Косоотбойник",
+      "influences": [
+        "фото",
+        "конструкция",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "8201 90 000 9",
+          "profile": "R",
+          "when": "Идентифицируемая металлическая принадлежность или часть ручной косы",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "7326 ... / 8205 ...",
+          "profile": "A",
+          "when": "Если фактически отдельное приспособление для правки или заточки; уточнить конструкцию",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Идентифицируемая металлическая принадлежность или часть ручной косы; Если фактически отдельное приспособление для правки или заточки; уточнить конструкцию. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2719,
+      "subcategory": "Садовый инвентарь",
+      "name": "Культиватор ручной",
+      "influences": [
+        "рабочая часть",
+        "механизм",
+        "привод"
+      ],
+      "variants": [
+        {
+          "code": "8201 90 000 9",
+          "profile": "H",
+          "when": "Простой ручной металлический инструмент для обработки почвы",
+          "confidence": "высокий",
+          "result": "green"
+        },
+        {
+          "code": "8432 ...",
+          "profile": "N",
+          "when": "Ручная машина с механической системой рабочих органов",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Простой ручной металлический инструмент для обработки почвы; Ручная машина с механической системой рабочих органов. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2721,
+      "subcategory": "Садовый инвентарь",
+      "name": "Кустодер",
+      "influences": [
+        "конструкция",
+        "привод",
+        "рабочая часть"
+      ],
+      "variants": [
+        {
+          "code": "8201 90 000 9",
+          "profile": "H",
+          "when": "Ручное рычажное приспособление для выкорчевывания кустов",
+          "confidence": "высокий",
+          "result": "green"
+        },
+        {
+          "code": "8479 ... / 8425 ...",
+          "profile": "N",
+          "when": "Если фактически механизм с лебедкой или гидравликой",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Ручное рычажное приспособление для выкорчевывания кустов; Если фактически механизм с лебедкой или гидравликой. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2744,
+      "subcategory": "Садовый инвентарь",
+      "name": "Лопата",
+      "influences": [
+        "материал рабочей части",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "8201 10 000 0",
+          "profile": "H",
+          "when": "Ручная металлическая штыковая или совковая лопата",
+          "confidence": "высокий",
+          "result": "green"
+        },
+        {
+          "code": "3926 ...",
+          "profile": "P",
+          "when": "Пластмассовая лопата без металлической рабочей части",
+          "confidence": "средний",
+          "result": "green"
+        }
+      ],
+      "result": "green",
+      "screeningReason": "Ручная металлическая штыковая или совковая лопата; Пластмассовая лопата без металлической рабочей части. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2768,
+      "subcategory": "Садовый инвентарь",
+      "name": "Мешки садовые",
+      "influences": [
+        "материал",
+        "упаковочная функция",
+        "одноразовость",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "3923 21 ... / 3923 29 ... / 6305 ...",
+          "profile": "K",
+          "when": "Мешок, выпускаемый как упаковка товаров общего назначения",
+          "confidence": "средний",
+          "result": "red"
+        },
+        {
+          "code": "6307 ...",
+          "profile": "X",
+          "when": "Многоразовый текстильный сборник садовых отходов",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "3926 ...",
+          "profile": "L",
+          "when": "Многоразовая пластмассовая хозяйственная емкость",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Мешок, выпускаемый как упаковка товаров общего назначения; Многоразовый текстильный сборник садовых отходов; Многоразовая пластмассовая хозяйственная емкость. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2785,
+      "subcategory": "Садовый инвентарь",
+      "name": "Мотыга",
+      "influences": [
+        "материал рабочей части",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "8201 30 000 0",
+          "profile": "H",
+          "when": "Ручная металлическая мотыга",
+          "confidence": "высокий",
+          "result": "green"
+        }
+      ],
+      "result": "green",
+      "screeningReason": "Ручная металлическая мотыга. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2821,
+      "subcategory": "Садовый инвентарь",
+      "name": "Набор садовых инструментов",
+      "influences": [
+        "состав",
+        "основная функция",
+        "возраст",
+        "привод"
+      ],
+      "variants": [
+        {
+          "code": "8201 ...",
+          "profile": "H",
+          "when": "Набор исключительно ручных металлических садовых инструментов",
+          "confidence": "высокий",
+          "result": "green"
+        },
+        {
+          "code": "8206 ... / 3926 ...",
+          "profile": "A",
+          "when": "Смешанный набор инструментов разных позиций; определить состав и основной характер",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "code": "9503 ...",
+          "profile": "A",
+          "when": "Если фактически детский игровой набор; проверить ТР ТС 008 и обязательную маркировку",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Набор исключительно ручных металлических садовых инструментов; Смешанный набор инструментов разных позиций; определить состав и основной характер; Если фактически детский игровой набор; проверить ТР ТС 008 и обязательную маркировку. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2921,
+      "subcategory": "Садовый инвентарь",
+      "name": "Плодосборник",
+      "influences": [
+        "материал",
+        "конструкция",
+        "привод",
+        "пищевой контакт"
+      ],
+      "variants": [
+        {
+          "code": "8201 90 000 9",
+          "profile": "H",
+          "when": "Ручное металлическое приспособление для съема плодов",
+          "confidence": "высокий",
+          "result": "green"
+        },
+        {
+          "code": "3926 ... / 6307 ...",
+          "profile": "F",
+          "when": "Полимерная/текстильная корзина для плодов; проверить пищевой контакт",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "8433 ...",
+          "profile": "M",
+          "when": "Механизированное оборудование для сбора урожая",
+          "confidence": "средний",
+          "result": "red"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Ручное металлическое приспособление для съема плодов; Полимерная/текстильная корзина для плодов; проверить пищевой контакт; Механизированное оборудование для сбора урожая. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2922,
+      "subcategory": "Садовый инвентарь",
+      "name": "Плоскорез",
+      "influences": [
+        "рабочая часть",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "8201 30 000 0 / 8201 90 000 9",
+          "profile": "H",
+          "when": "Ручной металлический инструмент для рыхления и подрезки сорняков",
+          "confidence": "высокий",
+          "result": "green"
+        }
+      ],
+      "result": "green",
+      "screeningReason": "Ручной металлический инструмент для рыхления и подрезки сорняков. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2969,
+      "subcategory": "Садовый инвентарь",
+      "name": "Пояс для садовых инструментов",
+      "influences": [
+        "материал",
+        "конструкция",
+        "защитное назначение"
+      ],
+      "variants": [
+        {
+          "code": "4202 ... / 6217 ... / 6307 ...",
+          "profile": "X",
+          "when": "Носимый пояс или сумка с карманами для инструмента",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "6307 ...",
+          "profile": "Z",
+          "when": "Если заявлено специальное защитное назначение и изделие входит в область ТР ТС 019",
+          "confidence": "средний",
+          "result": "red"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Носимый пояс или сумка с карманами для инструмента; Если заявлено специальное защитное назначение и изделие входит в область ТР ТС 019. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2988,
+      "subcategory": "Садовый инвентарь",
+      "name": "Разбрасыватель, сеялка",
+      "influences": [
+        "привод",
+        "механизм",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "8201 90 000 9",
+          "profile": "H",
+          "when": "Простая ручная сеялка с металлической рабочей частью",
+          "confidence": "высокий",
+          "result": "green"
+        },
+        {
+          "code": "8432 ... / 8424 ...",
+          "profile": "N",
+          "when": "Механическая ручная сеялка или разбрасыватель",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "8432 ... / 8424 ...",
+          "profile": "M",
+          "when": "Механизированная машина для посева или внесения удобрений",
+          "confidence": "средний",
+          "result": "red"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Простая ручная сеялка с металлической рабочей частью; Механическая ручная сеялка или разбрасыватель; Механизированная машина для посева или внесения удобрений. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2999,
+      "subcategory": "Садовый инвентарь",
+      "name": "Ремкомплект для тачки, тележки садовой",
+      "influences": [
+        "комплектность",
+        "тип детали",
+        "шины"
+      ],
+      "variants": [
+        {
+          "code": "8716 90 ...",
+          "profile": "R",
+          "when": "Набор специализированных деталей для ремонта ручной тачки",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "4011 ... / 4013 ...",
+          "profile": "T",
+          "when": "Если комплект включает отдельно классифицируемую шину или камеру",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Набор специализированных деталей для ремонта ручной тачки; Если комплект включает отдельно классифицируемую шину или камеру. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 3010,
+      "subcategory": "Садовый инвентарь",
+      "name": "Ручка для черенка",
+      "influences": [
+        "материал",
+        "тип крепления",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "4417 00 ... / 3926 ... / 7326 ...",
+          "profile": "P",
+          "when": "Сменная деревянная, пластмассовая или металлическая ручка без самостоятельной функции",
+          "confidence": "средний",
+          "result": "green"
+        }
+      ],
+      "result": "green",
+      "screeningReason": "Сменная деревянная, пластмассовая или металлическая ручка без самостоятельной функции. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 3016,
+      "subcategory": "Садовый инвентарь",
+      "name": "Ручной каток для газона",
+      "influences": [
+        "привод",
+        "конструкция",
+        "заполнение"
+      ],
+      "variants": [
+        {
+          "code": "8432 ...",
+          "profile": "N",
+          "when": "Ручной садовый каток; проверить наличие машинного режима и конструкцию",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Ручной садовый каток; проверить наличие машинного режима и конструкцию. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 3017,
+      "subcategory": "Садовый инвентарь",
+      "name": "Ручной кусторез",
+      "influences": [
+        "рабочая часть",
+        "число рук",
+        "привод"
+      ],
+      "variants": [
+        {
+          "code": "8201 60 000 0",
+          "profile": "H",
+          "when": "Ручные двуручные ножницы для подрезки живой изгороди",
+          "confidence": "высокий",
+          "result": "green"
+        },
+        {
+          "code": "8201 50 000 0",
+          "profile": "H",
+          "when": "Одноручный секатор без привода",
+          "confidence": "высокий",
+          "result": "green"
+        }
+      ],
+      "result": "green",
+      "screeningReason": "Ручные двуручные ножницы для подрезки живой изгороди; Одноручный секатор без привода. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 3020,
+      "subcategory": "Садовый инвентарь",
+      "name": "Рыхлитель",
+      "influences": [
+        "материал рабочей части",
+        "конструкция"
+      ],
+      "variants": [
+        {
+          "code": "8201 30 000 0 / 8201 90 000 9",
+          "profile": "H",
+          "when": "Ручной металлический рыхлитель",
+          "confidence": "высокий",
+          "result": "green"
+        },
+        {
+          "code": "8432 ...",
+          "profile": "N",
+          "when": "Если фактически механическое почвообрабатывающее устройство",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Ручной металлический рыхлитель; Если фактически механическое почвообрабатывающее устройство. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 3025,
+      "subcategory": "Садовый инвентарь",
+      "name": "Садовые нарукавники",
+      "influences": [
+        "материал",
+        "заявленная защита",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "6217 ... / 6307 ...",
+          "profile": "X",
+          "when": "Бытовое текстильное изделие для защиты одежды от загрязнения",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "6210 ... / 3926 ... / 6307 ...",
+          "profile": "Z",
+          "when": "Специальная защитная одежда или СИЗ при идентификации по ТР ТС 019",
+          "confidence": "средний",
+          "result": "red"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Бытовое текстильное изделие для защиты одежды от загрязнения; Специальная защитная одежда или СИЗ при идентификации по ТР ТС 019. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 3026,
+      "subcategory": "Садовый инвентарь",
+      "name": "Садовые ножницы",
+      "influences": [
+        "конструкция",
+        "число рук",
+        "наличие колец",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "8201 50 000 0 / 8201 60 000 0",
+          "profile": "H",
+          "when": "Специализированные ручные садовые ножницы секаторного типа",
+          "confidence": "высокий",
+          "result": "green"
+        },
+        {
+          "code": "8213 00 000 0",
+          "profile": "U",
+          "when": "Обычные ножницы с кольцами; проверить отличие от кухонных ножниц и область №1374",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Специализированные ручные садовые ножницы секаторного типа; Обычные ножницы с кольцами; проверить отличие от кухонных ножниц и область №1374. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 3030,
+      "subcategory": "Садовый инвентарь",
+      "name": "Садовый нож",
+      "influences": [
+        "тип лезвия",
+        "назначение",
+        "конструкция"
+      ],
+      "variants": [
+        {
+          "code": "8211 ...",
+          "profile": "U",
+          "when": "Нож для прививки/обрезки растений, проверить код и отличие от хозяйственных ножей; при специальных признаках проверить иные требования",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "8201 90 000 9",
+          "profile": "H",
+          "when": "Ручной сельскохозяйственный режущий инструмент типа серпа, не обычный нож",
+          "confidence": "высокий",
+          "result": "green"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Нож для прививки/обрезки растений, проверить код и отличие от хозяйственных ножей; при специальных признаках проверить иные требования; Ручной сельскохозяйственный режущий инструмент типа серпа, не обычный нож. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 3047,
+      "subcategory": "Садовый инвентарь",
+      "name": "Секатор",
+      "influences": [
+        "число рук",
+        "наличие привода"
+      ],
+      "variants": [
+        {
+          "code": "8201 50 000 0",
+          "profile": "H",
+          "when": "Одноручный ручной секатор",
+          "confidence": "высокий",
+          "result": "green"
+        },
+        {
+          "code": "8201 60 000 0",
+          "profile": "H",
+          "when": "Двуручный ручной секатор",
+          "confidence": "высокий",
+          "result": "green"
+        },
+        {
+          "code": "8467 ... / 8433 ...",
+          "profile": "M",
+          "when": "Электрический или механизированный секатор в области ТР ТС 010",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Одноручный ручной секатор; Двуручный ручной секатор; Электрический или механизированный секатор в области ТР ТС 010. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 3051,
+      "subcategory": "Садовый инвентарь",
+      "name": "Серп",
+      "influences": [
+        "материал рабочей части",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "8201 90 000 9",
+          "profile": "H",
+          "when": "Ручной металлический сельскохозяйственный серп",
+          "confidence": "высокий",
+          "result": "green"
+        }
+      ],
+      "result": "green",
+      "screeningReason": "Ручной металлический сельскохозяйственный серп. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 3061,
+      "subcategory": "Садовый инвентарь",
+      "name": "Сито садовое",
+      "influences": [
+        "материал",
+        "конструкция",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "9604 00 000 0",
+          "profile": "U",
+          "when": "Ручное сито: код пересекается с перечнями №1374/1458, уточнить вид и ОКПД2",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "7326 ... / 3926 ...",
+          "profile": "P",
+          "when": "Специализированная решетка для грунта, не идентифицированная как ручное сито",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "8474 ...",
+          "profile": "N",
+          "when": "Механическое сортировочное устройство для грунта",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Ручное сито: код пересекается с перечнями №1374/1458, уточнить вид и ОКПД2; Специализированная решетка для грунта, не идентифицированная как ручное сито; Механическое сортировочное устройство для грунта. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 3073,
+      "subcategory": "Садовый инвентарь",
+      "name": "Скребок-ледоруб",
+      "influences": [
+        "рабочая часть",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "8201 90 000 9",
+          "profile": "H",
+          "when": "Ручной садовый металлический скребок для наледи при классификации в 8201",
+          "confidence": "высокий",
+          "result": "green"
+        },
+        {
+          "code": "8205 ... / 9506 ...",
+          "profile": "A",
+          "when": "Иной ручной инструмент или спортивный ледоруб; проверить назначение",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Ручной садовый металлический скребок для наледи при классификации в 8201; Иной ручной инструмент или спортивный ледоруб; проверить назначение. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 3074,
+      "subcategory": "Садовый инвентарь",
+      "name": "Скрепер для уборки снега",
+      "influences": [
+        "рабочая часть",
+        "наличие колес",
+        "механизация"
+      ],
+      "variants": [
+        {
+          "code": "8201 10 000 0",
+          "profile": "H",
+          "when": "Ручная металлическая лопата-скрепер",
+          "confidence": "высокий",
+          "result": "green"
+        },
+        {
+          "code": "3926 ...",
+          "profile": "P",
+          "when": "Пассивный пластмассовый скрепер",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "8430 ...",
+          "profile": "N",
+          "when": "Если фактически машина для уборки снега",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Ручная металлическая лопата-скрепер; Пассивный пластмассовый скрепер; Если фактически машина для уборки снега. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 3076,
+      "subcategory": "Садовый инвентарь",
+      "name": "Снегорез для крыши",
+      "influences": [
+        "конструкция",
+        "материал",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "7326 ... / 3926 ...",
+          "profile": "P",
+          "when": "Пассивное приспособление для удаления снега с крыши",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "8205 ... / 8201 ...",
+          "profile": "A",
+          "when": "Ручной режущий инструмент, точная классификация по рабочей части",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Пассивное приспособление для удаления снега с крыши; Ручной режущий инструмент, точная классификация по рабочей части. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 3082,
+      "subcategory": "Садовый инвентарь",
+      "name": "Совок садовый",
+      "influences": [
+        "материал рабочей части",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "8201 10 000 0 / 8201 90 000 9",
+          "profile": "H",
+          "when": "Ручной металлический садовый совок для посадки",
+          "confidence": "высокий",
+          "result": "green"
+        },
+        {
+          "code": "3926 ...",
+          "profile": "P",
+          "when": "Пластмассовый специализированный посадочный совок",
+          "confidence": "средний",
+          "result": "green"
+        }
+      ],
+      "result": "green",
+      "screeningReason": "Ручной металлический садовый совок для посадки; Пластмассовый специализированный посадочный совок. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 3113,
+      "subcategory": "Садовый инвентарь",
+      "name": "Сучкорез",
+      "influences": [
+        "число рук",
+        "рабочий орган",
+        "привод"
+      ],
+      "variants": [
+        {
+          "code": "8201 60 000 0",
+          "profile": "H",
+          "when": "Ручной двуручный секатор для веток",
+          "confidence": "высокий",
+          "result": "green"
+        },
+        {
+          "code": "8467 ... / 8433 ...",
+          "profile": "M",
+          "when": "Механизированный сучкорез или высоторез",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Ручной двуручный секатор для веток; Механизированный сучкорез или высоторез. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 3127,
+      "subcategory": "Садовый инвентарь",
+      "name": "Тапенер",
+      "influences": [
+        "принцип работы",
+        "привод",
+        "комплектность"
+      ],
+      "variants": [
+        {
+          "code": "8205 ...",
+          "profile": "P",
+          "when": "Ручное механическое приспособление для подвязки растений без самостоятельного привода",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "8467 ... / 8479 ...",
+          "profile": "M",
+          "when": "Механизированный инструмент для подвязки",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Ручное механическое приспособление для подвязки растений без самостоятельного привода; Механизированный инструмент для подвязки. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 3130,
+      "subcategory": "Садовый инвентарь",
+      "name": "Тачка садовая",
+      "influences": [
+        "привод",
+        "тип колес",
+        "конструкция"
+      ],
+      "variants": [
+        {
+          "code": "8716 80 ...",
+          "profile": "P",
+          "when": "Ручная немеханизированная садовая тачка",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "8709 ... / 8427 ... / 8479 ...",
+          "profile": "M",
+          "when": "Самоходное или механизированное оборудование; уточнить применимый регламент",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Ручная немеханизированная садовая тачка; Самоходное или механизированное оборудование; уточнить применимый регламент. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 3166,
+      "subcategory": "Садовый инвентарь",
+      "name": "Тяпка",
+      "influences": [
+        "материал рабочей части",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "8201 30 000 0",
+          "profile": "H",
+          "when": "Ручная металлическая тяпка",
+          "confidence": "высокий",
+          "result": "green"
+        }
+      ],
+      "result": "green",
+      "screeningReason": "Ручная металлическая тяпка. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 3178,
+      "subcategory": "Садовый инвентарь",
+      "name": "Умывальник для дачи",
+      "influences": [
+        "материал",
+        "питьевое назначение",
+        "наличие нагрева",
+        "конструкция"
+      ],
+      "variants": [
+        {
+          "code": "3922 ... / 7324 ... / 6910 ...",
+          "profile": "W",
+          "when": "Санитарно-техническая емкость или умывальник с водоразборной арматурой",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "8516 ...",
+          "profile": "E",
+          "when": "Умывальник с электрическим нагревом",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "3924 ...",
+          "profile": "L",
+          "when": "Пластмассовое хозяйственное изделие",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Санитарно-техническая емкость или умывальник с водоразборной арматурой; Умывальник с электрическим нагревом; Пластмассовое хозяйственное изделие. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 3253,
+      "subcategory": "Садовый инвентарь",
+      "name": "Черенок",
+      "influences": [
+        "материал",
+        "назначение",
+        "наличие рабочего органа"
+      ],
+      "variants": [
+        {
+          "code": "4417 00 ... / 3926 ... / 7326 ...",
+          "profile": "P",
+          "when": "Отдельная рукоять садового инструмента без рабочего органа",
+          "confidence": "средний",
+          "result": "green"
+        }
+      ],
+      "result": "green",
+      "screeningReason": "Отдельная рукоять садового инструмента без рабочего органа. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 3284,
+      "subcategory": "Садовый инвентарь",
+      "name": "Щепокол",
+      "influences": [
+        "конструкция",
+        "рабочий орган",
+        "привод"
+      ],
+      "variants": [
+        {
+          "code": "8201 40 000 0 / 8201 90 000 9",
+          "profile": "H",
+          "when": "Ручной колун или клин для раскалывания древесины",
+          "confidence": "высокий",
+          "result": "green"
+        },
+        {
+          "code": "8465 ... / 8479 ...",
+          "profile": "N",
+          "when": "Рычажная конструкция с механическим рабочим узлом",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "8465 ...",
+          "profile": "M",
+          "when": "Механизированный щепокол в области ТР ТС 010",
+          "confidence": "средний",
+          "result": "red"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Ручной колун или клин для раскалывания древесины; Рычажная конструкция с механическим рабочим узлом; Механизированный щепокол в области ТР ТС 010. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2493,
+      "subcategory": "Оснастка и запчасти к садовой технике",
+      "name": "Двигатель для садовой техники",
+      "influences": [
+        "тип двигателя",
+        "мощность",
+        "напряжение",
+        "назначение"
+      ],
+      "variants": [
+        {
+          "code": "8407 ... / 8408 ...",
+          "profile": "A",
+          "when": "Двигатель внутреннего сгорания; проверить применение и самостоятельные требования",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "8501 ...",
+          "profile": "E",
+          "when": "Отдельный электрический двигатель",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "8409 ...",
+          "profile": "R",
+          "when": "Идентифицируемая деталь двигателя для ремонта без самостоятельной функции",
+          "confidence": "средний",
+          "result": "green"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Двигатель внутреннего сгорания; проверить применение и самостоятельные требования; Отдельный электрический двигатель; Идентифицируемая деталь двигателя для ремонта без самостоятельной функции. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2567,
+      "subcategory": "Оснастка и запчасти к садовой технике",
+      "name": "Запчасть для снегоуборщика",
+      "influences": [
+        "вид детали",
+        "самостоятельная функция",
+        "материал"
+      ],
+      "variants": [
+        {
+          "code": "8431 ...",
+          "profile": "R",
+          "when": "Идентифицируемая механическая запасная часть снегоуборщика",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "8501 ... / 8507 ...",
+          "profile": "E",
+          "when": "Самостоятельный электродвигатель или аккумулятор",
+          "confidence": "средний",
+          "result": "yellow"
+        },
+        {
+          "code": "4011 ...",
+          "profile": "T",
+          "when": "Отдельная шина, если входит в регулируемый вид",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Идентифицируемая механическая запасная часть снегоуборщика; Самостоятельный электродвигатель или аккумулятор; Отдельная шина, если входит в регулируемый вид. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2616,
+      "subcategory": "Оснастка и запчасти к садовой технике",
+      "name": "Катушка для триммера",
+      "influences": [
+        "комплектность",
+        "конструкция",
+        "материал"
+      ],
+      "variants": [
+        {
+          "code": "8433 90 ... / 8467 99 ...",
+          "profile": "R",
+          "when": "Специализированная сменная триммерная головка, классификация зависит от вида машины",
+          "confidence": "средний",
+          "result": "green"
+        }
+      ],
+      "result": "green",
+      "screeningReason": "Специализированная сменная триммерная головка, классификация зависит от вида машины. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2736,
+      "subcategory": "Оснастка и запчасти к садовой технике",
+      "name": "Леска для триммера",
+      "influences": [
+        "материал",
+        "размер сечения",
+        "комплектность"
+      ],
+      "variants": [
+        {
+          "code": "3916 ... / 3926 ...",
+          "profile": "P",
+          "when": "Полимерная леска или профиль для триммера, не трубная продукция",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "8433 90 ... / 8467 99 ...",
+          "profile": "R",
+          "when": "Если поставляется как специализированная сменная головка с леской",
+          "confidence": "средний",
+          "result": "green"
+        }
+      ],
+      "result": "green",
+      "screeningReason": "Полимерная леска или профиль для триммера, не трубная продукция; Если поставляется как специализированная сменная головка с леской. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2850,
+      "subcategory": "Оснастка и запчасти к садовой технике",
+      "name": "Нож для садового инструмента",
+      "influences": [
+        "вид машины",
+        "назначение",
+        "материал"
+      ],
+      "variants": [
+        {
+          "code": "8208 40 000 0",
+          "profile": "R",
+          "when": "Сменный нож для сельскохозяйственной или садовой машины",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "8201 ...",
+          "profile": "R",
+          "when": "Металлическая часть ручного садового инструмента",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "8211 ...",
+          "profile": "U",
+          "when": "Если фактически самостоятельный ручной нож",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Сменный нож для сельскохозяйственной или садовой машины; Металлическая часть ручного садового инструмента; Если фактически самостоятельный ручной нож. Оценка предварительная по условиям каждого сценария."
+    },
+    {
+      "id": 2872,
+      "subcategory": "Оснастка и запчасти к садовой технике",
+      "name": "Оснастка для садовой техники",
+      "influences": [
+        "вид оснастки",
+        "самостоятельная функция",
+        "привод"
+      ],
+      "variants": [
+        {
+          "code": "8432 90 ... / 8433 90 ... / 8467 ...",
+          "profile": "R",
+          "when": "Специализированная сменная часть для ремонта без самостоятельной функции",
+          "confidence": "средний",
+          "result": "green"
+        },
+        {
+          "code": "8432 ... / 8433 ...",
+          "profile": "M",
+          "when": "Самостоятельное навесное механизированное оборудование, входящее в область ТР ТС 010",
+          "confidence": "средний",
+          "result": "red"
+        },
+        {
+          "code": "8207 ... / 8208 ...",
+          "profile": "A",
+          "when": "Сменный рабочий инструмент; проверить вид и требования отдельно",
+          "confidence": "средний",
+          "result": "yellow"
+        }
+      ],
+      "result": "yellow",
+      "screeningReason": "Специализированная сменная часть для ремонта без самостоятельной функции; Самостоятельное навесное механизированное оборудование, входящее в область ТР ТС 010; Сменный рабочий инструмент; проверить вид и требования отдельно. Оценка предварительная по условиям каждого сценария."
+    }
+  ]
+}
