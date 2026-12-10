@@ -1,0 +1,1557 @@
+{
+  "schemaVersion": 2,
+  "batchId": "stationery-office-05",
+  "checkedAt": "2026-12-10",
+  "mainCategory": "Канцелярские товары",
+  "sources": {
+    "st-furniture-2026": {
+      "title": "ТР ТС 025/2012, карточка регламента",
+      "authority": "Росстандарт",
+      "url": "https://protect.gost.ru/tr/details/23d2833f-e242-4b56-8b3b-bb8af2505b15"
+    },
+    "st-packaging-2026": {
+      "title": "ТР ТС 005/2011, карточка регламента",
+      "authority": "Росстандарт",
+      "url": "https://protect.gost.ru/tr/details/0ab50d83-4a64-455d-9c59-04b5ef9336b9"
+    },
+    "st-radio-2026": {
+      "title": "Перечень маркируемой радиоэлектроники, 25.11.2026",
+      "authority": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/radioelektronika/kakie-tovary-podlezhat-obyazatelnoy-markirovke-radioelektronika"
+    },
+    "st-school-2026": {
+      "title": "Школьно-письменные принадлежности и декларирование",
+      "authority": "Роспотребнадзор",
+      "url": "https://zpp.rospotrebnadzor.ru/info/analysis/576186"
+    },
+    "st-pp2425-2026": {
+      "title": "ПП РФ №2425, редакция от 23.04.2026",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_405516/"
+    },
+    "st-post-2026": {
+      "title": "Требования к упаковке почтовых отправлений",
+      "authority": "Почта России",
+      "url": "https://info.pochta.ru/support/post-rules/content-package-rules"
+    },
+    "st-tnved-2026": {
+      "title": "Единый таможенный тариф, решение Совета ЕЭК №80",
+      "authority": "ЕЭК, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_397176/"
+    },
+    "st-marking-scope": {
+      "title": "Товарные группы системы маркировки",
+      "authority": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/"
+    },
+    "st-laser-fts": {
+      "title": "Приказ ФТС №635: классификация лазерных указок, пункт 317",
+      "authority": "ФТС России, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_406391/9ad5042355f8b816f00fb2cfb50c7219c148f123/"
+    },
+    "st-laser-standard": {
+      "title": "ГОСТ IEC TR 60825-14-2026 — безопасность лазерных изделий",
+      "authority": "Росстандарт",
+      "url": "https://protect.gost.ru/gost/details/f72e9d97-5e2e-49bf-90dd-316f8ef244e5"
+    },
+    "st-soap-2026": {
+      "title": "Сроки и этапы маркировки косметики и бытовой химии",
+      "authority": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/kosmetika-bytovaya-himiya/sroki-i-etapy-markirovki-kosmeticheskoy-produktsii-bytovoy-khimii-i-tovarov-lichnoy-gigieny"
+    }
+  },
+  "profiles": {
+    "passive": {
+      "result": "green",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "none",
+        "items": [],
+        "refusalLetter": "Вероятно после точной идентификации",
+        "basis": "Для описанного пассивного торгового аксессуара не выявлена обязательная оценка; не является упаковкой, мебелью или электрическим устройством."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope"
+      ]
+    },
+    "check": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "items": [
+          {
+            "type": "other",
+            "label": "Проверить состав, конструкцию и специальное назначение"
+          }
+        ],
+        "refusalLetter": "Не подтверждено",
+        "basis": "Название не определяет окончательный режим."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope"
+      ]
+    },
+    "electriccheck": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "items": [
+          {
+            "type": "other",
+            "label": "Установить применимость ТР ТС 004/020/010, ТР ЕАЭС 037 и форму оценки"
+          }
+        ],
+        "refusalLetter": "Зависит от конструкции",
+        "basis": "Наличие механических/электрических частей не доказывает само по себе применимость регламента."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope",
+        "tr-ts-004",
+        "tr-ts-020",
+        "tr-ts-010",
+        "st-radio-2026"
+      ]
+    },
+    "electro": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "items": [
+          {
+            "type": "other",
+            "label": "Определить форму оценки по ТР ТС 020/2011, 004/2011 (при напряжении в области действия), ТР ЕАЭС 037/2016 (если в перечне) и 010/2011 (если машина в области действия)"
+          }
+        ],
+        "refusalLetter": "Нет при применимости регламентов",
+        "basis": "Электронное устройство с активными цепями. ЧЗ проверяется по полному коду, ОКПД2 и виду продукции, а не по наличию светодиодов."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope",
+        "tr-ts-004",
+        "tr-ts-020",
+        "st-radio-2026"
+      ]
+    },
+    "child": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "items": [
+          {
+            "type": "declaration",
+            "label": "Декларация по ТР ТС 007/2011 для детских школьно-письменных или кожгалантерейных изделий"
+          }
+        ],
+        "refusalLetter": "Нет",
+        "basis": "Продукция изготовителя для детей и подростков в области ТР ТС 007."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope",
+        "tr-ts-007",
+        "st-school-2026"
+      ]
+    },
+    "toy": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "items": [
+          {
+            "type": "certificate",
+            "label": "Сертификат ТР ТС 008/2011 для детской игрушки"
+          }
+        ],
+        "refusalLetter": "Нет",
+        "basis": "ЧЗ при совпадении наименования, ТН ВЭД и ОКПД2 по ПП №819."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope",
+        "tr-ts-008",
+        "cz-toys-scope"
+      ]
+    },
+    "bag": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "items": [
+          {
+            "type": "declaration",
+            "label": "Декларация ТР ТС 017/2011 для взрослой кожгалантереи"
+          }
+        ],
+        "refusalLetter": "Нет",
+        "basis": "Проверить тип сумки и область регламента."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope",
+        "tr-ts-017"
+      ]
+    },
+    "textile": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "items": [
+          {
+            "type": "other",
+            "label": "Проверить ТР ТС 017/2011, назначение текстильного изделия и применимость маркировки"
+          }
+        ],
+        "refusalLetter": "Зависит от назначения",
+        "basis": "Технический/рекламный текстиль и готовые изделия легпрома имеют разные режимы."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope",
+        "tr-ts-017"
+      ]
+    },
+    "print": {
+      "result": "green",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "none",
+        "items": [],
+        "refusalLetter": "Вероятно после идентификации",
+        "basis": "Обычная информационная печатная продукция для взрослых, не упаковка и не детское издание."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope"
+      ]
+    },
+    "furniture": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "items": [
+          {
+            "type": "declaration",
+            "label": "Декларация ТР ТС 025/2012 для мебели общественных помещений"
+          }
+        ],
+        "refusalLetter": "Нет",
+        "basis": "Готовая мебель для торговли, офисов или архивов в области регламента."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope",
+        "st-furniture-2026"
+      ]
+    },
+    "pack": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "items": [
+          {
+            "type": "declaration",
+            "label": "Декларация по ТР ТС 005/2011 для готовой упаковки"
+          }
+        ],
+        "refusalLetter": "Нет",
+        "basis": "Применяется к готовой упаковке, выпускаемой в обращение; проверить материал и исключения."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope",
+        "st-packaging-2026"
+      ]
+    },
+    "laser": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "items": [
+          {
+            "type": "other",
+            "label": "Проверить класс лазерной безопасности, выходную мощность, назначение и применимость ТР ТС 020/2011, 004/2011, ТР ЕАЭС 037/2016"
+          }
+        ],
+        "refusalLetter": "Не подтверждено",
+        "basis": "ФТС классифицирует описанную в пункте 317 лазерную указку в 9013200000; иной состав устройства может изменить код. ГОСТ не является сам по себе требованием сертификата."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope",
+        "tr-ts-004",
+        "tr-ts-020",
+        "tr-ts-010",
+        "st-radio-2026",
+        "st-laser-fts",
+        "st-laser-standard"
+      ]
+    },
+    "soap": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "items": [
+          {
+            "type": "other",
+            "label": "Проверить состав, бытовое или профессиональное назначение, санитарные требования и применимость ПП №1681"
+          }
+        ],
+        "refusalLetter": "Не подтверждено",
+        "basis": "ЧЗ для мыла/моющих средств в потребительской упаковке при совпадении установленных кодов и назначения; художественное назначение не является автоматическим исключением."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope",
+        "st-soap-2026"
+      ]
+    },
+    "soapMarked": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "yes",
+          "label": "При совпадении ТН ВЭД, ОКПД2 и наименования по ПП №1681"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "items": [
+          {
+            "type": "other",
+            "label": "Проверить состав, бытовое или профессиональное назначение, санитарные требования и применимость ПП №1681"
+          }
+        ],
+        "refusalLetter": "Нет как замена обязательной маркировке",
+        "basis": "ЧЗ для мыла/моющих средств в потребительской упаковке при совпадении установленных кодов и назначения; художественное назначение не является автоматическим исключением."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope",
+        "st-soap-2026"
+      ]
+    }
+  },
+  "products": [
+    {
+      "id": 3405,
+      "name": "Коврик для стола",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Материал, детское назначение и функция коврика меняют режим.",
+      "influences": [
+        "материал",
+        "возраст",
+        "назначение"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "3926 10 ... / 4016 ...",
+          "when": "Офисный коврик без электроники",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "textile",
+          "code": "6307 ...",
+          "when": "Готовый текстильный коврик",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "child",
+          "code": "3926 10 ...",
+          "when": "Школьная подкладка для детей",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3429,
+      "name": "Лазерная указка",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Код и требования зависят от класса лазера и состава устройства.",
+      "influences": [
+        "класс лазера",
+        "мощность",
+        "питание"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "laser",
+          "code": "9013 20 000 0",
+          "when": "Указка конструкции, описанной ФТС",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "laser",
+          "code": "9013 ... / 8526 ...",
+          "when": "Комбинированный электронный презентер с лазером",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3431,
+      "name": "Ластик",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Взрослый или детский школьный ластик.",
+      "influences": [
+        "возраст",
+        "материал"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "4016 92 ... / 3926 10 ...",
+          "when": "Офисный ластик",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "child",
+          "code": "4016 92 ... / 3926 10 ...",
+          "when": "Детская школьная принадлежность",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3436,
+      "name": "Лоток для бумаг",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Отдельная настольная принадлежность, не мебель.",
+      "influences": [
+        "материал",
+        "конструкция"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "3926 10 ... / 8304 ...",
+          "when": "Настольный офисный лоток",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "furniture",
+          "code": "9403 ...",
+          "when": "Самостоятельная напольная конструкция для хранения",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3437,
+      "name": "Лупа",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Оптическая ручная лупа, модель с подсветкой либо медицинский прибор.",
+      "influences": [
+        "назначение",
+        "подсветка",
+        "оптическая конструкция"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "9013 80 ...",
+          "when": "Обычная ручная лупа",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "electriccheck",
+          "code": "9013 ... / 9405 ...",
+          "when": "Лупа с электрооборудованием",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "check",
+          "code": "9018 ...",
+          "when": "Если заявлено медицинское назначение",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3440,
+      "name": "Марзан для резака",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Сменная пассивная планка резального оборудования.",
+      "influences": [
+        "материал",
+        "конструкция"
+      ],
+      "result": "green",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "3926 90 ... / 8441 90 ...",
+          "when": "Обычная сменная планка без привода",
+          "confidence": "низкий",
+          "result": "green"
+        }
+      ]
+    },
+    {
+      "id": 3443,
+      "name": "Масленка художественная",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Емкость для художественных материалов, не посуда для еды.",
+      "influences": [
+        "материал",
+        "назначение"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "7326 90 ... / 3926 90 ...",
+          "when": "Пустая художественная емкость",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "check",
+          "code": "3213 ... / 1515 ...",
+          "when": "Если поставляется с самостоятельным химическим составом",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3444,
+      "name": "Мастихин художественный",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Ручной шпатель, отдельно от строительного инструмента.",
+      "influences": [
+        "материал",
+        "назначение"
+      ],
+      "result": "green",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "8205 ... / 3926 90 ...",
+          "when": "Художественный ручной шпатель",
+          "confidence": "низкий",
+          "result": "green"
+        }
+      ]
+    },
+    {
+      "id": 3450,
+      "name": "Модель гипсовая",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Учебная или художественная модель, интерьерный декор либо игрушка.",
+      "influences": [
+        "назначение",
+        "возраст",
+        "материал"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "6809 ... / 9023 ...",
+          "when": "Художественная модель для рисования взрослыми",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "check",
+          "code": "6913 ... / 6810 ... / 6809 ...",
+          "when": "Интерьерный декор; уточнить код и ПП №1374",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "toy",
+          "code": "9503 ...",
+          "when": "Детская игрушка",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3452,
+      "name": "Мыло для промывки кистей",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Бытовое моющее средство либо специализированный художественный состав.",
+      "influences": [
+        "состав",
+        "ОКПД2",
+        "назначение",
+        "упаковка"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "soapMarked",
+          "code": "3401 ... / 3402 50 ...",
+          "when": "Мыло или моющее средство, соответствующее перечню ПП №1681",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "soap",
+          "code": "3402 ... / 3824 ...",
+          "when": "Специальный состав для кистей вне подтвержденного перечня",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3454,
+      "name": "Набор для прошивки документов",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Ручной набор для скрепления бумаг.",
+      "influences": [
+        "комплектность",
+        "привод"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "7319 ... / 8205 ... / 8472 ...",
+          "when": "Ручной комплект игл, шила, принадлежностей",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "electriccheck",
+          "code": "8441 ... / 8472 ...",
+          "when": "Набор с механизированным оборудованием",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3460,
+      "name": "Наклейка на банковскую карту",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Пассивная декоративная самоклеящаяся пленка.",
+      "influences": [
+        "материал",
+        "электронные элементы"
+      ],
+      "result": "green",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "3919 ... / 4821 ...",
+          "when": "Обычная наклейка без чипа или иных электронных компонентов",
+          "confidence": "низкий",
+          "result": "green"
+        }
+      ]
+    },
+    {
+      "id": 3462,
+      "name": "Напальчник для бумаги",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Канцелярский напальчник отличается от защитного или медицинского.",
+      "influences": [
+        "материал",
+        "назначение"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "4016 ... / 3926 90 ...",
+          "when": "Напальчник для перелистывания бумаги",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "check",
+          "code": "4015 ... / 6307 ...",
+          "when": "СИЗ или медицинское изделие — только при соответствующем назначении",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3464,
+      "name": "Нож канцелярский",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Режущий инструмент для бумаги; детское и специальное назначение проверяются отдельно.",
+      "influences": [
+        "конструкция",
+        "возраст",
+        "назначение"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "8211 93 ... / 8211 94 ...",
+          "when": "Обычный ручной нож для канцелярских работ",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "child",
+          "code": "8211 ...",
+          "when": "Детская школьная принадлежность, если допустима по требованиям безопасности",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "check",
+          "code": "8211 ...",
+          "when": "Иное специальное назначение; проверить область ПП №1374 для хозяйственных ножей",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3465,
+      "name": "Ножницы",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Канцелярские, детские и кухонные ножницы имеют разные требования.",
+      "influences": [
+        "назначение",
+        "возраст",
+        "конструкция"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "8213 00 ...",
+          "when": "Обычные взрослые канцелярские ножницы",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "child",
+          "code": "8213 00 ...",
+          "when": "Школьные ножницы для детей",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "check",
+          "code": "8213 00 ...",
+          "when": "Кухонные ножницы: проверить эксперимент и будущую маркировку ПП №1374",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3466,
+      "name": "Обложка",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Обложки из бумаги, полимеров и кожи, взрослые или школьные.",
+      "influences": [
+        "материал",
+        "возраст",
+        "функция"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "3926 10 ... / 4820 ...",
+          "when": "Взрослая обложка для документов или книг",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "child",
+          "code": "3926 10 ... / 4820 ...",
+          "when": "Школьная обложка",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "check",
+          "code": "4202 ... / 4205 ...",
+          "when": "Кожгалантерейная обложка, проверить ТР ТС 017",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3467,
+      "name": "Обрезчик углов",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Ручной или электрический инструмент обработки бумаги.",
+      "influences": [
+        "привод",
+        "возраст"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "8472 ... / 8205 ...",
+          "when": "Ручной обрезчик",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "electriccheck",
+          "code": "8441 ... / 8472 ...",
+          "when": "Электрический резак",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3468,
+      "name": "Органайзер канцелярский",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Настольный органайзер либо детская принадлежность/мебель.",
+      "influences": [
+        "материал",
+        "возраст",
+        "габариты"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "3926 10 ... / 8304 ...",
+          "when": "Взрослый настольный офисный органайзер",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "child",
+          "code": "3926 10 ... / 4202 ...",
+          "when": "Детский школьный органайзер",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "furniture",
+          "code": "9403 ...",
+          "when": "Самостоятельная мебель для хранения",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3469,
+      "name": "Палитра",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Пассивная художественная принадлежность либо готовый набор красок.",
+      "influences": [
+        "материал",
+        "возраст",
+        "наполнение"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "3926 90 ... / 4421 ...",
+          "when": "Пустая палитра для взрослых",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "child",
+          "code": "3926 ...",
+          "when": "Детская палитра",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "check",
+          "code": "3213 ...",
+          "when": "Палитра с красками, проверить химические и детские требования",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3485,
+      "name": "Подставка канцелярская",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Настольная принадлежность, детское изделие или мебель.",
+      "influences": [
+        "габариты",
+        "возраст",
+        "материал"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "3926 10 ... / 8304 ...",
+          "when": "Взрослая настольная подставка",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "child",
+          "code": "3926 10 ...",
+          "when": "Детская школьная подставка",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "furniture",
+          "code": "9403 ...",
+          "when": "Самостоятельная мебель",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3491,
+      "name": "Пружина для биндера",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Отдельная переплетная пружина, не готовая машина.",
+      "influences": [
+        "материал",
+        "конструкция"
+      ],
+      "result": "green",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "7320 ... / 3926 ... / 8305 ...",
+          "when": "Металлическая или полимерная пружина для переплета",
+          "confidence": "низкий",
+          "result": "green"
+        }
+      ]
+    },
+    {
+      "id": 3492,
+      "name": "Пылесос канцелярский",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Электрический мини-пылесос с двигателем.",
+      "influences": [
+        "напряжение",
+        "тип питания",
+        "мощность"
+      ],
+      "result": "red",
+      "variants": [
+        {
+          "profile": "electro",
+          "code": "8508 ...",
+          "when": "Готовый электрический мини-пылесос",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3503,
+      "name": "Растушевка",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Ручная принадлежность для рисунка.",
+      "influences": [
+        "материал",
+        "возраст"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "4823 ... / 9609 ...",
+          "when": "Бумажная растушевка для взрослых",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "child",
+          "code": "4823 ... / 9609 ...",
+          "when": "Детская школьная принадлежность",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3504,
+      "name": "Резак сабельный",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Ручной или моторизованный резак бумаги.",
+      "influences": [
+        "привод",
+        "конструкция",
+        "защитные устройства"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "check",
+          "code": "8441 10 ... / 8472 ...",
+          "when": "Ручной сабельный резак: уточнить тип машины и применимость ТР ТС 010",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "electro",
+          "code": "8441 10 ...",
+          "when": "Моторизованный резак",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3515,
+      "name": "Система хранения ключей",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Пассивная ключница, шкаф или электронная система контроля.",
+      "influences": [
+        "конструкция",
+        "замок",
+        "электроника"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "7326 ... / 3926 ...",
+          "when": "Небольшой пассивный держатель",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "furniture",
+          "code": "9403 ...",
+          "when": "Шкаф для хранения",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "electro",
+          "code": "8531 ... / 8471 ...",
+          "when": "Электронная система учета и доступа",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3516,
+      "name": "Скальпель канцелярский",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Ручной инструмент для бумаги и медицинский инструмент различаются назначением.",
+      "influences": [
+        "назначение",
+        "тип лезвия"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "8211 ... / 8205 ...",
+          "when": "Канцелярский резак",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "check",
+          "code": "9018 ...",
+          "when": "Медицинский скальпель требует проверки регистрации",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3526,
+      "name": "Стакан для рисования",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Емкость для промывки кистей, детская принадлежность или пищевая посуда.",
+      "influences": [
+        "материал",
+        "возраст",
+        "назначение"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "3926 90 ...",
+          "when": "Емкость исключительно для кистей",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "child",
+          "code": "3926 ...",
+          "when": "Школьная принадлежность для детей",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "check",
+          "code": "3924 ... / 7013 ...",
+          "when": "Посуда, если предусмотрено пищевое применение; проверить ЧЗ ПП №1374",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3528,
+      "name": "Степлер",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Ручной офисный инструмент либо детская принадлежность/электроприбор.",
+      "influences": [
+        "привод",
+        "возраст"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "8472 90 ...",
+          "when": "Ручной офисный степлер",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "child",
+          "code": "8472 ...",
+          "when": "Школьный степлер для детей",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "electriccheck",
+          "code": "8472 ...",
+          "when": "Электрический степлер",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3535,
+      "name": "Счетный материал",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Учебные счетные принадлежности, игрушка или профессиональный материал.",
+      "influences": [
+        "возраст",
+        "назначение",
+        "игровая функция"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "check",
+          "code": "9023 ... / 3926 ...",
+          "when": "Учебное пособие; проверить область ТР ТС 007",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "child",
+          "code": "3926 ...",
+          "when": "Детская школьная принадлежность",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "toy",
+          "code": "9503 ...",
+          "when": "Детский игровой набор",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3547,
+      "name": "Точилка для карандашей",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Ручная либо электрическая, взрослая или детская.",
+      "influences": [
+        "привод",
+        "возраст"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "8214 10 ...",
+          "when": "Ручная взрослая точилка",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "child",
+          "code": "8214 10 ...",
+          "when": "Школьная точилка",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "electriccheck",
+          "code": "8472 ... / 8509 ...",
+          "when": "Электрическая точилка",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3551,
+      "name": "Тубус",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Тубус для чертежей, транспортная упаковка либо футляр.",
+      "influences": [
+        "материал",
+        "назначение"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "check",
+          "code": "4202 ... / 3926 ...",
+          "when": "Многоразовый футляр, проверить ТР ТС 017",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "pack",
+          "code": "4819 ... / 3923 ...",
+          "when": "Транспортная упаковка",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3553,
+      "name": "Увлажнитель для пальцев",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Пассивная емкость или специальный увлажняющий состав.",
+      "influences": [
+        "состав",
+        "комплектность",
+        "назначение"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "3926 ... / 4016 ...",
+          "when": "Пустая механическая емкость",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "soap",
+          "code": "3824 ... / 3304 ...",
+          "when": "Готовый гель/состав, проверить фактическое назначение",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3556,
+      "name": "Указка",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Ручная указка, электронный презентер либо лазерный прибор.",
+      "influences": [
+        "материал",
+        "питание",
+        "лазер"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "3926 ... / 7326 ...",
+          "when": "Ручная указка",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "laser",
+          "code": "9013 20 ...",
+          "when": "Лазерная указка",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "electriccheck",
+          "code": "8526 ... / 8471 ...",
+          "when": "Электронный презентер",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3568,
+      "name": "Чернильница",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Пустая емкость отличается от чернил в комплекте и декоративной продукции.",
+      "influences": [
+        "материал",
+        "наполнение",
+        "назначение"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "3926 ... / 7013 ... / 8304 ...",
+          "when": "Пустая офисная чернильница; не посуда и не интерьерный декор",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "check",
+          "code": "3215 ...",
+          "when": "Чернила в комплекте",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3572,
+      "name": "Шило канцелярское",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Ручной инструмент для прошивки бумаги.",
+      "influences": [
+        "назначение",
+        "материал"
+      ],
+      "result": "green",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "8205 ... / 7319 ...",
+          "when": "Ручное канцелярское шило",
+          "confidence": "низкий",
+          "result": "green"
+        }
+      ]
+    },
+    {
+      "id": 3576,
+      "name": "Этикетка",
+      "subcategory": "Канцелярия",
+      "screeningReason": "Печатная этикетка не является маркируемым товаром только потому, что служит для маркировки.",
+      "influences": [
+        "материал",
+        "чип",
+        "назначение"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "print",
+          "code": "4821 ... / 3919 ...",
+          "when": "Обычная печатная или самоклеящаяся этикетка",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "electriccheck",
+          "code": "8523 ...",
+          "when": "RFID-этикетка с электронной меткой",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    }
+  ]
+}
