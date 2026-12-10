@@ -1,0 +1,1336 @@
+{
+  "schemaVersion": 2,
+  "batchId": "stationery-paints-06",
+  "checkedAt": "2026-12-10",
+  "mainCategory": "Канцелярские товары",
+  "sources": {
+    "st-chemical-688": {
+      "title": "ПП РФ №688 от 03.06.2026 — техническое регулирование химической продукции, вступление с 01.09.2027",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_536046/"
+    },
+    "st-chemical-688-list": {
+      "title": "Перечень химической продукции ПП №688",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_536046/32542d0afc1c3f06deab7fafdd011fde62771fbc/"
+    },
+    "st-paints-053": {
+      "title": "Решение Совета ЕЭК №65 от 20.05.2026 — ТР ЕАЭС 053/2026 (РФ с 01.01.2028)",
+      "authority": "Евразийская экономическая комиссия",
+      "url": "https://docs.eaeunion.org/documents/461/10768/"
+    },
+    "st-paints-eec51": {
+      "title": "Решение Совета ЕЭК №51 от 27.04.2026 о маркировке ЛКМ; дату устанавливает каждое государство",
+      "authority": "ЕЭК, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_535127/92d3e3d03094ed76da5c15fa72b687f1cebd5931/"
+    },
+    "st-paints-2425": {
+      "title": "ПП №2425, раздел 18 — отдельные лакокрасочные материалы",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_405516/e955c42f7104b384a98e18f34762fe053aae25f4/"
+    },
+    "st-pigments-2425": {
+      "title": "ПП №2425, раздел 14 — кадмиевые пигменты",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_405516/a3f1a7ad8ee7909e57dbafb30bbf8786558b06a0/"
+    },
+    "st-build-marking": {
+      "title": "Маркировка строительных материалов: перечень ПП №820",
+      "authority": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/stroitelnye-materialy/kakie-stroitelnye-materialy-podlezhat-obyazatelnoy-markirovke"
+    },
+    "st-ch32": {
+      "title": "Пояснения к группе 32 ТН ВЭД",
+      "authority": "ЕЭК, текст пояснений",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_134518/2b0918dc203d92da68dfcc84536221965f8fb87b/"
+    },
+    "st-school-2026": {
+      "title": "Школьно-письменные принадлежности и декларирование",
+      "authority": "Роспотребнадзор",
+      "url": "https://zpp.rospotrebnadzor.ru/info/analysis/576186"
+    },
+    "st-pp2425-2026": {
+      "title": "ПП РФ №2425, редакция от 23.04.2026",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_405516/"
+    },
+    "st-tnved-2026": {
+      "title": "Единый таможенный тариф, решение Совета ЕЭК №80",
+      "authority": "ЕЭК, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_397176/"
+    },
+    "st-marking-scope": {
+      "title": "Товарные группы системы маркировки",
+      "authority": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/"
+    },
+    "st-soap-2026": {
+      "title": "Сроки и этапы маркировки косметики и бытовой химии",
+      "authority": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/kosmetika-bytovaya-himiya/sroki-i-etapy-markirovki-kosmeticheskoy-produktsii-bytovoy-khimii-i-tovarov-lichnoy-gigieny"
+    }
+  },
+  "profiles": {
+    "art": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "items": [
+          {
+            "type": "other",
+            "label": "Проверить состав, санитарную классификацию, назначение и действующие перечни; будущие требования ПП №688 и ТР ЕАЭС 053/2026"
+          }
+        ],
+        "refusalLetter": "Не подтверждено до идентификации",
+        "basis": "Художественные краски 3213 отличать от строительных покрытий и детских товаров. ПП №688 предусматривает новые требования с 01.09.2027 (с учетом этапов, исключений и объема выпуска); ТР ЕАЭС 053/2026 — с 01.01.2028 в РФ для ЛКМ в его области. Это требования безопасности, не Честный знак. Решение ЕЭК №51 само по себе не устанавливает российскую дату ЧЗ."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope",
+        "st-ch32",
+        "st-chemical-688",
+        "st-chemical-688-list",
+        "st-paints-053",
+        "st-paints-eec51"
+      ]
+    },
+    "coating": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "items": [
+          {
+            "type": "other",
+            "label": "Проверить вид покрытия, применимость раздела 18 ПП №2425 и санитарных требований; будущие ПП №688 и ТР ЕАЭС 053/2026"
+          }
+        ],
+        "refusalLetter": "Не подтверждено",
+        "basis": "Не вся краска в группе 3208/3209 является эмалью или другим конкретным видом из ПП №2425. ПП №688 предусматривает новые требования с 01.09.2027 (с учетом этапов, исключений и объема выпуска); ТР ЕАЭС 053/2026 — с 01.01.2028 в РФ для ЛКМ в его области. Это требования безопасности, не Честный знак. Не установлен автоматически ЧЗ по Решению ЕЭК №51."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope",
+        "st-ch32",
+        "st-chemical-688",
+        "st-chemical-688-list",
+        "st-paints-053",
+        "st-paints-eec51",
+        "st-paints-2425"
+      ]
+    },
+    "enamel": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "items": [
+          {
+            "type": "declaration",
+            "label": "Декларация по ПП №2425, раздел 18, при идентификации как эмаль для розничной продажи"
+          }
+        ],
+        "refusalLetter": "Нет",
+        "basis": "Обязательная оценка для соответствующего вида эмали. ПП №688 предусматривает новые требования с 01.09.2027 (с учетом этапов, исключений и объема выпуска); ТР ЕАЭС 053/2026 — с 01.01.2028 в РФ для ЛКМ в его области. Это требования безопасности, не Честный знак."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope",
+        "st-ch32",
+        "st-chemical-688",
+        "st-chemical-688-list",
+        "st-paints-053",
+        "st-paints-eec51",
+        "st-paints-2425"
+      ]
+    },
+    "child": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "items": [
+          {
+            "type": "declaration",
+            "label": "Декларация по ТР ТС 007/2011 для школьно-письменных принадлежностей"
+          }
+        ],
+        "refusalLetter": "Нет",
+        "basis": "Детская художественная продукция, входящая в перечень школьно-письменных принадлежностей; не приравнивать автоматически к игрушке."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope",
+        "st-ch32",
+        "tr-ts-007",
+        "st-school-2026",
+        "st-chemical-688",
+        "st-chemical-688-list",
+        "st-paints-053",
+        "st-paints-eec51"
+      ]
+    },
+    "toy": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "items": [
+          {
+            "type": "certificate",
+            "label": "Сертификат по ТР ТС 008/2011 при идентификации как игрушка"
+          }
+        ],
+        "refusalLetter": "Нет",
+        "basis": "ЧЗ отдельно проверяется по коду, ОКПД2, наименованию и детскому назначению по ПП №819."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope",
+        "st-ch32",
+        "tr-ts-008",
+        "cz-toys-scope"
+      ]
+    },
+    "cadmium": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "mandatory",
+        "items": [
+          {
+            "type": "declaration",
+            "label": "Декларация по ПП №2425, раздел 14.1, для кадмиевых пигментов розничной продажи"
+          }
+        ],
+        "refusalLetter": "Нет",
+        "basis": "Только при совпадении вида пигмента и кода. ПП №688 предусматривает новые требования с 01.09.2027 (с учетом этапов, исключений и объема выпуска); ТР ЕАЭС 053/2026 — с 01.01.2028 в РФ для ЛКМ в его области. Это требования безопасности, не Честный знак."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope",
+        "st-ch32",
+        "st-chemical-688",
+        "st-chemical-688-list",
+        "st-paints-053",
+        "st-paints-eec51",
+        "st-pigments-2425"
+      ]
+    },
+    "construction": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "yes",
+          "label": "При совпадении ТН ВЭД 3214 (кроме исключений), ОКПД2 и вида строительного материала по ПП №820"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "items": [
+          {
+            "type": "other",
+            "label": "Уточнить обязательное подтверждение по виду строительного материала"
+          }
+        ],
+        "refusalLetter": "Не заменяет обязательную маркировку",
+        "basis": "Маркировка только для строительного состава в установленной области, не для любой художественной пасты."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope",
+        "st-ch32",
+        "st-build-marking",
+        "st-chemical-688",
+        "st-chemical-688-list",
+        "st-paints-053",
+        "st-paints-eec51"
+      ]
+    },
+    "mixture": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "items": [
+          {
+            "type": "other",
+            "label": "Проверить химический состав, опасность, санитарные требования, паспорт безопасности и применимость будущего ПП №688"
+          }
+        ],
+        "refusalLetter": "Не подтверждено",
+        "basis": "Требования зависят от химической идентификации; ПП №688 предусматривает новые требования с 01.09.2027 (с учетом этапов, исключений и объема выпуска); ТР ЕАЭС 053/2026 — с 01.01.2028 в РФ для ЛКМ в его области. Это требования безопасности, не Честный знак."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope",
+        "st-ch32",
+        "st-chemical-688",
+        "st-chemical-688-list",
+        "st-paints-053",
+        "st-paints-eec51"
+      ]
+    },
+    "clean": {
+      "result": "red",
+      "marking": {
+        "current": {
+          "status": "yes",
+          "label": "При совпадении вида моющего средства, кода и ОКПД2 ПП №1681"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "items": [
+          {
+            "type": "other",
+            "label": "Проверить документы на моющее средство по составу и назначению"
+          }
+        ],
+        "refusalLetter": "Не заменяет маркировку",
+        "basis": "Маркируемая бытовая химия в потребительской упаковке."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope",
+        "st-ch32",
+        "st-soap-2026"
+      ]
+    },
+    "passive": {
+      "result": "green",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "none",
+        "items": [],
+        "refusalLetter": "Вероятно после точной идентификации",
+        "basis": "Для описанного пассивного торгового аксессуара не выявлена обязательная оценка; не является упаковкой, мебелью или электрическим устройством."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope"
+      ]
+    },
+    "print": {
+      "result": "green",
+      "marking": {
+        "current": {
+          "status": "no"
+        },
+        "future": {
+          "status": "no"
+        },
+        "experiment": {
+          "status": "no"
+        }
+      },
+      "documents": {
+        "status": "none",
+        "items": [],
+        "refusalLetter": "Вероятно после идентификации",
+        "basis": "Обычная информационная печатная продукция для взрослых, не упаковка и не детское издание."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope"
+      ]
+    },
+    "check": {
+      "result": "yellow",
+      "marking": {
+        "current": {
+          "status": "unknown"
+        },
+        "future": {
+          "status": "unknown"
+        },
+        "experiment": {
+          "status": "unknown"
+        }
+      },
+      "documents": {
+        "status": "check",
+        "items": [
+          {
+            "type": "other",
+            "label": "Проверить состав, конструкцию и специальное назначение"
+          }
+        ],
+        "refusalLetter": "Не подтверждено",
+        "basis": "Название не определяет окончательный режим."
+      },
+      "sourceIds": [
+        "st-pp2425-2026",
+        "st-tnved-2026",
+        "st-marking-scope"
+      ]
+    }
+  },
+  "products": [
+    {
+      "id": 3409,
+      "name": "Контур",
+      "subcategory": "Краска, клей",
+      "screeningReason": "Готовый контур для рисунка, покрытие либо объемная паста.",
+      "influences": [
+        "состав",
+        "основа",
+        "назначение"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "art",
+          "code": "3213 ...",
+          "when": "Художественный контур",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "coating",
+          "code": "3208 ... / 3209 ...",
+          "when": "Покрытие для поверхности",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "mixture",
+          "code": "3214 ... / 3824 ...",
+          "when": "Объемная паста",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3415,
+      "name": "Краска акриловая",
+      "subcategory": "Краска, клей",
+      "screeningReason": "Художественная фасовка или акриловое покрытие; эмаль отдельно.",
+      "influences": [
+        "фасовка",
+        "состав",
+        "назначение"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "art",
+          "code": "3213 ...",
+          "when": "Готовая художественная краска",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "coating",
+          "code": "3208 ... / 3209 ...",
+          "when": "Акриловое покрытие",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "enamel",
+          "code": "3208 ... / 3209 ...",
+          "when": "Розничная эмаль",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3416,
+      "name": "Краска витражная",
+      "subcategory": "Краска, клей",
+      "screeningReason": "Художественная краска либо покрытие/керамическая эмаль.",
+      "influences": [
+        "состав",
+        "способ отверждения",
+        "назначение"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "art",
+          "code": "3213 ...",
+          "when": "Краска для творчества",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "coating",
+          "code": "3207 ... / 3208 ... / 3209 ...",
+          "when": "Покрытие стекла или обжиговый состав",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "enamel",
+          "code": "3207 ... / 3208 ...",
+          "when": "Если розничная эмаль",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3417,
+      "name": "Краска для граффити",
+      "subcategory": "Краска, клей",
+      "screeningReason": "Аэрозольная краска/эмаль, художественная фасовка.",
+      "influences": [
+        "состав",
+        "аэрозоль",
+        "назначение"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "coating",
+          "code": "3208 ... / 3209 ...",
+          "when": "Аэрозольное покрытие",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "enamel",
+          "code": "3208 ... / 3209 ...",
+          "when": "Розничная эмаль",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "art",
+          "code": "3213 ...",
+          "when": "Художественная краска в соответствующей упаковке",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3418,
+      "name": "Краска для керамики",
+      "subcategory": "Краска, клей",
+      "screeningReason": "Художественная краска и глазурь для обжига имеют разные коды.",
+      "influences": [
+        "способ обжига",
+        "состав",
+        "назначение"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "art",
+          "code": "3213 ...",
+          "when": "Художественная краска",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "coating",
+          "code": "3207 ...",
+          "when": "Глазурь, ангоб или керамическая краска",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "enamel",
+          "code": "3207 ...",
+          "when": "Розничная эмаль при совпадении области ПП №2425",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3419,
+      "name": "Краска для шелкографии",
+      "subcategory": "Краска, клей",
+      "screeningReason": "Печатная краска отличается от обычного покрытия.",
+      "influences": [
+        "способ печати",
+        "состав",
+        "назначение"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "art",
+          "code": "3215 ...",
+          "when": "Полиграфическая краска для шелкографии",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "coating",
+          "code": "3208 ... / 3209 ...",
+          "when": "Если фактически покрытие для поверхности",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3420,
+      "name": "Краска масляная",
+      "subcategory": "Краска, клей",
+      "screeningReason": "Масляная художественная краска и масляное покрытие.",
+      "influences": [
+        "фасовка",
+        "состав",
+        "назначение"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "art",
+          "code": "3213 ...",
+          "when": "Художественная краска",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "coating",
+          "code": "3210 ... / 3208 ...",
+          "when": "Обычный лакокрасочный материал",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3421,
+      "name": "Краска пальчиковая",
+      "subcategory": "Краска, клей",
+      "screeningReason": "Детская продукция может быть школьной принадлежностью или игрушкой; взрослый состав отдельно.",
+      "influences": [
+        "возраст",
+        "игровая функция",
+        "состав"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "child",
+          "code": "3213 ...",
+          "when": "Детская школьно-письменная принадлежность",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "toy",
+          "code": "9503 ...",
+          "when": "Набор, идентифицируемый как игрушка",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "art",
+          "code": "3213 ...",
+          "when": "Состав для взрослых художников",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3422,
+      "name": "Краска текстильная",
+      "subcategory": "Краска, клей",
+      "screeningReason": "Художественная краска, краситель или покрытие для ткани.",
+      "influences": [
+        "тип красителя",
+        "способ нанесения",
+        "назначение"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "art",
+          "code": "3213 ...",
+          "when": "Художественная краска",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "mixture",
+          "code": "3204 ... / 3206 ... / 3212 ...",
+          "when": "Краситель для текстиля",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "coating",
+          "code": "3208 ... / 3209 ...",
+          "when": "Полимерное покрытие",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3423,
+      "name": "Краска темперная",
+      "subcategory": "Краска, клей",
+      "screeningReason": "Художественная и детская школьная краска.",
+      "influences": [
+        "возраст",
+        "фасовка",
+        "состав"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "art",
+          "code": "3213 ...",
+          "when": "Темпера для взрослых",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "child",
+          "code": "3213 ...",
+          "when": "Детская школьная темпера",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3424,
+      "name": "Краска типографская",
+      "subcategory": "Краска, клей",
+      "screeningReason": "Полиграфическая краска по 3215; будущие требования безопасности не являются ЧЗ.",
+      "influences": [
+        "состав",
+        "способ печати"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "art",
+          "code": "3215 11 ... / 3215 19 ...",
+          "when": "Черная или цветная типографская краска",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3425,
+      "name": "Краска флористическая",
+      "subcategory": "Краска, клей",
+      "screeningReason": "Покрытие растений, краситель или аэрозольный состав.",
+      "influences": [
+        "состав",
+        "фасовка",
+        "назначение"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "coating",
+          "code": "3208 ... / 3209 ...",
+          "when": "Покрытие цветов",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "mixture",
+          "code": "3204 ... / 3206 ... / 3824 ...",
+          "when": "Краситель или специальный состав",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "enamel",
+          "code": "3208 ...",
+          "when": "Если розничная эмаль",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3426,
+      "name": "Краска штемпельная",
+      "subcategory": "Краска, клей",
+      "screeningReason": "Штемпельные чернила, не сама подушка или штамп.",
+      "influences": [
+        "состав",
+        "форма"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "art",
+          "code": "3215 90 ...",
+          "when": "Штемпельная краска",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3427,
+      "name": "Краски акварельные",
+      "subcategory": "Краска, клей",
+      "screeningReason": "Взрослая акварель и детская школьная принадлежность.",
+      "influences": [
+        "возраст",
+        "состав",
+        "комплектация"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "art",
+          "code": "3213 ...",
+          "when": "Акварель для взрослых",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "child",
+          "code": "3213 ...",
+          "when": "Акварель для детей",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3428,
+      "name": "Кэп, распылитель для баллонов",
+      "subcategory": "Краска, клей",
+      "screeningReason": "Отдельная сменная насадка отличается от готового распылительного устройства.",
+      "influences": [
+        "конструкция",
+        "назначение",
+        "наличие баллона"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "8424 90 ... / 8481 90 ... / 3926 ...",
+          "when": "Пассивный пустой сменный кэп",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "check",
+          "code": "8424 ...",
+          "when": "Самостоятельный распылитель или комплект",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3430,
+      "name": "Лак для творчества",
+      "subcategory": "Краска, клей",
+      "screeningReason": "Художественный лак и покрытие по виду состава.",
+      "influences": [
+        "состав",
+        "фасовка",
+        "назначение"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "coating",
+          "code": "3208 ... / 3209 ... / 3210 ...",
+          "when": "Лак для поверхности",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "art",
+          "code": "3213 ...",
+          "when": "Если идентифицирован как художественный состав в соответствующей упаковке",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3442,
+      "name": "Маскирующая жидкость для рисования",
+      "subcategory": "Краска, клей",
+      "screeningReason": "Съемный латексный или иной защитный состав.",
+      "influences": [
+        "состав",
+        "способ применения"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "mixture",
+          "code": "4002 ... / 3824 ... / 3209 ...",
+          "when": "Маскирующая жидкость, уточнить основное вещество",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3445,
+      "name": "Медиум для художественных красок",
+      "subcategory": "Краска, клей",
+      "screeningReason": "Добавка, изменяющая свойства краски; состав определяет классификацию.",
+      "influences": [
+        "состав",
+        "форма",
+        "назначение"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "mixture",
+          "code": "3824 ... / 3208 ... / 3209 ... / 1515 ...",
+          "when": "Медиум или связующее для краски",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "art",
+          "code": "3213 ...",
+          "when": "Если готовый художественный состав",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3472,
+      "name": "Паста текстурная",
+      "subcategory": "Краска, клей",
+      "screeningReason": "Художественная паста или строительная шпаклевка.",
+      "influences": [
+        "состав",
+        "назначение",
+        "ОКПД2"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "art",
+          "code": "3213 ... / 3824 ...",
+          "when": "Паста для творчества",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "construction",
+          "code": "3214 ...",
+          "when": "Строительная шпаклевка при совпадении перечня ПП №820",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3473,
+      "name": "Пастель",
+      "subcategory": "Краска, клей",
+      "screeningReason": "Сухие мелки либо художественная краска, детский сценарий отдельно.",
+      "influences": [
+        "состав",
+        "форма",
+        "возраст"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "check",
+          "code": "9609 90 ...",
+          "when": "Сухая пастель для взрослых, проверить состав",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "art",
+          "code": "3213 ...",
+          "when": "Масляный или пастообразный художественный состав при такой классификации",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "child",
+          "code": "9609 ...",
+          "when": "Детская пастель",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3479,
+      "name": "Пигмент",
+      "subcategory": "Краска, клей",
+      "screeningReason": "Кадмиевый пигмент розничной продажи имеет специальную обязательную оценку.",
+      "influences": [
+        "химический состав",
+        "фасовка",
+        "тип пигмента"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "mixture",
+          "code": "3203 ... / 3204 ... / 3206 ... / 3212 ...",
+          "when": "Прочие пигменты, уточнить химический состав",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "cadmium",
+          "code": "2830 ... / 3206 ... / 3207 ... / 3210 ... / 3212 ...",
+          "when": "Кадмиевый пигмент для розничной продажи",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3493,
+      "name": "Разбавитель",
+      "subcategory": "Краска, клей",
+      "screeningReason": "Разбавитель для красок или индивидуальное химическое вещество.",
+      "influences": [
+        "состав",
+        "опасность",
+        "назначение"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "mixture",
+          "code": "3814 ... / 2905 ... / 2710 ...",
+          "when": "Органический растворитель или смесь",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3502,
+      "name": "Растворитель для краски",
+      "subcategory": "Краска, клей",
+      "screeningReason": "Смесь растворителей или отдельное вещество; состав определяет режим.",
+      "influences": [
+        "состав",
+        "опасность",
+        "фасовка"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "mixture",
+          "code": "3814 ... / 2902 ... / 2905 ... / 2710 ...",
+          "when": "Растворитель для ЛКМ",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3524,
+      "name": "Средство для очищения кистей",
+      "subcategory": "Краска, клей",
+      "screeningReason": "Специальный растворитель либо маркируемая бытовая химия.",
+      "influences": [
+        "состав",
+        "ОКПД2",
+        "назначение"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "mixture",
+          "code": "3814 ... / 3824 ...",
+          "when": "Специальный состав для удаления краски",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "clean",
+          "code": "3402 50 ...",
+          "when": "Моющее средство при совпадении перечня ПП №1681",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3525,
+      "name": "Средство матирующее",
+      "subcategory": "Краска, клей",
+      "screeningReason": "Матирующая добавка или готовый лак.",
+      "influences": [
+        "состав",
+        "назначение"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "mixture",
+          "code": "3824 ... / 2811 ... / 3206 ...",
+          "when": "Добавка для матирования",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "coating",
+          "code": "3208 ... / 3209 ...",
+          "when": "Готовый матирующий лак",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3552,
+      "name": "Тушь для рисования",
+      "subcategory": "Краска, клей",
+      "screeningReason": "Художественная тушь либо детская школьная принадлежность.",
+      "influences": [
+        "возраст",
+        "состав"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "art",
+          "code": "3215 90 ...",
+          "when": "Тушь для взрослых",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "child",
+          "code": "3215 ...",
+          "when": "Детская школьная принадлежность",
+          "confidence": "низкий",
+          "result": "red"
+        }
+      ]
+    },
+    {
+      "id": 3558,
+      "name": "Фиксатор пигмента",
+      "subcategory": "Краска, клей",
+      "screeningReason": "Готовое покрытие или химическая добавка.",
+      "influences": [
+        "состав",
+        "форма",
+        "назначение"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "coating",
+          "code": "3208 ... / 3209 ...",
+          "when": "Фиксирующее покрытие",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "mixture",
+          "code": "3824 ... / 3809 ...",
+          "when": "Химический фиксатор или добавка",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3563,
+      "name": "Цветовой круг",
+      "subcategory": "Краска, клей",
+      "screeningReason": "Печатный справочный круг или учебное пособие.",
+      "influences": [
+        "возраст",
+        "конструкция"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "print",
+          "code": "4911 ...",
+          "when": "Обычный печатный цветовой справочник для взрослых",
+          "confidence": "низкий",
+          "result": "green"
+        },
+        {
+          "profile": "check",
+          "code": "9023 ... / 4911 ...",
+          "when": "Детское или учебное пособие, проверить назначение",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3567,
+      "name": "Чернила",
+      "subcategory": "Краска, клей",
+      "screeningReason": "Чернила для письма, печати или специального оборудования.",
+      "influences": [
+        "состав",
+        "способ использования",
+        "возраст"
+      ],
+      "result": "yellow",
+      "variants": [
+        {
+          "profile": "art",
+          "code": "3215 ...",
+          "when": "Чернила для взрослых и полиграфии",
+          "confidence": "низкий",
+          "result": "yellow"
+        },
+        {
+          "profile": "child",
+          "code": "3215 ...",
+          "when": "Школьная принадлежность для детей, если в области регламента",
+          "confidence": "низкий",
+          "result": "red"
+        },
+        {
+          "profile": "mixture",
+          "code": "3824 ...",
+          "when": "Специализированная смесь вне группы 3215",
+          "confidence": "низкий",
+          "result": "yellow"
+        }
+      ]
+    },
+    {
+      "id": 3570,
+      "name": "Шарики для размешивания краски",
+      "subcategory": "Краска, клей",
+      "screeningReason": "Отдельные пассивные шарики, не химическая смесь.",
+      "influences": [
+        "материал",
+        "назначение"
+      ],
+      "result": "green",
+      "variants": [
+        {
+          "profile": "passive",
+          "code": "7326 ... / 6909 ... / 7018 ...",
+          "when": "Стальные, керамические или стеклянные шарики для перемешивания, без специальных функций",
+          "confidence": "низкий",
+          "result": "green"
+        }
+      ]
+    }
+  ]
+}
