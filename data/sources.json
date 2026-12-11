@@ -335,6 +335,51 @@
       "title": "ПП №1954 — перечень маркируемой радиоэлектроники с изменениями",
       "authority": "Правительство РФ, текст НПА",
       "url": "https://www.alta.ru/tamdoc/25ps1954/"
+    },
+    "s63-1631": {
+      "title": "ПП РФ №1631 от 30.11.2026, п.2–3, 6",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://klerk.systems/docs/pp_1631_2026-11-30/"
+    },
+    "s63-867": {
+      "title": "ПП РФ №867 от 27.06.2024 в ред. №1113, эксперимент до 28.02.2027",
+      "authority": "Правительство РФ, текст НПА",
+      "url": "https://www.alta.ru/tamdoc/24ps0867/"
+    },
+    "s63-cz-ex": {
+      "title": "Перечень участников эксперимента: бытовая развлекательная пиротехника I–III классов",
+      "authority": "ЦРПТ",
+      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/pyrotechnics/mark_goods/"
+    },
+    "s63-cz-dates": {
+      "title": "Сроки маркировки пиротехники, разъяснение от 09.12.2026",
+      "authority": "ЦРПТ",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/pirotehnika/sroki-i-etapy-markirovki-tovarov-pirotekhnika"
+    },
+    "s63-006": {
+      "title": "ТР ТС 006/2011, ст.6, 7 и приложение 3",
+      "authority": "КТС, текст регламента",
+      "url": "https://tcts.ru/tr/ts-006-2011-ttcs7re"
+    },
+    "s63-rosstandart": {
+      "title": "ТР ТС 006/2011, карточка регламента",
+      "authority": "Росстандарт",
+      "url": "https://protect.gost.ru/tr/details/9a1c4bb5-2561-44c3-b490-05b0aa9d507e"
+    },
+    "s63-ozon": {
+      "title": "Ограничения Ozon на опасные товары",
+      "authority": "Ozon",
+      "url": "https://docs.ozon.ru/global/fulfillment/fbs/trebovania-k-opasnym-gruzam/"
+    },
+    "s63-ozon-18": {
+      "title": "Правила продажи товаров 18+",
+      "authority": "Ozon",
+      "url": "https://docs.ozon.ru/global/policies/product-rules-and-documents/product-rules/prodaja-tovarov-18/"
+    },
+    "s63-codes": {
+      "title": "Приказ Минпромторга №4114, перечень продукции по коду и виду",
+      "authority": "Минпромторг РФ, текст НПА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_487609/3281f37489d763e95cfebb8a0db23b4e73f7f0b8/"
     }
   }
 }
