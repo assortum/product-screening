@@ -89,6 +89,18 @@ def main():
     for item in home.get("pendingItems", []):
         print("PENDING_HOME", json.dumps(item, ensure_ascii=False, separators=(",", ":")))
 
+    # A compact cross-category queue remains available even if Pages is inaccessible.
+    for main_category, entry in result["mainCategories"].items():
+        counts = {key: entry[key] for key in ("total", "checked", "pending", "green", "yellow", "red")}
+        print("CATEGORY_PROGRESS", json.dumps({"mainCategory": main_category, **counts}, ensure_ascii=False, separators=(",", ":")))
+    next_categories = sorted(
+        ((name, entry) for name, entry in result["mainCategories"].items() if entry["pending"] > 0),
+        key=lambda pair: (pair[1]["checked"] == 0, pair[1]["pending"], pair[0]),
+    )
+    for main_category, entry in next_categories[:3]:
+        for item in entry["pendingItems"][:60]:
+            print("PENDING_NEXT", json.dumps({"mainCategory": main_category, **item}, ensure_ascii=False, separators=(",", ":")))
+
     out = DATA / "progress.json"
     out.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(
